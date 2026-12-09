@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok postituste sorteerija"
+  },
+  "extShortName": {
+    "message": "Reels sorteerija"
+  },
+  "extDesc": {
+    "message": "Sorteeri Instagram & TikTok voog meeldimiste, vaatamiste, kommentaaride või kuupäeva järgi. Leia viraalne sisu kohe. Tasuta."
+  },
+  "brandSub": {
+    "message": "Voo sorteerija"
+  },
+  "sectionSort": {
+    "message": "Sorteerimine"
+  },
+  "sectionModules": {
+    "message": "Moodulid"
+  },
+  "labelMetric": {
+    "message": "Sorteeri"
+  },
+  "labelDirection": {
+    "message": "Järjekord"
+  },
+  "dirDesc": {
+    "message": "Kahanev"
+  },
+  "dirAsc": {
+    "message": "Kasvav"
+  },
+  "fieldOff": {
+    "message": "Välja lülitatud"
+  },
+  "fieldViews": {
+    "message": "Vaatamised"
+  },
+  "fieldViewsReels": {
+    "message": "Vaatamised (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Meeldimised"
+  },
+  "fieldComments": {
+    "message": "Kommentaarid"
+  },
+  "fieldShares": {
+    "message": "Jagamised"
+  },
+  "fieldSaves": {
+    "message": "Salvestused"
+  },
+  "fieldDate": {
+    "message": "Üleslaadimise kuupäev"
+  },
+  "fieldDuration": {
+    "message": "Kestus"
+  },
+  "modInfoTtTitle": {
+    "message": "Video infomärgised"
+  },
+  "modInfoTtDesc": {
+    "message": "Vaatamised · meeldimised · kommentaarid"
+  },
+  "modInfoIgTitle": {
+    "message": "Postituse infomärgised"
+  },
+  "modInfoIgDesc": {
+    "message": "Meeldimised · kommentaarid · vaatamised"
+  },
+  "modDownloadTitle": {
+    "message": "Allalaadimisnupud"
+  },
+  "modDownloadTtDesc": {
+    "message": "Laadi video alla mp4-na"
+  },
+  "modDownloadIgDesc": {
+    "message": "Laadi alla Reels / fotod"
+  },
+  "modToolbarTitle": {
+    "message": "Lehel olev sorteerimisriba"
+  },
+  "modToolbarDesc": {
+    "message": "Tööriistariba ruudustiku kohal"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok voo sorteerija"
+  },
+  "loginFeat1": {
+    "message": "Sorteeri voog meeldimiste · vaatamiste · kuupäeva järgi"
+  },
+  "loginFeat2": {
+    "message": "Statistikamärgised igal postitusel"
+  },
+  "loginFeat3": {
+    "message": "Laadi Reels ja videod alla ühe klikiga"
+  },
+  "loginGoogle": {
+    "message": "Jätka Google'iga"
+  },
+  "loginError": {
+    "message": "Sisselogimine ebaõnnestus. Palun proovi uuesti."
+  },
+  "logout": {
+    "message": "Logi välja"
+  },
+  "extEmpty": {
+    "message": "Praegu pole laiendusi, mida näidata."
+  },
+  "extError": {
+    "message": "Laienduste laadimine ebaõnnestus. Kontrolli ühendust."
+  },
+  "extView": {
+    "message": "Vaata Chrome'is"
+  },
+  "toolbarSort": {
+    "message": "Sorteeri:"
+  },
+  "dlVideo": {
+    "message": "Laadi video alla"
+  },
+  "dlGeneric": {
+    "message": "Laadi alla"
+  },
+  "dlUnavailable": {
+    "message": "Video link pole saadaval. Laadi leht uuesti ja proovi uuesti."
+  },
+  "toolbarExport": {
+    "message": "Ekspordi CSV"
+  },
+  "csvNoData": {
+    "message": "Pole veel midagi eksportida — keri, et postitused laaditaks"
+  },
+  "countVideos": {
+    "message": "$1 videot",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 postitust",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Kuine"
+  },
+  "planYearly": {
+    "message": "Aastane"
+  },
+  "planSave": {
+    "message": "Säästa $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Varsti"
+  },
+  "plansFoot": {
+    "message": "Turvaline makse avaneb uuel vahelehel."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Laadi kõik"
+  },
+  "frxLoadAllTitle": {
+    "message": "Laadi kõik postitused automaatselt"
+  },
+  "frxFilter": {
+    "message": "Näita"
+  },
+  "frxFilterAll": {
+    "message": "Kõik postitused"
+  },
+  "frxFilterTop": {
+    "message": "Parimad (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Viimased 7 päeva"
+  },
+  "frxFilter30": {
+    "message": "Viimased 30 päeva"
+  },
+  "frxFilter90": {
+    "message": "Viimased 90 päeva"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "See on Premiumi funktsioon"
+  },
+  "frxPremBody": {
+    "message": "Ava see funktsioon Premiumiga."
+  },
+  "frxPremLoadAll": {
+    "message": "Laadi kõik postitused ühe klõpsuga ja sorteeri kogu profiil."
+  },
+  "frxPremFilter": {
+    "message": "Filtreeri kuupäeva järgi või näita ainult oma parimaid postitusi."
+  },
+  "frxPremIg": {
+    "message": "Vaata ja sorteeri kõiki Instagrami postitusi, mitte ainult esimest $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Mitte praegu"
+  },
+  "frxPremGo": {
+    "message": "Hangi Premium"
+  },
+  "frxPremSignIn": {
+    "message": "Klõpsa tööriistaribal FeedRanki ikooni ja logi kõigepealt sisse."
+  },
+  "frxStop": {
+    "message": "Peata"
+  },
+  "frxLoading": {
+    "message": "Kõiki postitusi laaditakse…"
+  },
+  "frxCounter": {
+    "message": "$1 postitust laaditud · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Kõik laaditud: $1 postitust",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Nüüd saad neid sortida, filtreerida või eksportida."
+  },
+  "frxTimesTitle": {
+    "message": "$1 sinu tavaline postitus",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Tasuta eelvaade: esimesed $1 postitust",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Ava kõik"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Veel"
+  },
+  "loginPrivacy": {
+    "message": "Me ei küsi kunagi sinu TikToki ega Instagrami parooli."
+  },
+  "signOutTitle": {
+    "message": "Kas logida FeedRankist välja?"
+  },
+  "signOutText": {
+    "message": "Saad igal ajal uuesti sisse logida. Sinu sortimisseaded jäävad sellesse seadmesse."
+  },
+  "cancel": {
+    "message": "Tühista"
+  },
+  "premStrip": {
+    "message": "Premium · Piiranguteta"
+  },
+  "premTitle": {
+    "message": "Ava kõik"
+  },
+  "premLead": {
+    "message": "Laadi kogu profiil ühe klõpsuga ja filtreeri nii, nagu soovid."
+  },
+  "premFeat1": {
+    "message": "Laadi kõik postitused ühe klõpsuga"
+  },
+  "premFeat2": {
+    "message": "Filtreeri kuupäeva või parimate järgi"
+  },
+  "premFeat3": {
+    "message": "Kõik Instagrami postitused"
+  },
+  "premLimitNote": {
+    "message": "Instagram: esimesed $1 postitust",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/kuus",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Arve $1 aastas",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Hangi Premium"
+  },
+  "premPricesError": {
+    "message": "Hindade laadimine ebaõnnestus. Kontrolli ühendust ja proovi uuesti."
+  },
+  "premSoonNote": {
+    "message": "Paketid tulevad varsti. Vaata varsti uuesti."
+  },
+  "retry": {
+    "message": "Proovi uuesti"
+  },
+  "memberTitle": {
+    "message": "Premium on aktiivne"
+  },
+  "memberLead": {
+    "message": "Kõik on avatud. Piiranguid pole."
+  },
+  "memberManage": {
+    "message": "Halda paketti"
+  },
+  "signInAgainTitle": {
+    "message": "Logi uuesti sisse"
+  },
+  "signInAgainText": {
+    "message": "Me ei leidnud sinu konto andmeid. Logi välja ja uuesti sisse, et jätkata."
+  },
+  "moreTitle": {
+    "message": "Veel tööriistu meilt"
+  },
+  "moreLead": {
+    "message": "Teised laiendused, mis sulle meeldida võivad."
+  }
+}

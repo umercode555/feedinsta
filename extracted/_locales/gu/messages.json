@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok પોસ્ટ સોર્ટ કરનાર"
+  },
+  "extShortName": {
+    "message": "Reels સોર્ટર"
+  },
+  "extDesc": {
+    "message": "Instagram & TikTok ફીડને લાઈક, વ્યૂ, કોમેન્ટ કે તારીખ પ્રમાણે સોર્ट કરો. પોસ્ટ સ્ટેટ્સ જુઓ, વાયરલ કન્ટેન્ટ શોધો. ફ્રી, સાઈન-અપ વગર."
+  },
+  "brandSub": {
+    "message": "ફીડ સોર્ટર"
+  },
+  "sectionSort": {
+    "message": "સોર્ટિંગ"
+  },
+  "sectionModules": {
+    "message": "મોડ્યૂલ્સ"
+  },
+  "labelMetric": {
+    "message": "આ પ્રમાણે સોર્ટ કરો"
+  },
+  "labelDirection": {
+    "message": "ક્રમ"
+  },
+  "dirDesc": {
+    "message": "ઉતરતા ક્રમમાં"
+  },
+  "dirAsc": {
+    "message": "ચઢતા ક્રમમાં"
+  },
+  "fieldOff": {
+    "message": "બંધ"
+  },
+  "fieldViews": {
+    "message": "વ્યૂ"
+  },
+  "fieldViewsReels": {
+    "message": "વ્યૂ (Reels)"
+  },
+  "fieldLikes": {
+    "message": "લાઈક"
+  },
+  "fieldComments": {
+    "message": "કોમેન્ટ"
+  },
+  "fieldShares": {
+    "message": "શેર"
+  },
+  "fieldSaves": {
+    "message": "સેવ"
+  },
+  "fieldDate": {
+    "message": "અપલોડ તારીખ"
+  },
+  "fieldDuration": {
+    "message": "સમયગાળો"
+  },
+  "modInfoTtTitle": {
+    "message": "વિડિયો માહિતી બેજ"
+  },
+  "modInfoTtDesc": {
+    "message": "વ્યૂ · લાઈક · કોમેન્ટ"
+  },
+  "modInfoIgTitle": {
+    "message": "પોસ્ટ માહિતી બેજ"
+  },
+  "modInfoIgDesc": {
+    "message": "લાઈક · કોમેન્ટ · વ્યૂ"
+  },
+  "modDownloadTitle": {
+    "message": "ડાઉનલોડ બટન"
+  },
+  "modDownloadTtDesc": {
+    "message": "વિડિયો mp4 તરીકે ડાઉનલોડ કરો"
+  },
+  "modDownloadIgDesc": {
+    "message": "Reels / ફોટા ડાઉનલોડ કરો"
+  },
+  "modToolbarTitle": {
+    "message": "પેજ પર સોર્ટ બાર"
+  },
+  "modToolbarDesc": {
+    "message": "ગ્રિડ ઉપર ટૂલબાર"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok ફીડ સોર્ટર"
+  },
+  "loginFeat1": {
+    "message": "ફીડને લાઈક · વ્યૂ · તારીખ પ્રમાણે સોર્ટ કરો"
+  },
+  "loginFeat2": {
+    "message": "દરેક પોસ્ટ પર સ્ટેટ બેજ"
+  },
+  "loginFeat3": {
+    "message": "એક ક્લિકમાં Reels અને વિડિયો ડાઉનલોડ કરો"
+  },
+  "loginGoogle": {
+    "message": "Google સાથે ચાલુ રાખો"
+  },
+  "loginError": {
+    "message": "સાઈન-ઈન નિષ્ફળ. કૃપા કરી ફરી પ્રયાસ કરો."
+  },
+  "logout": {
+    "message": "સાઈન આઉટ"
+  },
+  "extEmpty": {
+    "message": "અત્યારે બતાવવા માટે કોઈ એક્સટેન્શન નથી."
+  },
+  "extError": {
+    "message": "એક્સટેન્શન લોડ ન થઈ શક્યા. તમારું કનેક્શન તપાસો."
+  },
+  "extView": {
+    "message": "Chrome માં જુઓ"
+  },
+  "toolbarSort": {
+    "message": "સોર્ટ:"
+  },
+  "dlVideo": {
+    "message": "વિડિયો ડાઉનલોડ કરો"
+  },
+  "dlGeneric": {
+    "message": "ડાઉનલોડ"
+  },
+  "dlUnavailable": {
+    "message": "વીડિયો લિંક ઉપલબ્ધ નથી. પેજ ફરીથી લોડ કરીને ફરી પ્રયાસ કરો."
+  },
+  "toolbarExport": {
+    "message": "CSV નિકાસ કરો"
+  },
+  "csvNoData": {
+    "message": "હજી નિકાસ કરવા જેવું કંઈ નથી — પોસ્ટ લોડ કરવા સ્ક્રોલ કરો"
+  },
+  "countVideos": {
+    "message": "$1 વીડિયો",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 પોસ્ટ",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "માસિક"
+  },
+  "planYearly": {
+    "message": "વાર્ષિક"
+  },
+  "planSave": {
+    "message": "$1% બચત",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "ટૂંક સમયમાં"
+  },
+  "plansFoot": {
+    "message": "સુરક્ષિત ચુકવણી નવા ટૅબમાં ખૂલશે."
+  },
+  "planBadgePremium": {
+    "message": "પ્રીમિયમ"
+  },
+  "frxLoadAll": {
+    "message": "બધું લોડ કરો"
+  },
+  "frxLoadAllTitle": {
+    "message": "દરેક પોસ્ટ આપોઆપ લોડ કરો"
+  },
+  "frxFilter": {
+    "message": "બતાવો"
+  },
+  "frxFilterAll": {
+    "message": "બધી પોસ્ટ"
+  },
+  "frxFilterTop": {
+    "message": "ટોપ પોસ્ટ (2×+)"
+  },
+  "frxFilter7": {
+    "message": "છેલ્લા 7 દિવસ"
+  },
+  "frxFilter30": {
+    "message": "છેલ્લા 30 દિવસ"
+  },
+  "frxFilter90": {
+    "message": "છેલ્લા 90 દિવસ"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (પ્રીમિયમ)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "આ પ્રીમિયમ ફીચર છે"
+  },
+  "frxPremBody": {
+    "message": "પ્રીમિયમ સાથે આ ફીચર અનલૉક કરો."
+  },
+  "frxPremLoadAll": {
+    "message": "એક ક્લિકમાં દરેક પોસ્ટ લોડ કરો, પછી આખી પ્રોફાઇલ સોર્ટ કરો."
+  },
+  "frxPremFilter": {
+    "message": "તારીખ પ્રમાણે ફિલ્ટર કરો, અથવા ફક્ત ટોપ પોસ્ટ જુઓ."
+  },
+  "frxPremIg": {
+    "message": "Instagram ની દરેક પોસ્ટ જુઓ અને સોર્ટ કરો, ફક્ત પહેલી $1 નહીં.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "અત્યારે નહીં"
+  },
+  "frxPremGo": {
+    "message": "પ્રીમિયમ મેળવો"
+  },
+  "frxPremSignIn": {
+    "message": "ટૂલબારમાં FeedRank આઇકન પર ક્લિક કરો અને પહેલા સાઈન ઈન કરો."
+  },
+  "frxStop": {
+    "message": "રોકો"
+  },
+  "frxLoading": {
+    "message": "બધી પોસ્ટ લોડ થઈ રહી છે…"
+  },
+  "frxCounter": {
+    "message": "$1 પોસ્ટ લોડ થઈ · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "બધું લોડ થયું: $1 પોસ્ટ",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "હવે સોર્ટ, ફિલ્ટર કે એક્સપોર્ટ કરો."
+  },
+  "frxTimesTitle": {
+    "message": "તમારી સામાન્ય પોસ્ટ કરતાં $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "મફત પ્રીવ્યૂ: પહેલી $1 પોસ્ટ",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "બધું અનલૉક કરો"
+  },
+  "tabPremium": {
+    "message": "પ્રીમિયમ"
+  },
+  "tabMore": {
+    "message": "વધુ ટૂલ્સ"
+  },
+  "loginPrivacy": {
+    "message": "અમે તમારો TikTok કે Instagram પાસવર્ડ ક્યારેય માંગતા નથી."
+  },
+  "signOutTitle": {
+    "message": "FeedRank માંથી સાઈન આઉટ કરવું છે?"
+  },
+  "signOutText": {
+    "message": "તમે ગમે ત્યારે ફરી સાઈન ઈન કરી શકો છો. તમારી સોર્ટિંગ સેટિંગ્સ આ ડિવાઇસ પર જ રહેશે."
+  },
+  "cancel": {
+    "message": "રદ કરો"
+  },
+  "premStrip": {
+    "message": "પ્રીમિયમ · મર્યાદા નહીં"
+  },
+  "premTitle": {
+    "message": "બધું અનલૉક કરો"
+  },
+  "premLead": {
+    "message": "એક ક્લિકમાં આખી પ્રોફાઇલ લોડ કરો અને તમારી રીતે ફિલ્ટર કરો."
+  },
+  "premFeat1": {
+    "message": "એક ક્લિકમાં બધી પોસ્ટ લોડ કરો"
+  },
+  "premFeat2": {
+    "message": "તારીખ કે ટોપ પોસ્ટથી ફિલ્ટર કરો"
+  },
+  "premFeat3": {
+    "message": "Instagram ની દરેક પોસ્ટ"
+  },
+  "premLimitNote": {
+    "message": "Instagram: પહેલી $1 પોસ્ટ",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/મહિને",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "વર્ષમાં એકવાર $1 બિલ",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "પ્રીમિયમ મેળવો"
+  },
+  "premPricesError": {
+    "message": "કિંમતો લોડ થઈ શકી નથી. કનેક્શન તપાસી ફરી પ્રયાસ કરો."
+  },
+  "premSoonNote": {
+    "message": "પ્લાન ટૂંક સમયમાં આવી રહ્યા છે. થોડી વારમાં ફરી જુઓ."
+  },
+  "retry": {
+    "message": "ફરી પ્રયાસ"
+  },
+  "memberTitle": {
+    "message": "પ્રીમિયમ ચાલુ છે"
+  },
+  "memberLead": {
+    "message": "બધું અનલૉક છે. કોઈ મર્યાદા નહીં."
+  },
+  "memberManage": {
+    "message": "પ્લાન મેનેજ કરો"
+  },
+  "signInAgainTitle": {
+    "message": "કૃપા કરી ફરી સાઈન ઈન કરો"
+  },
+  "signInAgainText": {
+    "message": "અમને તમારા ખાતાની માહિતી મળી નથી. ચાલુ રાખવા સાઈન આઉટ કરીને ફરી સાઈન ઈન કરો."
+  },
+  "moreTitle": {
+    "message": "અમારા વધુ ટૂલ્સ"
+  },
+  "moreLead": {
+    "message": "બીજા એક્સટેન્શન જે તમને ગમી શકે."
+  }
+}

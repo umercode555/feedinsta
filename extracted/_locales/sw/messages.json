@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Kipanga Machapisho"
+  },
+  "extShortName": {
+    "message": "Kipanga Reels"
+  },
+  "extDesc": {
+    "message": "Panga feed za Instagram & TikTok kwa likes, views, maoni au tarehe. Ona takwimu za chapisho na pata maudhui viral bila malipo."
+  },
+  "brandSub": {
+    "message": "Kipanga Feed"
+  },
+  "sectionSort": {
+    "message": "Upangaji"
+  },
+  "sectionModules": {
+    "message": "Moduli"
+  },
+  "labelMetric": {
+    "message": "Panga kwa"
+  },
+  "labelDirection": {
+    "message": "Mpangilio"
+  },
+  "dirDesc": {
+    "message": "Kushuka"
+  },
+  "dirAsc": {
+    "message": "Kupanda"
+  },
+  "fieldOff": {
+    "message": "Imezimwa"
+  },
+  "fieldViews": {
+    "message": "Views"
+  },
+  "fieldViewsReels": {
+    "message": "Views (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Likes"
+  },
+  "fieldComments": {
+    "message": "Maoni"
+  },
+  "fieldShares": {
+    "message": "Kushiriki"
+  },
+  "fieldSaves": {
+    "message": "Kuhifadhi"
+  },
+  "fieldDate": {
+    "message": "Tarehe ya kupakia"
+  },
+  "fieldDuration": {
+    "message": "Muda"
+  },
+  "modInfoTtTitle": {
+    "message": "Beji za taarifa za video"
+  },
+  "modInfoTtDesc": {
+    "message": "Views · likes · maoni"
+  },
+  "modInfoIgTitle": {
+    "message": "Beji za taarifa za chapisho"
+  },
+  "modInfoIgDesc": {
+    "message": "Likes · maoni · views"
+  },
+  "modDownloadTitle": {
+    "message": "Vitufe vya kupakua"
+  },
+  "modDownloadTtDesc": {
+    "message": "Pakua video kama mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Pakua Reels / picha"
+  },
+  "modToolbarTitle": {
+    "message": "Upau wa kupanga ukurasani"
+  },
+  "modToolbarDesc": {
+    "message": "Upau wa zana juu ya gridi"
+  },
+  "loginTagline": {
+    "message": "Kipanga Feed za Instagram & TikTok"
+  },
+  "loginFeat1": {
+    "message": "Panga feed kwa likes · views · tarehe"
+  },
+  "loginFeat2": {
+    "message": "Beji za takwimu kwenye kila chapisho"
+  },
+  "loginFeat3": {
+    "message": "Pakua Reels na video kwa mbofyo mmoja"
+  },
+  "loginGoogle": {
+    "message": "Endelea na Google"
+  },
+  "loginError": {
+    "message": "Kuingia kumeshindwa. Tafadhali jaribu tena."
+  },
+  "logout": {
+    "message": "Toka"
+  },
+  "extEmpty": {
+    "message": "Hakuna viendelezi vya kuonyesha kwa sasa."
+  },
+  "extError": {
+    "message": "Imeshindwa kupakia viendelezi. Angalia muunganisho wako."
+  },
+  "extView": {
+    "message": "Tazama katika Chrome"
+  },
+  "toolbarSort": {
+    "message": "Panga:"
+  },
+  "dlVideo": {
+    "message": "Pakua video"
+  },
+  "dlGeneric": {
+    "message": "Pakua"
+  },
+  "dlUnavailable": {
+    "message": "Kiungo cha video hakipatikani. Pakia ukurasa upya kisha ujaribu tena."
+  },
+  "toolbarExport": {
+    "message": "Hamisha CSV"
+  },
+  "csvNoData": {
+    "message": "Bado hakuna cha kuhamisha — sogeza ili kupakia machapisho"
+  },
+  "countVideos": {
+    "message": "Video $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "Machapisho $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Kila mwezi"
+  },
+  "planYearly": {
+    "message": "Kila mwaka"
+  },
+  "planSave": {
+    "message": "Okoa $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Hivi karibuni"
+  },
+  "plansFoot": {
+    "message": "Malipo salama hufunguka katika kichupo kipya."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Pakia zote"
+  },
+  "frxLoadAllTitle": {
+    "message": "Pakia kila chapisho kiotomatiki"
+  },
+  "frxFilter": {
+    "message": "Onyesha"
+  },
+  "frxFilterAll": {
+    "message": "Machapisho yote"
+  },
+  "frxFilterTop": {
+    "message": "Bora zaidi (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Siku 7 zilizopita"
+  },
+  "frxFilter30": {
+    "message": "Siku 30 zilizopita"
+  },
+  "frxFilter90": {
+    "message": "Siku 90 zilizopita"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Hiki ni kipengele cha Premium"
+  },
+  "frxPremBody": {
+    "message": "Fungua kipengele hiki kwa Premium."
+  },
+  "frxPremLoadAll": {
+    "message": "Pakia kila chapisho kwa mbofyo mmoja, kisha panga wasifu mzima."
+  },
+  "frxPremFilter": {
+    "message": "Chuja kwa tarehe, au onyesha bora zaidi tu."
+  },
+  "frxPremIg": {
+    "message": "Tazama na upange kila chapisho la Instagram, si tu machapisho $1 ya kwanza.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Si sasa"
+  },
+  "frxPremGo": {
+    "message": "Pata Premium"
+  },
+  "frxPremSignIn": {
+    "message": "Bofya aikoni ya FeedRank kwenye upau wa zana kisha ingia kwanza."
+  },
+  "frxStop": {
+    "message": "Simamisha"
+  },
+  "frxLoading": {
+    "message": "Inapakia machapisho yote…"
+  },
+  "frxCounter": {
+    "message": "Machapisho $1 yamepakiwa · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Yote yamepakiwa: machapisho $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Sasa yapange, yachuje au yahamishe."
+  },
+  "frxTimesTitle": {
+    "message": "$1 ya chapisho lako la kawaida",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Hakiki bila malipo: machapisho $1 ya kwanza",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Fungua yote"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Zaidi"
+  },
+  "loginPrivacy": {
+    "message": "Hatuombi kamwe nenosiri lako la TikTok au Instagram."
+  },
+  "signOutTitle": {
+    "message": "Kuondoka kwenye FeedRank?"
+  },
+  "signOutText": {
+    "message": "Unaweza kuingia tena wakati wowote. Mipangilio yako ya upangaji hubaki kwenye kifaa hiki."
+  },
+  "cancel": {
+    "message": "Ghairi"
+  },
+  "premStrip": {
+    "message": "Premium · Bila kikomo"
+  },
+  "premTitle": {
+    "message": "Fungua kila kitu"
+  },
+  "premLead": {
+    "message": "Pakia wasifu mzima kwa mbofyo mmoja na uchuje upendavyo."
+  },
+  "premFeat1": {
+    "message": "Pakia machapisho yote kwa mbofyo mmoja"
+  },
+  "premFeat2": {
+    "message": "Chuja kwa tarehe au bora zaidi"
+  },
+  "premFeat3": {
+    "message": "Kila chapisho la Instagram"
+  },
+  "premLimitNote": {
+    "message": "Instagram: machapisho $1 ya kwanza",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/mwezi",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Utatozwa $1 kwa mwaka",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Pata Premium"
+  },
+  "premPricesError": {
+    "message": "Imeshindwa kupakia bei. Angalia mtandao wako ujaribu tena."
+  },
+  "premSoonNote": {
+    "message": "Mipango inakuja hivi karibuni. Rudi baadaye kidogo."
+  },
+  "retry": {
+    "message": "Jaribu tena"
+  },
+  "memberTitle": {
+    "message": "Premium inatumika"
+  },
+  "memberLead": {
+    "message": "Kila kitu kimefunguliwa. Bila kikomo."
+  },
+  "memberManage": {
+    "message": "Dhibiti mpango"
+  },
+  "signInAgainTitle": {
+    "message": "Tafadhali ingia tena"
+  },
+  "signInAgainText": {
+    "message": "Hatukupata taarifa za akaunti yako. Toka kisha uingie tena ili uendelee."
+  },
+  "moreTitle": {
+    "message": "Zana zaidi kutoka kwetu"
+  },
+  "moreLead": {
+    "message": "Viendelezi vingine unavyoweza kupenda."
+  }
+}

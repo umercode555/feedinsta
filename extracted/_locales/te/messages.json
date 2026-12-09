@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok ఫీడ్ సార్టర్"
+  },
+  "extShortName": {
+    "message": "Reels సార్టర్"
+  },
+  "extDesc": {
+    "message": "Instagram & TikTok ఫీడ్‌ను లైక్‌లు, వ్యూస్, కామెంట్‌లు, షేర్లు లేదా తేదీ ప్రకారం సార్ట్ చేయండి. వైరల్ పోస్ట్‌లను ఉచితంగా చూడండి."
+  },
+  "brandSub": {
+    "message": "ఫీడ్ సార్టర్"
+  },
+  "sectionSort": {
+    "message": "సార్టింగ్"
+  },
+  "sectionModules": {
+    "message": "మాడ్యూల్స్"
+  },
+  "labelMetric": {
+    "message": "దీని ప్రకారం సార్ట్ చేయండి"
+  },
+  "labelDirection": {
+    "message": "క్రమం"
+  },
+  "dirDesc": {
+    "message": "అవరోహణ"
+  },
+  "dirAsc": {
+    "message": "ఆరోహణ"
+  },
+  "fieldOff": {
+    "message": "ఆఫ్ చేయబడింది"
+  },
+  "fieldViews": {
+    "message": "వ్యూస్"
+  },
+  "fieldViewsReels": {
+    "message": "వ్యూస్ (Reels)"
+  },
+  "fieldLikes": {
+    "message": "లైక్‌లు"
+  },
+  "fieldComments": {
+    "message": "కామెంట్‌లు"
+  },
+  "fieldShares": {
+    "message": "షేర్లు"
+  },
+  "fieldSaves": {
+    "message": "సేవ్‌లు"
+  },
+  "fieldDate": {
+    "message": "అప్‌లోడ్ తేదీ"
+  },
+  "fieldDuration": {
+    "message": "నిడివి"
+  },
+  "modInfoTtTitle": {
+    "message": "వీడియో సమాచార బ్యాడ్జ్‌లు"
+  },
+  "modInfoTtDesc": {
+    "message": "వ్యూస్ · లైక్‌లు · కామెంట్‌లు"
+  },
+  "modInfoIgTitle": {
+    "message": "పోస్ట్ సమాచార బ్యాడ్జ్‌లు"
+  },
+  "modInfoIgDesc": {
+    "message": "లైక్‌లు · కామెంట్‌లు · వ్యూస్"
+  },
+  "modDownloadTitle": {
+    "message": "డౌన్‌లోడ్ బటన్‌లు"
+  },
+  "modDownloadTtDesc": {
+    "message": "వీడియోను mp4 గా డౌన్‌లోడ్ చేయండి"
+  },
+  "modDownloadIgDesc": {
+    "message": "Reels / ఫోటోలను డౌన్‌లోడ్ చేయండి"
+  },
+  "modToolbarTitle": {
+    "message": "పేజీలో సార్ట్ బార్"
+  },
+  "modToolbarDesc": {
+    "message": "గ్రిడ్ పైన టూల్‌బార్"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok ఫీడ్ సార్టర్"
+  },
+  "loginFeat1": {
+    "message": "ఫీడ్‌లను లైక్‌లు · వ్యూస్ · తేదీ ప్రకారం సార్ట్ చేయండి"
+  },
+  "loginFeat2": {
+    "message": "ప్రతి పోస్ట్‌పై స్టాట్ బ్యాడ్జ్‌లు"
+  },
+  "loginFeat3": {
+    "message": "ఒక్క క్లిక్‌లో Reels & వీడియోలను డౌన్‌లోడ్ చేయండి"
+  },
+  "loginGoogle": {
+    "message": "Google తో కొనసాగించండి"
+  },
+  "loginError": {
+    "message": "సైన్ ఇన్ విఫలమైంది. దయచేసి మళ్లీ ప్రయత్నించండి."
+  },
+  "logout": {
+    "message": "సైన్ అవుట్"
+  },
+  "extEmpty": {
+    "message": "ప్రస్తుతం చూపించడానికి ఎక్స్‌టెన్షన్‌లు లేవు."
+  },
+  "extError": {
+    "message": "ఎక్స్‌టెన్షన్‌లను లోడ్ చేయడం సాధ్యం కాలేదు. మీ కనెక్షన్‌ను తనిఖీ చేయండి."
+  },
+  "extView": {
+    "message": "Chrome లో చూడండి"
+  },
+  "toolbarSort": {
+    "message": "సార్ట్:"
+  },
+  "dlVideo": {
+    "message": "వీడియోను డౌన్‌లోడ్ చేయండి"
+  },
+  "dlGeneric": {
+    "message": "డౌన్‌లోడ్"
+  },
+  "dlUnavailable": {
+    "message": "వీడియో లింక్ అందుబాటులో లేదు. పేజీని రీలోడ్ చేసి మళ్లీ ప్రయత్నించండి."
+  },
+  "toolbarExport": {
+    "message": "CSV ఎగుమతి"
+  },
+  "csvNoData": {
+    "message": "ఇంకా ఎగుమతి చేయడానికి ఏమీ లేదు — పోస్ట్‌లను లోడ్ చేయడానికి స్క్రోల్ చేయండి"
+  },
+  "countVideos": {
+    "message": "$1 వీడియోలు",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 పోస్ట్‌లు",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "నెలవారీ"
+  },
+  "planYearly": {
+    "message": "వార్షిక"
+  },
+  "planSave": {
+    "message": "$1% ఆదా",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "త్వరలో"
+  },
+  "plansFoot": {
+    "message": "సురక్షిత చెల్లింపు కొత్త ట్యాబ్‌లో తెరుచుకుంటుంది."
+  },
+  "planBadgePremium": {
+    "message": "ప్రీమియం"
+  },
+  "frxLoadAll": {
+    "message": "అన్నీ లోడ్ చేయి"
+  },
+  "frxLoadAllTitle": {
+    "message": "ప్రతి పోస్ట్‌ను ఆటోమేటిక్‌గా లోడ్ చేయండి"
+  },
+  "frxFilter": {
+    "message": "చూపించు"
+  },
+  "frxFilterAll": {
+    "message": "అన్ని పోస్ట్‌లు"
+  },
+  "frxFilterTop": {
+    "message": "టాప్ పోస్ట్‌లు (2×+)"
+  },
+  "frxFilter7": {
+    "message": "గత 7 రోజులు"
+  },
+  "frxFilter30": {
+    "message": "గత 30 రోజులు"
+  },
+  "frxFilter90": {
+    "message": "గత 90 రోజులు"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (ప్రీమియం)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "ఇది ప్రీమియం ఫీచర్"
+  },
+  "frxPremBody": {
+    "message": "ప్రీమియంతో ఈ ఫీచర్‌ను అన్‌లాక్ చేయండి."
+  },
+  "frxPremLoadAll": {
+    "message": "ఒక్క క్లిక్‌తో ప్రతి పోస్ట్‌ను లోడ్ చేసి, మొత్తం ప్రొఫైల్‌ను సార్ట్ చేయండి."
+  },
+  "frxPremFilter": {
+    "message": "తేదీ ప్రకారం ఫిల్టర్ చేయండి, లేదా టాప్ పోస్ట్‌లను మాత్రమే చూడండి."
+  },
+  "frxPremIg": {
+    "message": "Instagram లోని ప్రతి పోస్ట్‌ను చూసి సార్ట్ చేయండి, మొదటి $1 మాత్రమే కాదు.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "ఇప్పుడు కాదు"
+  },
+  "frxPremGo": {
+    "message": "ప్రీమియం పొందండి"
+  },
+  "frxPremSignIn": {
+    "message": "టూల్‌బార్‌లోని FeedRank చిహ్నంపై క్లిక్ చేసి, ముందు సైన్ ఇన్ చేయండి."
+  },
+  "frxStop": {
+    "message": "ఆపండి"
+  },
+  "frxLoading": {
+    "message": "అన్ని పోస్ట్‌లు లోడ్ అవుతున్నాయి…"
+  },
+  "frxCounter": {
+    "message": "$1 పోస్ట్‌లు లోడ్ అయ్యాయి · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "అన్నీ లోడ్ అయ్యాయి: $1 పోస్ట్‌లు",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "ఇప్పుడు సార్ట్, ఫిల్టర్ లేదా ఎక్స్‌పోర్ట్ చేయండి."
+  },
+  "frxTimesTitle": {
+    "message": "మీ సాధారణ పోస్ట్‌కు $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "ఉచిత ప్రివ్యూ: మొదటి $1 పోస్ట్‌లు",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "అన్నీ అన్‌లాక్ చేయండి"
+  },
+  "tabPremium": {
+    "message": "ప్రీమియం"
+  },
+  "tabMore": {
+    "message": "మరిన్ని"
+  },
+  "loginPrivacy": {
+    "message": "మీ TikTok లేదా Instagram పాస్‌వర్డ్‌ను మేము ఎప్పుడూ అడగము."
+  },
+  "signOutTitle": {
+    "message": "FeedRank నుండి సైన్ అవుట్ అవ్వాలా?"
+  },
+  "signOutText": {
+    "message": "మీరు ఎప్పుడైనా మళ్లీ సైన్ ఇన్ చేయవచ్చు. మీ సార్టింగ్ సెట్టింగ్‌లు ఈ పరికరంలోనే ఉంటాయి."
+  },
+  "cancel": {
+    "message": "రద్దు చేయి"
+  },
+  "premStrip": {
+    "message": "ప్రీమియం · పరిమితి లేదు"
+  },
+  "premTitle": {
+    "message": "అన్నింటినీ అన్‌లాక్ చేయండి"
+  },
+  "premLead": {
+    "message": "ఒక్క క్లిక్‌తో మొత్తం ప్రొఫైల్‌ను లోడ్ చేసి, మీకు నచ్చినట్లు ఫిల్టర్ చేయండి."
+  },
+  "premFeat1": {
+    "message": "ఒక్క క్లిక్‌తో అన్ని పోస్ట్‌లను లోడ్ చేయండి"
+  },
+  "premFeat2": {
+    "message": "తేదీ లేదా టాప్ పోస్ట్‌ల ప్రకారం ఫిల్టర్"
+  },
+  "premFeat3": {
+    "message": "Instagram లోని ప్రతి పోస్ట్"
+  },
+  "premLimitNote": {
+    "message": "Instagram: మొదటి $1 పోస్ట్‌లు",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/నెల",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "ఏడాదికి ఒకసారి $1 బిల్",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "ప్రీమియం పొందండి"
+  },
+  "premPricesError": {
+    "message": "ధరలను లోడ్ చేయలేకపోయాం. కనెక్షన్ తనిఖీ చేసి మళ్లీ ప్రయత్నించండి."
+  },
+  "premSoonNote": {
+    "message": "ప్లాన్‌లు త్వరలో వస్తున్నాయి. కొంత సేపటి తర్వాత చూడండి."
+  },
+  "retry": {
+    "message": "ప్రయత్నించు"
+  },
+  "memberTitle": {
+    "message": "ప్రీమియం యాక్టివ్‌గా ఉంది"
+  },
+  "memberLead": {
+    "message": "అన్నీ అన్‌లాక్ అయ్యాయి. పరిమితి లేదు."
+  },
+  "memberManage": {
+    "message": "ప్లాన్ నిర్వహించండి"
+  },
+  "signInAgainTitle": {
+    "message": "దయచేసి మళ్లీ సైన్ ఇన్ చేయండి"
+  },
+  "signInAgainText": {
+    "message": "మీ ఖాతా వివరాలు కనిపించలేదు. కొనసాగడానికి సైన్ అవుట్ చేసి, మళ్లీ సైన్ ఇన్ చేయండి."
+  },
+  "moreTitle": {
+    "message": "మా మరిన్ని టూల్స్"
+  },
+  "moreLead": {
+    "message": "మీకు నచ్చే ఇతర ఎక్స్‌టెన్షన్‌లు."
+  }
+}

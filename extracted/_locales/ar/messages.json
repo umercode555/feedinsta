@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – ترتيب منشورات وReels على Instagram و TikTok"
+  },
+  "extShortName": {
+    "message": "ترتيب Reels"
+  },
+  "extDesc": {
+    "message": "رتّب فيد Instagram و TikTok حسب الإعجابات والمشاهدات والتعليقات أو التاريخ. اعرف الأكثر مشاهدة والمحتوى الفيروسي مجانًا."
+  },
+  "brandSub": {
+    "message": "أداة ترتيب الفيد"
+  },
+  "sectionSort": {
+    "message": "الترتيب"
+  },
+  "sectionModules": {
+    "message": "الوحدات"
+  },
+  "labelMetric": {
+    "message": "ترتيب حسب"
+  },
+  "labelDirection": {
+    "message": "الاتجاه"
+  },
+  "dirDesc": {
+    "message": "تنازلي"
+  },
+  "dirAsc": {
+    "message": "تصاعدي"
+  },
+  "fieldOff": {
+    "message": "معطّل"
+  },
+  "fieldViews": {
+    "message": "المشاهدات"
+  },
+  "fieldViewsReels": {
+    "message": "المشاهدات (Reels)"
+  },
+  "fieldLikes": {
+    "message": "الإعجابات"
+  },
+  "fieldComments": {
+    "message": "التعليقات"
+  },
+  "fieldShares": {
+    "message": "المشاركات"
+  },
+  "fieldSaves": {
+    "message": "المحفوظات"
+  },
+  "fieldDate": {
+    "message": "تاريخ النشر"
+  },
+  "fieldDuration": {
+    "message": "المدة"
+  },
+  "modInfoTtTitle": {
+    "message": "شارات معلومات الفيديو"
+  },
+  "modInfoTtDesc": {
+    "message": "المشاهدات · الإعجابات · التعليقات"
+  },
+  "modInfoIgTitle": {
+    "message": "شارات معلومات المنشور"
+  },
+  "modInfoIgDesc": {
+    "message": "الإعجابات · التعليقات · المشاهدات"
+  },
+  "modDownloadTitle": {
+    "message": "أزرار التنزيل"
+  },
+  "modDownloadTtDesc": {
+    "message": "تنزيل الفيديو بصيغة mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "تنزيل Reels / الصور"
+  },
+  "modToolbarTitle": {
+    "message": "شريط الترتيب داخل الصفحة"
+  },
+  "modToolbarDesc": {
+    "message": "شريط أدوات أعلى الشبكة"
+  },
+  "loginTagline": {
+    "message": "أداة ترتيب فيد Instagram و TikTok"
+  },
+  "loginFeat1": {
+    "message": "رتّب الفيد حسب الإعجابات · المشاهدات · التاريخ"
+  },
+  "loginFeat2": {
+    "message": "شارات إحصائية على كل منشور"
+  },
+  "loginFeat3": {
+    "message": "نزّل Reels والفيديوهات بنقرة واحدة"
+  },
+  "loginGoogle": {
+    "message": "المتابعة باستخدام Google"
+  },
+  "loginError": {
+    "message": "فشل تسجيل الدخول. يُرجى المحاولة مرة أخرى."
+  },
+  "logout": {
+    "message": "تسجيل الخروج"
+  },
+  "extEmpty": {
+    "message": "لا توجد إضافات للعرض حاليًا."
+  },
+  "extError": {
+    "message": "تعذّر تحميل الإضافات. تحقّق من اتصالك."
+  },
+  "extView": {
+    "message": "العرض في Chrome"
+  },
+  "toolbarSort": {
+    "message": "ترتيب:"
+  },
+  "dlVideo": {
+    "message": "تنزيل الفيديو"
+  },
+  "dlGeneric": {
+    "message": "تنزيل"
+  },
+  "dlUnavailable": {
+    "message": "تعذّر الحصول على رابط الفيديو. أعد تحميل الصفحة وحاول مرة أخرى."
+  },
+  "toolbarExport": {
+    "message": "تصدير CSV"
+  },
+  "csvNoData": {
+    "message": "لا يوجد ما يُصدَّر بعد — مرّر لتحميل المنشورات"
+  },
+  "countVideos": {
+    "message": "$1 فيديو",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 منشور",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "شهري"
+  },
+  "planYearly": {
+    "message": "سنوي"
+  },
+  "planSave": {
+    "message": "وفّر $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "قريبًا"
+  },
+  "plansFoot": {
+    "message": "تُفتح صفحة الدفع الآمن في تبويب جديد."
+  },
+  "planBadgePremium": {
+    "message": "بريميوم"
+  },
+  "frxLoadAll": {
+    "message": "تحميل الكل"
+  },
+  "frxLoadAllTitle": {
+    "message": "تحميل كل المنشورات تلقائيًا"
+  },
+  "frxFilter": {
+    "message": "عرض"
+  },
+  "frxFilterAll": {
+    "message": "كل المنشورات"
+  },
+  "frxFilterTop": {
+    "message": "الأفضل أداءً (2×+)"
+  },
+  "frxFilter7": {
+    "message": "آخر 7 أيام"
+  },
+  "frxFilter30": {
+    "message": "آخر 30 يومًا"
+  },
+  "frxFilter90": {
+    "message": "آخر 90 يومًا"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (بريميوم)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "هذه ميزة بريميوم"
+  },
+  "frxPremBody": {
+    "message": "افتح هذه الميزة مع بريميوم."
+  },
+  "frxPremLoadAll": {
+    "message": "حمّل كل المنشورات بنقرة واحدة ثم رتّب الحساب كاملًا."
+  },
+  "frxPremFilter": {
+    "message": "صفِّ حسب التاريخ أو اعرض الأفضل أداءً فقط."
+  },
+  "frxPremIg": {
+    "message": "شاهد ورتّب كل منشورات Instagram، لا أول $1 فقط.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "ليس الآن"
+  },
+  "frxPremGo": {
+    "message": "احصل على بريميوم"
+  },
+  "frxPremSignIn": {
+    "message": "انقر على أيقونة FeedRank في شريط الأدوات وسجّل الدخول أولًا."
+  },
+  "frxStop": {
+    "message": "إيقاف"
+  },
+  "frxLoading": {
+    "message": "جارٍ تحميل كل المنشورات…"
+  },
+  "frxCounter": {
+    "message": "تم تحميل $1 منشور · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "اكتمل التحميل: $1 منشور",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "الآن رتّبها أو صفّها أو صدّرها."
+  },
+  "frxTimesTitle": {
+    "message": "$1 منشورك المعتاد",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "معاينة مجانية: أول $1 منشور",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "افتح الكل"
+  },
+  "tabPremium": {
+    "message": "بريميوم"
+  },
+  "tabMore": {
+    "message": "المزيد"
+  },
+  "loginPrivacy": {
+    "message": "لا نطلب أبدًا كلمة مرور TikTok أو Instagram."
+  },
+  "signOutTitle": {
+    "message": "تسجيل الخروج من FeedRank؟"
+  },
+  "signOutText": {
+    "message": "يمكنك تسجيل الدخول مجددًا في أي وقت. تبقى إعدادات الترتيب على هذا الجهاز."
+  },
+  "cancel": {
+    "message": "إلغاء"
+  },
+  "premStrip": {
+    "message": "بريميوم · بلا حدود"
+  },
+  "premTitle": {
+    "message": "افتح كل المزايا"
+  },
+  "premLead": {
+    "message": "حمّل الحساب كاملًا بنقرة واحدة وصفّه كما تريد."
+  },
+  "premFeat1": {
+    "message": "حمّل كل المنشورات بنقرة واحدة"
+  },
+  "premFeat2": {
+    "message": "صفِّ حسب التاريخ أو الأفضل أداءً"
+  },
+  "premFeat3": {
+    "message": "كل منشورات Instagram"
+  },
+  "premLimitNote": {
+    "message": "Instagram: أول $1 منشور",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/شهر",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "تُحاسب $1 سنويًا",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "احصل على بريميوم"
+  },
+  "premPricesError": {
+    "message": "تعذّر تحميل الأسعار. تحقق من اتصالك وحاول مرة أخرى."
+  },
+  "premSoonNote": {
+    "message": "الباقات قادمة قريبًا. عاود الزيارة بعد قليل."
+  },
+  "retry": {
+    "message": "حاول مرة أخرى"
+  },
+  "memberTitle": {
+    "message": "بريميوم مفعّل"
+  },
+  "memberLead": {
+    "message": "كل شيء مفتوح. بلا حدود."
+  },
+  "memberManage": {
+    "message": "إدارة الخطة"
+  },
+  "signInAgainTitle": {
+    "message": "يُرجى تسجيل الدخول مرة أخرى"
+  },
+  "signInAgainText": {
+    "message": "لم نجد بيانات حسابك. سجّل الخروج ثم الدخول مجددًا للمتابعة."
+  },
+  "moreTitle": {
+    "message": "المزيد من أدواتنا"
+  },
+  "moreLead": {
+    "message": "إضافات أخرى قد تعجبك."
+  }
+}

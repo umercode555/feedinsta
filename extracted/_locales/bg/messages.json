@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Сортиране на публикации"
+  },
+  "extShortName": {
+    "message": "Reels Сортиране"
+  },
+  "extDesc": {
+    "message": "Сортирай Instagram & TikTok емисия по харесвания, гледания, коментари или дата. Виж статистики и намери вирални видеа. Безплатно."
+  },
+  "brandSub": {
+    "message": "Сортиране на емисия"
+  },
+  "sectionSort": {
+    "message": "Сортиране"
+  },
+  "sectionModules": {
+    "message": "Модули"
+  },
+  "labelMetric": {
+    "message": "Сортирай по"
+  },
+  "labelDirection": {
+    "message": "Ред"
+  },
+  "dirDesc": {
+    "message": "Низходящ"
+  },
+  "dirAsc": {
+    "message": "Възходящ"
+  },
+  "fieldOff": {
+    "message": "Изключено"
+  },
+  "fieldViews": {
+    "message": "Гледания"
+  },
+  "fieldViewsReels": {
+    "message": "Гледания (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Харесвания"
+  },
+  "fieldComments": {
+    "message": "Коментари"
+  },
+  "fieldShares": {
+    "message": "Споделяния"
+  },
+  "fieldSaves": {
+    "message": "Запазвания"
+  },
+  "fieldDate": {
+    "message": "Дата на качване"
+  },
+  "fieldDuration": {
+    "message": "Времетраене"
+  },
+  "modInfoTtTitle": {
+    "message": "Значки с инфо за видео"
+  },
+  "modInfoTtDesc": {
+    "message": "Гледания · харесвания · коментари"
+  },
+  "modInfoIgTitle": {
+    "message": "Значки с инфо за публикация"
+  },
+  "modInfoIgDesc": {
+    "message": "Харесвания · коментари · гледания"
+  },
+  "modDownloadTitle": {
+    "message": "Бутони за изтегляне"
+  },
+  "modDownloadTtDesc": {
+    "message": "Изтегли видео като mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Изтегли Reels / снимки"
+  },
+  "modToolbarTitle": {
+    "message": "Лента за сортиране в страницата"
+  },
+  "modToolbarDesc": {
+    "message": "Лента над решетката"
+  },
+  "loginTagline": {
+    "message": "Сортиране на Instagram & TikTok емисия"
+  },
+  "loginFeat1": {
+    "message": "Сортирай емисии по харесвания · гледания · дата"
+  },
+  "loginFeat2": {
+    "message": "Значки със статистика на всяка публикация"
+  },
+  "loginFeat3": {
+    "message": "Изтегли Reels и видеа с едно кликване"
+  },
+  "loginGoogle": {
+    "message": "Продължи с Google"
+  },
+  "loginError": {
+    "message": "Влизането е неуспешно. Моля, опитайте отново."
+  },
+  "logout": {
+    "message": "Изход"
+  },
+  "extEmpty": {
+    "message": "В момента няма разширения за показване."
+  },
+  "extError": {
+    "message": "Разширенията не се заредиха. Проверете връзката си."
+  },
+  "extView": {
+    "message": "Виж в Chrome"
+  },
+  "toolbarSort": {
+    "message": "Сортирай:"
+  },
+  "dlVideo": {
+    "message": "Изтегли видео"
+  },
+  "dlGeneric": {
+    "message": "Изтегли"
+  },
+  "dlUnavailable": {
+    "message": "Връзката към видеото не е достъпна. Презаредете страницата и опитайте отново."
+  },
+  "toolbarExport": {
+    "message": "Експорт в CSV"
+  },
+  "csvNoData": {
+    "message": "Още няма какво да се експортира — скролнете, за да заредите публикации"
+  },
+  "countVideos": {
+    "message": "$1 видеа",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 публикации",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Месечен"
+  },
+  "planYearly": {
+    "message": "Годишен"
+  },
+  "planSave": {
+    "message": "Спестявате $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Скоро"
+  },
+  "plansFoot": {
+    "message": "Сигурното плащане се отваря в нов раздел."
+  },
+  "planBadgePremium": {
+    "message": "Премиум"
+  },
+  "frxLoadAll": {
+    "message": "Зареди всички"
+  },
+  "frxLoadAllTitle": {
+    "message": "Автоматично зареждане на всяка публикация"
+  },
+  "frxFilter": {
+    "message": "Покажи"
+  },
+  "frxFilterAll": {
+    "message": "Всички публикации"
+  },
+  "frxFilterTop": {
+    "message": "Най-добрите (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Последните 7 дни"
+  },
+  "frxFilter30": {
+    "message": "Последните 30 дни"
+  },
+  "frxFilter90": {
+    "message": "Последните 90 дни"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Премиум)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Това е функция на Премиум"
+  },
+  "frxPremBody": {
+    "message": "Отключете тази функция с Премиум."
+  },
+  "frxPremLoadAll": {
+    "message": "Заредете всяка публикация с едно кликване, после сортирайте целия профил."
+  },
+  "frxPremFilter": {
+    "message": "Филтрирайте по дата или покажете само най-добрите си публикации."
+  },
+  "frxPremIg": {
+    "message": "Вижте и сортирайте всяка публикация от Instagram, не само първите $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Не сега"
+  },
+  "frxPremGo": {
+    "message": "Вземете Премиум"
+  },
+  "frxPremSignIn": {
+    "message": "Щракнете върху иконата на FeedRank в лентата с инструменти и първо влезте."
+  },
+  "frxStop": {
+    "message": "Стоп"
+  },
+  "frxLoading": {
+    "message": "Зареждане на всички публикации…"
+  },
+  "frxCounter": {
+    "message": "Заредени публикации: $1 · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Всичко е заредено: $1 публикации",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Сега можете да ги сортирате, филтрирате или експортирате."
+  },
+  "frxTimesTitle": {
+    "message": "$1 от обичайната ви публикация",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Безплатен преглед: първите $1 публикации",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Отключете всички"
+  },
+  "tabPremium": {
+    "message": "Премиум"
+  },
+  "tabMore": {
+    "message": "Още"
+  },
+  "loginPrivacy": {
+    "message": "Никога не искаме паролата ви за TikTok или Instagram."
+  },
+  "signOutTitle": {
+    "message": "Изход от FeedRank?"
+  },
+  "signOutText": {
+    "message": "Можете да влезете отново по всяко време. Настройките за сортиране остават на това устройство."
+  },
+  "cancel": {
+    "message": "Отказ"
+  },
+  "premStrip": {
+    "message": "Премиум · Без ограничения"
+  },
+  "premTitle": {
+    "message": "Отключете всичко"
+  },
+  "premLead": {
+    "message": "Заредете целия профил с едно кликване и го филтрирайте по ваш избор."
+  },
+  "premFeat1": {
+    "message": "Заредете всички публикации с едно кликване"
+  },
+  "premFeat2": {
+    "message": "Филтриране по дата или най-добрите"
+  },
+  "premFeat3": {
+    "message": "Всяка публикация от Instagram"
+  },
+  "premLimitNote": {
+    "message": "Instagram: първите $1 публикации",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/мес.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Таксува се годишно: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Вземете Премиум"
+  },
+  "premPricesError": {
+    "message": "Цените не се заредиха. Проверете връзката си и опитайте отново."
+  },
+  "premSoonNote": {
+    "message": "Плановете идват скоро. Заповядайте отново след малко."
+  },
+  "retry": {
+    "message": "Опитайте пак"
+  },
+  "memberTitle": {
+    "message": "Премиум е активен"
+  },
+  "memberLead": {
+    "message": "Всичко е отключено. Без ограничения."
+  },
+  "memberManage": {
+    "message": "Управление на плана"
+  },
+  "signInAgainTitle": {
+    "message": "Моля, влезте отново"
+  },
+  "signInAgainText": {
+    "message": "Не намерихме данните на акаунта ви. Излезте и влезте отново, за да продължите."
+  },
+  "moreTitle": {
+    "message": "Още наши инструменти"
+  },
+  "moreLead": {
+    "message": "Други разширения, които може да ви харесат."
+  }
+}

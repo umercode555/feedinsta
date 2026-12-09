@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok ตัวจัดเรียงฟีดโพสต์"
+  },
+  "extShortName": {
+    "message": "จัดเรียง Reels"
+  },
+  "extDesc": {
+    "message": "จัดเรียงฟีด Instagram & TikTok ตามยอดไลก์ ยอดวิว คอมเมนต์ หรือวันที่ ดูสถิติโพสต์ หาคลิปไวรัลฟรี ไม่ต้องสมัคร"
+  },
+  "brandSub": {
+    "message": "ตัวจัดเรียงฟีด"
+  },
+  "sectionSort": {
+    "message": "การจัดเรียง"
+  },
+  "sectionModules": {
+    "message": "โมดูล"
+  },
+  "labelMetric": {
+    "message": "จัดเรียงตาม"
+  },
+  "labelDirection": {
+    "message": "ลำดับ"
+  },
+  "dirDesc": {
+    "message": "จากมากไปน้อย"
+  },
+  "dirAsc": {
+    "message": "จากน้อยไปมาก"
+  },
+  "fieldOff": {
+    "message": "ปิดใช้งาน"
+  },
+  "fieldViews": {
+    "message": "ยอดวิว"
+  },
+  "fieldViewsReels": {
+    "message": "ยอดวิว (Reels)"
+  },
+  "fieldLikes": {
+    "message": "ยอดไลก์"
+  },
+  "fieldComments": {
+    "message": "คอมเมนต์"
+  },
+  "fieldShares": {
+    "message": "การแชร์"
+  },
+  "fieldSaves": {
+    "message": "การบันทึก"
+  },
+  "fieldDate": {
+    "message": "วันที่อัปโหลด"
+  },
+  "fieldDuration": {
+    "message": "ความยาว"
+  },
+  "modInfoTtTitle": {
+    "message": "ป้ายข้อมูลวิดีโอ"
+  },
+  "modInfoTtDesc": {
+    "message": "ยอดวิว · ไลก์ · คอมเมนต์"
+  },
+  "modInfoIgTitle": {
+    "message": "ป้ายข้อมูลโพสต์"
+  },
+  "modInfoIgDesc": {
+    "message": "ไลก์ · คอมเมนต์ · ยอดวิว"
+  },
+  "modDownloadTitle": {
+    "message": "ปุ่มดาวน์โหลด"
+  },
+  "modDownloadTtDesc": {
+    "message": "ดาวน์โหลดวิดีโอเป็น mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "ดาวน์โหลด Reels / รูปภาพ"
+  },
+  "modToolbarTitle": {
+    "message": "แถบจัดเรียงบนหน้าเพจ"
+  },
+  "modToolbarDesc": {
+    "message": "แถบเครื่องมือเหนือกริด"
+  },
+  "loginTagline": {
+    "message": "ตัวจัดเรียงฟีด Instagram & TikTok"
+  },
+  "loginFeat1": {
+    "message": "จัดเรียงฟีดตามไลก์ · ยอดวิว · วันที่"
+  },
+  "loginFeat2": {
+    "message": "ป้ายสถิติบนทุกโพสต์"
+  },
+  "loginFeat3": {
+    "message": "ดาวน์โหลด Reels และวิดีโอในคลิกเดียว"
+  },
+  "loginGoogle": {
+    "message": "ดำเนินการต่อด้วย Google"
+  },
+  "loginError": {
+    "message": "ลงชื่อเข้าใช้ไม่สำเร็จ กรุณาลองใหม่อีกครั้ง"
+  },
+  "logout": {
+    "message": "ออกจากระบบ"
+  },
+  "extEmpty": {
+    "message": "ยังไม่มีส่วนขยายให้แสดงในขณะนี้"
+  },
+  "extError": {
+    "message": "โหลดส่วนขยายไม่สำเร็จ ตรวจสอบการเชื่อมต่อของคุณ"
+  },
+  "extView": {
+    "message": "ดูใน Chrome"
+  },
+  "toolbarSort": {
+    "message": "จัดเรียง:"
+  },
+  "dlVideo": {
+    "message": "ดาวน์โหลดวิดีโอ"
+  },
+  "dlGeneric": {
+    "message": "ดาวน์โหลด"
+  },
+  "dlUnavailable": {
+    "message": "ไม่พบลิงก์วิดีโอ โหลดหน้าใหม่แล้วลองอีกครั้ง"
+  },
+  "toolbarExport": {
+    "message": "ส่งออก CSV"
+  },
+  "csvNoData": {
+    "message": "ยังไม่มีอะไรให้ส่งออก — เลื่อนเพื่อโหลดโพสต์"
+  },
+  "countVideos": {
+    "message": "$1 วิดีโอ",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 โพสต์",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "รายเดือน"
+  },
+  "planYearly": {
+    "message": "รายปี"
+  },
+  "planSave": {
+    "message": "ประหยัด $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "เร็ว ๆ นี้"
+  },
+  "plansFoot": {
+    "message": "หน้าชำระเงินที่ปลอดภัยจะเปิดในแท็บใหม่"
+  },
+  "planBadgePremium": {
+    "message": "พรีเมียม"
+  },
+  "frxLoadAll": {
+    "message": "โหลดทั้งหมด"
+  },
+  "frxLoadAllTitle": {
+    "message": "โหลดทุกโพสต์อัตโนมัติ"
+  },
+  "frxFilter": {
+    "message": "แสดง"
+  },
+  "frxFilterAll": {
+    "message": "ทุกโพสต์"
+  },
+  "frxFilterTop": {
+    "message": "โพสต์เด่น (2 เท่าขึ้นไป)"
+  },
+  "frxFilter7": {
+    "message": "7 วันที่ผ่านมา"
+  },
+  "frxFilter30": {
+    "message": "30 วันที่ผ่านมา"
+  },
+  "frxFilter90": {
+    "message": "90 วันที่ผ่านมา"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (พรีเมียม)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "นี่คือฟีเจอร์พรีเมียม"
+  },
+  "frxPremBody": {
+    "message": "ปลดล็อกฟีเจอร์นี้ด้วยพรีเมียม"
+  },
+  "frxPremLoadAll": {
+    "message": "โหลดทุกโพสต์ในคลิกเดียว แล้วจัดเรียงทั้งโปรไฟล์"
+  },
+  "frxPremFilter": {
+    "message": "กรองตามวันที่ หรือแสดงเฉพาะโพสต์เด่นของคุณ"
+  },
+  "frxPremIg": {
+    "message": "ดูและจัดเรียงทุกโพสต์บน Instagram ไม่ใช่แค่ $1 โพสต์แรก",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "ไว้ทีหลัง"
+  },
+  "frxPremGo": {
+    "message": "รับพรีเมียม"
+  },
+  "frxPremSignIn": {
+    "message": "คลิกไอคอน FeedRank บนแถบเครื่องมือ แล้วเข้าสู่ระบบก่อน"
+  },
+  "frxStop": {
+    "message": "หยุด"
+  },
+  "frxLoading": {
+    "message": "กำลังโหลดทุกโพสต์…"
+  },
+  "frxCounter": {
+    "message": "โหลดแล้ว $1 โพสต์ · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "โหลดครบแล้ว: $1 โพสต์",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "ตอนนี้จัดเรียง กรอง หรือส่งออกได้เลย"
+  },
+  "frxTimesTitle": {
+    "message": "$1 ของโพสต์ปกติของคุณ",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "ดูตัวอย่างฟรี: $1 โพสต์แรก",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "ปลดล็อกทั้งหมด"
+  },
+  "tabPremium": {
+    "message": "พรีเมียม"
+  },
+  "tabMore": {
+    "message": "เพิ่มเติม"
+  },
+  "loginPrivacy": {
+    "message": "เราไม่เคยขอรหัสผ่าน TikTok หรือ Instagram ของคุณ"
+  },
+  "signOutTitle": {
+    "message": "ออกจากระบบ FeedRank ไหม?"
+  },
+  "signOutText": {
+    "message": "คุณเข้าสู่ระบบใหม่ได้ทุกเมื่อ การตั้งค่าการจัดเรียงจะยังอยู่ในอุปกรณ์นี้"
+  },
+  "cancel": {
+    "message": "ยกเลิก"
+  },
+  "premStrip": {
+    "message": "พรีเมียม · ไม่จำกัด"
+  },
+  "premTitle": {
+    "message": "ปลดล็อกทุกอย่าง"
+  },
+  "premLead": {
+    "message": "โหลดทั้งโปรไฟล์ในคลิกเดียว แล้วกรองตามที่คุณต้องการ"
+  },
+  "premFeat1": {
+    "message": "โหลดโพสต์ทั้งหมดในคลิกเดียว"
+  },
+  "premFeat2": {
+    "message": "กรองตามวันที่หรือโพสต์ยอดนิยม"
+  },
+  "premFeat3": {
+    "message": "ทุกโพสต์บน Instagram"
+  },
+  "premLimitNote": {
+    "message": "Instagram: $1 โพสต์แรก",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/เดือน",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "เรียกเก็บ $1 ต่อปี",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "รับพรีเมียม"
+  },
+  "premPricesError": {
+    "message": "โหลดราคาไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง"
+  },
+  "premSoonNote": {
+    "message": "แพ็กเกจเร็ว ๆ นี้ กลับมาดูใหม่เร็ว ๆ นี้นะ"
+  },
+  "retry": {
+    "message": "ลองอีกครั้ง"
+  },
+  "memberTitle": {
+    "message": "พรีเมียมใช้งานอยู่"
+  },
+  "memberLead": {
+    "message": "ปลดล็อกทุกอย่างแล้ว ไม่จำกัด"
+  },
+  "memberManage": {
+    "message": "จัดการแพ็กเกจ"
+  },
+  "signInAgainTitle": {
+    "message": "กรุณาเข้าสู่ระบบอีกครั้ง"
+  },
+  "signInAgainText": {
+    "message": "ไม่พบข้อมูลบัญชีของคุณ ออกจากระบบแล้วเข้าสู่ระบบอีกครั้งเพื่อดำเนินการต่อ"
+  },
+  "moreTitle": {
+    "message": "เครื่องมืออื่นจากเรา"
+  },
+  "moreLead": {
+    "message": "ส่วนขยายอื่นที่คุณอาจชอบ"
+  }
+}

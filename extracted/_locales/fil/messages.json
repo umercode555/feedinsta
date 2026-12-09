@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Pang-ayos ng Feed"
+  },
+  "extShortName": {
+    "message": "Reels Sorter"
+  },
+  "extDesc": {
+    "message": "Ayusin ang Instagram & TikTok feed ayon sa likes, views, comments o petsa. Tingnan ang stats at hanapin ang viral content. Libre."
+  },
+  "brandSub": {
+    "message": "Pang-ayos ng Feed"
+  },
+  "sectionSort": {
+    "message": "Pag-aayos"
+  },
+  "sectionModules": {
+    "message": "Mga Module"
+  },
+  "labelMetric": {
+    "message": "Ayusin ayon sa"
+  },
+  "labelDirection": {
+    "message": "Pagkakasunod"
+  },
+  "dirDesc": {
+    "message": "Pababa"
+  },
+  "dirAsc": {
+    "message": "Pataas"
+  },
+  "fieldOff": {
+    "message": "Naka-disable"
+  },
+  "fieldViews": {
+    "message": "Views"
+  },
+  "fieldViewsReels": {
+    "message": "Views (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Likes"
+  },
+  "fieldComments": {
+    "message": "Comments"
+  },
+  "fieldShares": {
+    "message": "Shares"
+  },
+  "fieldSaves": {
+    "message": "Saves"
+  },
+  "fieldDate": {
+    "message": "Petsa ng upload"
+  },
+  "fieldDuration": {
+    "message": "Tagal"
+  },
+  "modInfoTtTitle": {
+    "message": "Mga badge ng impormasyon ng video"
+  },
+  "modInfoTtDesc": {
+    "message": "Views · likes · comments"
+  },
+  "modInfoIgTitle": {
+    "message": "Mga badge ng impormasyon ng post"
+  },
+  "modInfoIgDesc": {
+    "message": "Likes · comments · views"
+  },
+  "modDownloadTitle": {
+    "message": "Mga button ng download"
+  },
+  "modDownloadTtDesc": {
+    "message": "I-download ang video bilang mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "I-download ang Reels / mga larawan"
+  },
+  "modToolbarTitle": {
+    "message": "Sort bar sa pahina"
+  },
+  "modToolbarDesc": {
+    "message": "Toolbar sa ibabaw ng grid"
+  },
+  "loginTagline": {
+    "message": "Pang-ayos ng Feed sa Instagram & TikTok"
+  },
+  "loginFeat1": {
+    "message": "Ayusin ang feed ayon sa likes · views · petsa"
+  },
+  "loginFeat2": {
+    "message": "Stat badge sa bawat post"
+  },
+  "loginFeat3": {
+    "message": "I-download ang Reels at video sa isang click"
+  },
+  "loginGoogle": {
+    "message": "Magpatuloy gamit ang Google"
+  },
+  "loginError": {
+    "message": "Hindi nagtagumpay ang pag-sign in. Pakisubukang muli."
+  },
+  "logout": {
+    "message": "Mag-sign out"
+  },
+  "extEmpty": {
+    "message": "Walang extension na maipapakita sa ngayon."
+  },
+  "extError": {
+    "message": "Hindi ma-load ang mga extension. Tingnan ang iyong koneksyon."
+  },
+  "extView": {
+    "message": "Tingnan sa Chrome"
+  },
+  "toolbarSort": {
+    "message": "Ayusin:"
+  },
+  "dlVideo": {
+    "message": "I-download ang video"
+  },
+  "dlGeneric": {
+    "message": "I-download"
+  },
+  "dlUnavailable": {
+    "message": "Hindi available ang link ng video. I-reload ang page at subukang muli."
+  },
+  "toolbarExport": {
+    "message": "I-export ang CSV"
+  },
+  "csvNoData": {
+    "message": "Wala pang ma-export — mag-scroll para mag-load ng mga post"
+  },
+  "countVideos": {
+    "message": "$1 video",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 post",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Buwanan"
+  },
+  "planYearly": {
+    "message": "Taunan"
+  },
+  "planSave": {
+    "message": "Makatipid ng $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Malapit na"
+  },
+  "plansFoot": {
+    "message": "Bubukas ang ligtas na checkout sa bagong tab."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "I-load lahat"
+  },
+  "frxLoadAllTitle": {
+    "message": "I-load ang bawat post nang awtomatiko"
+  },
+  "frxFilter": {
+    "message": "Ipakita"
+  },
+  "frxFilterAll": {
+    "message": "Lahat ng post"
+  },
+  "frxFilterTop": {
+    "message": "Pinakamahusay (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Nakaraang 7 araw"
+  },
+  "frxFilter30": {
+    "message": "Nakaraang 30 araw"
+  },
+  "frxFilter90": {
+    "message": "Nakaraang 90 araw"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Premium feature ito"
+  },
+  "frxPremBody": {
+    "message": "I-unlock ang feature na ito gamit ang Premium."
+  },
+  "frxPremLoadAll": {
+    "message": "I-load ang bawat post sa isang click, tapos ayusin ang buong profile."
+  },
+  "frxPremFilter": {
+    "message": "I-filter ayon sa petsa, o ipakita lang ang mga top post mo."
+  },
+  "frxPremIg": {
+    "message": "Tingnan at ayusin ang bawat post sa Instagram, hindi lang ang unang $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Mamaya na lang"
+  },
+  "frxPremGo": {
+    "message": "Kunin ang Premium"
+  },
+  "frxPremSignIn": {
+    "message": "I-click ang icon ng FeedRank sa toolbar at mag-sign in muna."
+  },
+  "frxStop": {
+    "message": "Ihinto"
+  },
+  "frxLoading": {
+    "message": "Naglo-load ng lahat ng post…"
+  },
+  "frxCounter": {
+    "message": "$1 post ang na-load · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Na-load na lahat: $1 post",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Puwede mo na itong ayusin, i-filter o i-export."
+  },
+  "frxTimesTitle": {
+    "message": "$1 ng karaniwan mong post",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Libreng preview: unang $1 post",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "I-unlock lahat"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Iba pa"
+  },
+  "loginPrivacy": {
+    "message": "Hindi namin hihingin ang password mo sa TikTok o Instagram."
+  },
+  "signOutTitle": {
+    "message": "Mag-sign out sa FeedRank?"
+  },
+  "signOutText": {
+    "message": "Puwede kang mag-sign in ulit anumang oras. Mananatili sa device na ito ang mga setting mo sa pag-aayos."
+  },
+  "cancel": {
+    "message": "Kanselahin"
+  },
+  "premStrip": {
+    "message": "Premium · Walang limit"
+  },
+  "premTitle": {
+    "message": "I-unlock ang lahat"
+  },
+  "premLead": {
+    "message": "I-load ang buong profile sa isang click at i-filter ayon sa gusto mo."
+  },
+  "premFeat1": {
+    "message": "I-load lahat ng post sa isang click"
+  },
+  "premFeat2": {
+    "message": "I-filter ayon sa petsa o top post"
+  },
+  "premFeat3": {
+    "message": "Bawat post sa Instagram"
+  },
+  "premLimitNote": {
+    "message": "Instagram: unang $1 post",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/buwan",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Sisingilin ng $1 kada taon",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Kunin ang Premium"
+  },
+  "premPricesError": {
+    "message": "Hindi ma-load ang mga presyo. Tingnan ang koneksyon mo at subukan ulit."
+  },
+  "premSoonNote": {
+    "message": "Paparating na ang mga plan. Balik ka ulit mamaya."
+  },
+  "retry": {
+    "message": "Subukan ulit"
+  },
+  "memberTitle": {
+    "message": "Aktibo ang Premium"
+  },
+  "memberLead": {
+    "message": "Naka-unlock na ang lahat. Walang limit."
+  },
+  "memberManage": {
+    "message": "Pamahalaan ang plan"
+  },
+  "signInAgainTitle": {
+    "message": "Mag-sign in ulit"
+  },
+  "signInAgainText": {
+    "message": "Hindi namin mahanap ang detalye ng account mo. Mag-sign out at mag-sign in ulit para magpatuloy."
+  },
+  "moreTitle": {
+    "message": "Iba pang tool mula sa amin"
+  },
+  "moreLead": {
+    "message": "Iba pang extension na maaaring magustuhan mo."
+  }
+}

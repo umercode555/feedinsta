@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok ಪೋಸ್ಟ್ ಸಾರ್ಟರ್"
+  },
+  "extShortName": {
+    "message": "Reels ಸಾರ್ಟರ್"
+  },
+  "extDesc": {
+    "message": "Instagram & TikTok ಫೀಡ್ ಅನ್ನು ಲೈಕ್ಸ್, ವೀಕ್ಷಣೆ, ಕಾಮೆಂಟ್ಸ್, ದಿನಾಂಕದಿಂದ ಸಾರ್ಟ್ ಮಾಡಿ. ವೈರಲ್ ಕಂಟೆಂಟ್ ಉಚಿತವಾಗಿ ಹುಡುಕಿ."
+  },
+  "brandSub": {
+    "message": "ಫೀಡ್ ಸಾರ್ಟರ್"
+  },
+  "sectionSort": {
+    "message": "ಸಾರ್ಟಿಂಗ್"
+  },
+  "sectionModules": {
+    "message": "ಮಾಡ್ಯೂಲ್‌ಗಳು"
+  },
+  "labelMetric": {
+    "message": "ಇದರಿಂದ ಸಾರ್ಟ್ ಮಾಡಿ"
+  },
+  "labelDirection": {
+    "message": "ಕ್ರಮ"
+  },
+  "dirDesc": {
+    "message": "ಇಳಿಕೆ ಕ್ರಮ"
+  },
+  "dirAsc": {
+    "message": "ಏರಿಕೆ ಕ್ರಮ"
+  },
+  "fieldOff": {
+    "message": "ನಿಷ್ಕ್ರಿಯ"
+  },
+  "fieldViews": {
+    "message": "ವೀಕ್ಷಣೆಗಳು"
+  },
+  "fieldViewsReels": {
+    "message": "ವೀಕ್ಷಣೆಗಳು (Reels)"
+  },
+  "fieldLikes": {
+    "message": "ಲೈಕ್‌ಗಳು"
+  },
+  "fieldComments": {
+    "message": "ಕಾಮೆಂಟ್‌ಗಳು"
+  },
+  "fieldShares": {
+    "message": "ಶೇರ್‌ಗಳು"
+  },
+  "fieldSaves": {
+    "message": "ಸೇವ್‌ಗಳು"
+  },
+  "fieldDate": {
+    "message": "ಅಪ‌ಲೋಡ್ ದಿನಾಂಕ"
+  },
+  "fieldDuration": {
+    "message": "ಅವಧಿ"
+  },
+  "modInfoTtTitle": {
+    "message": "ವೀಡಿಯೊ ಮಾಹಿತಿ ಬ್ಯಾಡ್ಜ್‌ಗಳು"
+  },
+  "modInfoTtDesc": {
+    "message": "ವೀಕ್ಷಣೆ · ಲೈಕ್ · ಕಾಮೆಂಟ್"
+  },
+  "modInfoIgTitle": {
+    "message": "ಪೋಸ್ಟ್ ಮಾಹಿತಿ ಬ್ಯಾಡ್ಜ್‌ಗಳು"
+  },
+  "modInfoIgDesc": {
+    "message": "ಲೈಕ್ · ಕಾಮೆಂಟ್ · ವೀಕ್ಷಣೆ"
+  },
+  "modDownloadTitle": {
+    "message": "ಡೌನ್‌ಲೋಡ್ ಬಟನ್‌ಗಳು"
+  },
+  "modDownloadTtDesc": {
+    "message": "ವೀಡಿಯೊವನ್ನು mp4 ಆಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+  },
+  "modDownloadIgDesc": {
+    "message": "Reels / ಫೋಟೋಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+  },
+  "modToolbarTitle": {
+    "message": "ಪುಟದಲ್ಲಿ ಸಾರ್ಟ್ ಬಾರ್"
+  },
+  "modToolbarDesc": {
+    "message": "ಗ್ರಿಡ್ ಮೇಲಿನ ಟೂಲ್‌ಬಾರ್"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok ಫೀಡ್ ಸಾರ್ಟರ್"
+  },
+  "loginFeat1": {
+    "message": "ಫೀಡ್‌ಗಳನ್ನು ಲೈಕ್ · ವೀಕ್ಷಣೆ · ದಿನಾಂಕದಿಂದ ಸಾರ್ಟ್ ಮಾಡಿ"
+  },
+  "loginFeat2": {
+    "message": "ಪ್ರತಿ ಪೋಸ್ಟ್‌ನಲ್ಲಿ ಸ್ಟ್ಯಾಟ್ ಬ್ಯಾಡ್ಜ್‌ಗಳು"
+  },
+  "loginFeat3": {
+    "message": "Reels & ವೀಡಿಯೊಗಳನ್ನು ಒಂದು ಕ್ಲಿಕ್‌ನಲ್ಲಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+  },
+  "loginGoogle": {
+    "message": "Google ನೊಂದಿಗೆ ಮುಂದುವರಿಯಿರಿ"
+  },
+  "loginError": {
+    "message": "ಸೈನ್ ಇನ್ ವಿಫಲವಾಗಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+  },
+  "logout": {
+    "message": "ಸೈನ್ ಔಟ್"
+  },
+  "extEmpty": {
+    "message": "ಸದ್ಯಕ್ಕೆ ತೋರಿಸಲು ಯಾವುದೇ ಎಕ್ಸ್‌ಟೆನ್ಶನ್‌ಗಳಿಲ್ಲ."
+  },
+  "extError": {
+    "message": "ಎಕ್ಸ್‌ಟೆನ್ಶನ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ."
+  },
+  "extView": {
+    "message": "Chrome ನಲ್ಲಿ ವೀಕ್ಷಿಸಿ"
+  },
+  "toolbarSort": {
+    "message": "ಸಾರ್ಟ್:"
+  },
+  "dlVideo": {
+    "message": "ವೀಡಿಯೊ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+  },
+  "dlGeneric": {
+    "message": "ಡೌನ್‌ಲೋಡ್"
+  },
+  "dlUnavailable": {
+    "message": "ವೀಡಿಯೊ ಲಿಂಕ್ ಲಭ್ಯವಿಲ್ಲ. ಪುಟವನ್ನು ಮರುಲೋಡ್ ಮಾಡಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+  },
+  "toolbarExport": {
+    "message": "CSV ರಫ್ತು ಮಾಡಿ"
+  },
+  "csvNoData": {
+    "message": "ಇನ್ನೂ ರಫ್ತು ಮಾಡಲು ಏನೂ ಇಲ್ಲ — ಪೋಸ್ಟ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಸ್ಕ್ರಾಲ್ ಮಾಡಿ"
+  },
+  "countVideos": {
+    "message": "$1 ವೀಡಿಯೊ",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 ಪೋಸ್ಟ್",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "ಮಾಸಿಕ"
+  },
+  "planYearly": {
+    "message": "ವಾರ್ಷಿಕ"
+  },
+  "planSave": {
+    "message": "$1% ಉಳಿತಾಯ",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "ಶೀಘ್ರದಲ್ಲಿ"
+  },
+  "plansFoot": {
+    "message": "ಸುರಕ್ಷಿತ ಪಾವತಿ ಹೊಸ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ತೆರೆಯುತ್ತದೆ."
+  },
+  "planBadgePremium": {
+    "message": "ಪ್ರೀಮಿಯಂ"
+  },
+  "frxLoadAll": {
+    "message": "ಎಲ್ಲವನ್ನೂ ಲೋಡ್ ಮಾಡಿ"
+  },
+  "frxLoadAllTitle": {
+    "message": "ಪ್ರತಿ ಪೋಸ್ಟ್ ತಾನಾಗಿ ಲೋಡ್ ಮಾಡಿ"
+  },
+  "frxFilter": {
+    "message": "ತೋರಿಸಿ"
+  },
+  "frxFilterAll": {
+    "message": "ಎಲ್ಲಾ ಪೋಸ್ಟ್‌ಗಳು"
+  },
+  "frxFilterTop": {
+    "message": "ಟಾಪ್ ಪೋಸ್ಟ್‌ಗಳು (2×+)"
+  },
+  "frxFilter7": {
+    "message": "ಕಳೆದ 7 ದಿನಗಳು"
+  },
+  "frxFilter30": {
+    "message": "ಕಳೆದ 30 ದಿನಗಳು"
+  },
+  "frxFilter90": {
+    "message": "ಕಳೆದ 90 ದಿನಗಳು"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (ಪ್ರೀಮಿಯಂ)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "ಇದು ಪ್ರೀಮಿಯಂ ಸೌಲಭ್ಯ"
+  },
+  "frxPremBody": {
+    "message": "ಪ್ರೀಮಿಯಂ ಮೂಲಕ ಈ ಸೌಲಭ್ಯ ಅನ್‌ಲಾಕ್ ಮಾಡಿ."
+  },
+  "frxPremLoadAll": {
+    "message": "ಒಂದೇ ಕ್ಲಿಕ್‌ನಲ್ಲಿ ಪ್ರತಿ ಪೋಸ್ಟ್ ಲೋಡ್ ಮಾಡಿ, ನಂತರ ಪೂರ್ತಿ ಪ್ರೊಫೈಲ್ ಸಾರ್ಟ್ ಮಾಡಿ."
+  },
+  "frxPremFilter": {
+    "message": "ದಿನಾಂಕದ ಮೂಲಕ ಫಿಲ್ಟರ್ ಮಾಡಿ, ಅಥವಾ ಟಾಪ್ ಪೋಸ್ಟ್‌ಗಳನ್ನು ಮಾತ್ರ ನೋಡಿ."
+  },
+  "frxPremIg": {
+    "message": "Instagram ನ ಪ್ರತಿ ಪೋಸ್ಟ್ ನೋಡಿ ಮತ್ತು ಸಾರ್ಟ್ ಮಾಡಿ, ಮೊದಲ $1 ಮಾತ್ರವಲ್ಲ.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "ಈಗ ಬೇಡ"
+  },
+  "frxPremGo": {
+    "message": "ಪ್ರೀಮಿಯಂ ಪಡೆಯಿರಿ"
+  },
+  "frxPremSignIn": {
+    "message": "ಟೂಲ್‌ಬಾರ್‌ನಲ್ಲಿ FeedRank ಐಕಾನ್ ಕ್ಲಿಕ್ ಮಾಡಿ, ಮೊದಲು ಸೈನ್ ಇನ್ ಮಾಡಿ."
+  },
+  "frxStop": {
+    "message": "ನಿಲ್ಲಿಸಿ"
+  },
+  "frxLoading": {
+    "message": "ಎಲ್ಲಾ ಪೋಸ್ಟ್‌ಗಳು ಲೋಡ್ ಆಗುತ್ತಿವೆ…"
+  },
+  "frxCounter": {
+    "message": "$1 ಪೋಸ್ಟ್ ಲೋಡ್ ಆಯಿತು · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "ಎಲ್ಲವೂ ಲೋಡ್ ಆಯಿತು: $1 ಪೋಸ್ಟ್",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "ಈಗ ಸಾರ್ಟ್, ಫಿಲ್ಟರ್ ಅಥವಾ ಎಕ್ಸ್‌ಪೋರ್ಟ್ ಮಾಡಿ."
+  },
+  "frxTimesTitle": {
+    "message": "ನಿಮ್ಮ ಸಾಮಾನ್ಯ ಪೋಸ್ಟ್‌ನ $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "ಉಚಿತ ಪೂರ್ವವೀಕ್ಷಣೆ: ಮೊದಲ $1 ಪೋಸ್ಟ್",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "ಎಲ್ಲವನ್ನೂ ಅನ್‌ಲಾಕ್ ಮಾಡಿ"
+  },
+  "tabPremium": {
+    "message": "ಪ್ರೀಮಿಯಂ"
+  },
+  "tabMore": {
+    "message": "ಇನ್ನಷ್ಟು"
+  },
+  "loginPrivacy": {
+    "message": "ನಿಮ್ಮ TikTok ಅಥವಾ Instagram ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ನಾವು ಎಂದಿಗೂ ಕೇಳುವುದಿಲ್ಲ."
+  },
+  "signOutTitle": {
+    "message": "FeedRank ನಿಂದ ಸೈನ್ ಔಟ್ ಆಗಬೇಕೆ?"
+  },
+  "signOutText": {
+    "message": "ನೀವು ಯಾವಾಗ ಬೇಕಾದರೂ ಮತ್ತೆ ಸೈನ್ ಇನ್ ಆಗಬಹುದು. ನಿಮ್ಮ ಸಾರ್ಟಿಂಗ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಈ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತವೆ."
+  },
+  "cancel": {
+    "message": "ರದ್ದುಮಾಡಿ"
+  },
+  "premStrip": {
+    "message": "ಪ್ರೀಮಿಯಂ · ಮಿತಿಯಿಲ್ಲ"
+  },
+  "premTitle": {
+    "message": "ಎಲ್ಲವನ್ನೂ ಅನ್‌ಲಾಕ್ ಮಾಡಿ"
+  },
+  "premLead": {
+    "message": "ಒಂದೇ ಕ್ಲಿಕ್‌ನಲ್ಲಿ ಪೂರ್ತಿ ಪ್ರೊಫೈಲ್ ಲೋಡ್ ಮಾಡಿ, ನಿಮ್ಮ ರೀತಿಯಲ್ಲಿ ಫಿಲ್ಟರ್ ಮಾಡಿ."
+  },
+  "premFeat1": {
+    "message": "ಒಂದೇ ಕ್ಲಿಕ್‌ನಲ್ಲಿ ಎಲ್ಲಾ ಪೋಸ್ಟ್ ಲೋಡ್ ಮಾಡಿ"
+  },
+  "premFeat2": {
+    "message": "ದಿನಾಂಕ ಅಥವಾ ಟಾಪ್ ಪೋಸ್ಟ್ ಮೂಲಕ ಫಿಲ್ಟರ್"
+  },
+  "premFeat3": {
+    "message": "Instagram ನ ಪ್ರತಿ ಪೋಸ್ಟ್"
+  },
+  "premLimitNote": {
+    "message": "Instagram: ಮೊದಲ $1 ಪೋಸ್ಟ್",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/ತಿಂಗಳು",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "ವರ್ಷಕ್ಕೊಮ್ಮೆ $1 ಬಿಲ್",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "ಪ್ರೀಮಿಯಂ ಪಡೆಯಿರಿ"
+  },
+  "premPricesError": {
+    "message": "ಬೆಲೆಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ. ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ, ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+  },
+  "premSoonNote": {
+    "message": "ಪ್ಲಾನ್‌ಗಳು ಶೀಘ್ರದಲ್ಲಿ ಬರಲಿವೆ. ಸ್ವಲ್ಪ ಸಮಯದ ನಂತರ ನೋಡಿ."
+  },
+  "retry": {
+    "message": "ಮರುಪ್ರಯತ್ನ"
+  },
+  "memberTitle": {
+    "message": "ಪ್ರೀಮಿಯಂ ಸಕ್ರಿಯವಾಗಿದೆ"
+  },
+  "memberLead": {
+    "message": "ಎಲ್ಲವೂ ಅನ್‌ಲಾಕ್ ಆಗಿದೆ. ಮಿತಿಯಿಲ್ಲ."
+  },
+  "memberManage": {
+    "message": "ಪ್ಲಾನ್ ನಿರ್ವಹಿಸಿ"
+  },
+  "signInAgainTitle": {
+    "message": "ದಯವಿಟ್ಟು ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ"
+  },
+  "signInAgainText": {
+    "message": "ನಿಮ್ಮ ಖಾತೆಯ ವಿವರಗಳು ಸಿಗಲಿಲ್ಲ. ಮುಂದುವರಿಯಲು ಸೈನ್ ಔಟ್ ಮಾಡಿ, ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ."
+  },
+  "moreTitle": {
+    "message": "ನಮ್ಮ ಇನ್ನಷ್ಟು ಟೂಲ್‌ಗಳು"
+  },
+  "moreLead": {
+    "message": "ನಿಮಗೆ ಇಷ್ಟವಾಗಬಹುದಾದ ಇತರ ಎಕ್ಸ್‌ಟೆನ್ಶನ್‌ಗಳು."
+  }
+}

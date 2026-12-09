@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok razvrščevalnik objav"
+  },
+  "extShortName": {
+    "message": "Reels razvrščanje"
+  },
+  "extDesc": {
+    "message": "Razvrsti Instagram in TikTok feed po všečkih, ogledih, komentarjih ali datumu. Brezplačno najdi viralne objave brez prijave."
+  },
+  "brandSub": {
+    "message": "Razvrščevalnik feeda"
+  },
+  "sectionSort": {
+    "message": "Razvrščanje"
+  },
+  "sectionModules": {
+    "message": "Moduli"
+  },
+  "labelMetric": {
+    "message": "Razvrsti po"
+  },
+  "labelDirection": {
+    "message": "Vrstni red"
+  },
+  "dirDesc": {
+    "message": "Padajoče"
+  },
+  "dirAsc": {
+    "message": "Naraščajoče"
+  },
+  "fieldOff": {
+    "message": "Onemogočeno"
+  },
+  "fieldViews": {
+    "message": "Ogledi"
+  },
+  "fieldViewsReels": {
+    "message": "Ogledi (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Všečki"
+  },
+  "fieldComments": {
+    "message": "Komentarji"
+  },
+  "fieldShares": {
+    "message": "Deljenja"
+  },
+  "fieldSaves": {
+    "message": "Shranjevanja"
+  },
+  "fieldDate": {
+    "message": "Datum objave"
+  },
+  "fieldDuration": {
+    "message": "Trajanje"
+  },
+  "modInfoTtTitle": {
+    "message": "Značke z informacijami o videu"
+  },
+  "modInfoTtDesc": {
+    "message": "Ogledi · všečki · komentarji"
+  },
+  "modInfoIgTitle": {
+    "message": "Značke z informacijami o objavi"
+  },
+  "modInfoIgDesc": {
+    "message": "Všečki · komentarji · ogledi"
+  },
+  "modDownloadTitle": {
+    "message": "Gumbi za prenos"
+  },
+  "modDownloadTtDesc": {
+    "message": "Prenesi video kot mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Prenesi Reels / fotografije"
+  },
+  "modToolbarTitle": {
+    "message": "Vrstica za razvrščanje na strani"
+  },
+  "modToolbarDesc": {
+    "message": "Orodna vrstica nad mrežo"
+  },
+  "loginTagline": {
+    "message": "Razvrščevalnik Instagram in TikTok feeda"
+  },
+  "loginFeat1": {
+    "message": "Razvrsti feed po všečkih · ogledih · datumu"
+  },
+  "loginFeat2": {
+    "message": "Značke s statistiko na vsaki objavi"
+  },
+  "loginFeat3": {
+    "message": "Prenesi Reels in videe z enim klikom"
+  },
+  "loginGoogle": {
+    "message": "Nadaljuj z Google"
+  },
+  "loginError": {
+    "message": "Prijava ni uspela. Poskusite znova."
+  },
+  "logout": {
+    "message": "Odjava"
+  },
+  "extEmpty": {
+    "message": "Trenutno ni razširitev za prikaz."
+  },
+  "extError": {
+    "message": "Razširitev ni bilo mogoče naložiti. Preverite povezavo."
+  },
+  "extView": {
+    "message": "Ogled v Chromu"
+  },
+  "toolbarSort": {
+    "message": "Razvrsti:"
+  },
+  "dlVideo": {
+    "message": "Prenesi video"
+  },
+  "dlGeneric": {
+    "message": "Prenesi"
+  },
+  "dlUnavailable": {
+    "message": "Povezava do videoposnetka ni na voljo. Znova naložite stran in poskusite znova."
+  },
+  "toolbarExport": {
+    "message": "Izvozi CSV"
+  },
+  "csvNoData": {
+    "message": "Za zdaj ni kaj izvoziti – pomaknite se, da se naložijo objave"
+  },
+  "countVideos": {
+    "message": "$1 videoposnetkov",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 objav",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Mesečni"
+  },
+  "planYearly": {
+    "message": "Letni"
+  },
+  "planSave": {
+    "message": "Prihranite $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Kmalu"
+  },
+  "plansFoot": {
+    "message": "Varno plačilo se odpre v novem zavihku."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Naloži vse"
+  },
+  "frxLoadAllTitle": {
+    "message": "Samodejno naloži vsako objavo"
+  },
+  "frxFilter": {
+    "message": "Prikaži"
+  },
+  "frxFilterAll": {
+    "message": "Vse objave"
+  },
+  "frxFilterTop": {
+    "message": "Najboljše (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Zadnjih 7 dni"
+  },
+  "frxFilter30": {
+    "message": "Zadnjih 30 dni"
+  },
+  "frxFilter90": {
+    "message": "Zadnjih 90 dni"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "To je funkcija Premium"
+  },
+  "frxPremBody": {
+    "message": "Odklenite to funkcijo s Premium."
+  },
+  "frxPremLoadAll": {
+    "message": "Naložite vsako objavo z enim klikom, nato razvrstite celoten profil."
+  },
+  "frxPremFilter": {
+    "message": "Filtrirajte po datumu ali prikažite le najboljše objave."
+  },
+  "frxPremIg": {
+    "message": "Oglejte si in razvrstite vsako objavo z Instagrama, ne le prvih $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Ne zdaj"
+  },
+  "frxPremGo": {
+    "message": "Pridobite Premium"
+  },
+  "frxPremSignIn": {
+    "message": "Kliknite ikono FeedRank v orodni vrstici in se najprej prijavite."
+  },
+  "frxStop": {
+    "message": "Stop"
+  },
+  "frxLoading": {
+    "message": "Nalaganje vseh objav…"
+  },
+  "frxCounter": {
+    "message": "Naloženih $1 objav · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Vse naloženo: $1 objav",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Zdaj jih lahko razvrstite, filtrirate ali izvozite."
+  },
+  "frxTimesTitle": {
+    "message": "$1 vaše tipične objave",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Brezplačen predogled: prvih $1 objav",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Odklenite vse"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Več"
+  },
+  "loginPrivacy": {
+    "message": "Nikoli ne zahtevamo vašega gesla za TikTok ali Instagram."
+  },
+  "signOutTitle": {
+    "message": "Odjava iz FeedRank?"
+  },
+  "signOutText": {
+    "message": "Kadar koli se lahko znova prijavite. Nastavitve razvrščanja ostanejo v tej napravi."
+  },
+  "cancel": {
+    "message": "Prekliči"
+  },
+  "premStrip": {
+    "message": "Premium · Brez omejitev"
+  },
+  "premTitle": {
+    "message": "Odklenite vse"
+  },
+  "premLead": {
+    "message": "Naložite celoten profil z enim klikom in ga filtrirajte po svoje."
+  },
+  "premFeat1": {
+    "message": "Naložite vse objave z enim klikom"
+  },
+  "premFeat2": {
+    "message": "Filtrirajte po datumu ali najboljših"
+  },
+  "premFeat3": {
+    "message": "Vsaka objava z Instagrama"
+  },
+  "premLimitNote": {
+    "message": "Instagram: prvih $1 objav",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/mes.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Obračun letno: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Pridobite Premium"
+  },
+  "premPricesError": {
+    "message": "Cen ni bilo mogoče naložiti. Preverite povezavo in poskusite znova."
+  },
+  "premSoonNote": {
+    "message": "Paketi bodo kmalu na voljo. Poskusite čez nekaj časa."
+  },
+  "retry": {
+    "message": "Znova"
+  },
+  "memberTitle": {
+    "message": "Premium je aktiven"
+  },
+  "memberLead": {
+    "message": "Vse je odklenjeno. Brez omejitev."
+  },
+  "memberManage": {
+    "message": "Upravljajte paket"
+  },
+  "signInAgainTitle": {
+    "message": "Prijavite se znova"
+  },
+  "signInAgainText": {
+    "message": "Podatkov o vašem računu nismo našli. Odjavite se in se za nadaljevanje znova prijavite."
+  },
+  "moreTitle": {
+    "message": "Več naših orodij"
+  },
+  "moreLead": {
+    "message": "Druge razširitve, ki vam bodo morda všeč."
+  }
+}

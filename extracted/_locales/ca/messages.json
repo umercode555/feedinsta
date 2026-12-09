@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Ordenar Publicacions"
+  },
+  "extShortName": {
+    "message": "Ordenar Reels"
+  },
+  "extDesc": {
+    "message": "Ordena el feed d'Instagram i TikTok per likes, visualitzacions, comentaris o data. Troba contingut viral. Gratis."
+  },
+  "brandSub": {
+    "message": "Ordenador de feed"
+  },
+  "sectionSort": {
+    "message": "Ordenació"
+  },
+  "sectionModules": {
+    "message": "Mòduls"
+  },
+  "labelMetric": {
+    "message": "Ordena per"
+  },
+  "labelDirection": {
+    "message": "Ordre"
+  },
+  "dirDesc": {
+    "message": "Descendent"
+  },
+  "dirAsc": {
+    "message": "Ascendent"
+  },
+  "fieldOff": {
+    "message": "Desactivat"
+  },
+  "fieldViews": {
+    "message": "Visualitzacions"
+  },
+  "fieldViewsReels": {
+    "message": "Visualitzacions (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Likes"
+  },
+  "fieldComments": {
+    "message": "Comentaris"
+  },
+  "fieldShares": {
+    "message": "Comparticions"
+  },
+  "fieldSaves": {
+    "message": "Desats"
+  },
+  "fieldDate": {
+    "message": "Data de publicació"
+  },
+  "fieldDuration": {
+    "message": "Durada"
+  },
+  "modInfoTtTitle": {
+    "message": "Distintius d'informació del vídeo"
+  },
+  "modInfoTtDesc": {
+    "message": "Visualitzacions · likes · comentaris"
+  },
+  "modInfoIgTitle": {
+    "message": "Distintius d'informació de la publicació"
+  },
+  "modInfoIgDesc": {
+    "message": "Likes · comentaris · visualitzacions"
+  },
+  "modDownloadTitle": {
+    "message": "Botons de descàrrega"
+  },
+  "modDownloadTtDesc": {
+    "message": "Descarrega el vídeo en mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Descarrega Reels / fotos"
+  },
+  "modToolbarTitle": {
+    "message": "Barra d'ordenació a la pàgina"
+  },
+  "modToolbarDesc": {
+    "message": "Barra d'eines sobre la quadrícula"
+  },
+  "loginTagline": {
+    "message": "Ordenador de feed d'Instagram i TikTok"
+  },
+  "loginFeat1": {
+    "message": "Ordena els feeds per likes · visualitzacions · data"
+  },
+  "loginFeat2": {
+    "message": "Distintius d'estadístiques a cada publicació"
+  },
+  "loginFeat3": {
+    "message": "Descarrega Reels i vídeos amb un sol clic"
+  },
+  "loginGoogle": {
+    "message": "Continua amb Google"
+  },
+  "loginError": {
+    "message": "L'inici de sessió ha fallat. Torna-ho a provar."
+  },
+  "logout": {
+    "message": "Tanca la sessió"
+  },
+  "extEmpty": {
+    "message": "Ara mateix no hi ha extensions per mostrar."
+  },
+  "extError": {
+    "message": "No s'han pogut carregar les extensions. Comprova la connexió."
+  },
+  "extView": {
+    "message": "Veure a Chrome"
+  },
+  "toolbarSort": {
+    "message": "Ordena:"
+  },
+  "dlVideo": {
+    "message": "Descarrega el vídeo"
+  },
+  "dlGeneric": {
+    "message": "Descarrega"
+  },
+  "dlUnavailable": {
+    "message": "No s’ha pogut obtenir l’enllaç del vídeo. Torna a carregar la pàgina i prova-ho de nou."
+  },
+  "toolbarExport": {
+    "message": "Exporta a CSV"
+  },
+  "csvNoData": {
+    "message": "Encara no hi ha res per exportar: desplaça't per carregar publicacions"
+  },
+  "countVideos": {
+    "message": "$1 vídeos",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 publicacions",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Mensual"
+  },
+  "planYearly": {
+    "message": "Anual"
+  },
+  "planSave": {
+    "message": "Estalvia un $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Aviat"
+  },
+  "plansFoot": {
+    "message": "El pagament segur s’obre en una pestanya nova."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Carrega-ho tot"
+  },
+  "frxLoadAllTitle": {
+    "message": "Carrega totes les publicacions automàticament"
+  },
+  "frxFilter": {
+    "message": "Mostra"
+  },
+  "frxFilterAll": {
+    "message": "Totes les publicacions"
+  },
+  "frxFilterTop": {
+    "message": "Les més reeixides (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Últims 7 dies"
+  },
+  "frxFilter30": {
+    "message": "Últims 30 dies"
+  },
+  "frxFilter90": {
+    "message": "Últims 90 dies"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Aquesta és una funció Premium"
+  },
+  "frxPremBody": {
+    "message": "Desbloqueja aquesta funció amb Premium."
+  },
+  "frxPremLoadAll": {
+    "message": "Carrega totes les publicacions amb un clic i ordena el perfil sencer."
+  },
+  "frxPremFilter": {
+    "message": "Filtra per data o mostra només les teves millors publicacions."
+  },
+  "frxPremIg": {
+    "message": "Mira i ordena totes les publicacions d'Instagram, no només les primeres $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Ara no"
+  },
+  "frxPremGo": {
+    "message": "Obtén Premium"
+  },
+  "frxPremSignIn": {
+    "message": "Primer fes clic a la icona de FeedRank de la barra i inicia la sessió."
+  },
+  "frxStop": {
+    "message": "Atura"
+  },
+  "frxLoading": {
+    "message": "Carregant totes les publicacions…"
+  },
+  "frxCounter": {
+    "message": "$1 publicacions carregades · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Tot carregat: $1 publicacions",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Ara ordena, filtra o exporta."
+  },
+  "frxTimesTitle": {
+    "message": "$1 la teva publicació típica",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Vista prèvia gratuïta: primeres $1 publicacions",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Desbloqueja-ho tot"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Més"
+  },
+  "loginPrivacy": {
+    "message": "Mai no et demanem la contrasenya de TikTok ni d'Instagram."
+  },
+  "signOutTitle": {
+    "message": "Vols tancar la sessió de FeedRank?"
+  },
+  "signOutText": {
+    "message": "Pots tornar a entrar quan vulguis. Els teus ajustos d'ordenació es queden en aquest dispositiu."
+  },
+  "cancel": {
+    "message": "Cancel·la"
+  },
+  "premStrip": {
+    "message": "Premium · Sense límits"
+  },
+  "premTitle": {
+    "message": "Desbloqueja-ho tot"
+  },
+  "premLead": {
+    "message": "Carrega un perfil sencer amb un clic i filtra'l a la teva manera."
+  },
+  "premFeat1": {
+    "message": "Carrega totes les publicacions amb un clic"
+  },
+  "premFeat2": {
+    "message": "Filtra per data o les millors"
+  },
+  "premFeat3": {
+    "message": "Totes les publicacions d'Instagram"
+  },
+  "premLimitNote": {
+    "message": "Instagram: primeres $1 publicacions",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/mes",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Es cobra $1 a l'any",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Obtén Premium"
+  },
+  "premPricesError": {
+    "message": "No s'han pogut carregar els preus. Comprova la connexió i torna-ho a provar."
+  },
+  "premSoonNote": {
+    "message": "Els plans arriben aviat. Torna-hi a mirar d'aquí a poc."
+  },
+  "retry": {
+    "message": "Reintenta"
+  },
+  "memberTitle": {
+    "message": "Premium està actiu"
+  },
+  "memberLead": {
+    "message": "Tot desbloquejat. Sense límits."
+  },
+  "memberManage": {
+    "message": "Gestiona el pla"
+  },
+  "signInAgainTitle": {
+    "message": "Torna a iniciar la sessió"
+  },
+  "signInAgainText": {
+    "message": "No hem trobat les dades del teu compte. Tanca la sessió i torna a entrar per continuar."
+  },
+  "moreTitle": {
+    "message": "Més eines nostres"
+  },
+  "moreLead": {
+    "message": "Altres extensions que potser t'agradaran."
+  }
+}

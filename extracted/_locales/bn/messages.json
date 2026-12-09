@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok পোস্ট সর্টার"
+  },
+  "extShortName": {
+    "message": "Reels সর্টার"
+  },
+  "extDesc": {
+    "message": "Instagram ও TikTok ফিড লাইক, ভিউ, কমেন্ট, শেয়ার বা তারিখ অনুযায়ী সাজান। ফ্রি, সাইন-আপ ছাড়াই ভাইরাল পোস্ট খুঁজুন।"
+  },
+  "brandSub": {
+    "message": "ফিড সর্টার"
+  },
+  "sectionSort": {
+    "message": "সাজানো"
+  },
+  "sectionModules": {
+    "message": "মডিউল"
+  },
+  "labelMetric": {
+    "message": "যা দিয়ে সাজাবেন"
+  },
+  "labelDirection": {
+    "message": "ক্রম"
+  },
+  "dirDesc": {
+    "message": "অবরোহী"
+  },
+  "dirAsc": {
+    "message": "আরোহী"
+  },
+  "fieldOff": {
+    "message": "নিষ্ক্রিয়"
+  },
+  "fieldViews": {
+    "message": "ভিউ"
+  },
+  "fieldViewsReels": {
+    "message": "ভিউ (Reels)"
+  },
+  "fieldLikes": {
+    "message": "লাইক"
+  },
+  "fieldComments": {
+    "message": "কমেন্ট"
+  },
+  "fieldShares": {
+    "message": "শেয়ার"
+  },
+  "fieldSaves": {
+    "message": "সেভ"
+  },
+  "fieldDate": {
+    "message": "আপলোডের তারিখ"
+  },
+  "fieldDuration": {
+    "message": "সময়কাল"
+  },
+  "modInfoTtTitle": {
+    "message": "ভিডিও তথ্য ব্যাজ"
+  },
+  "modInfoTtDesc": {
+    "message": "ভিউ · লাইক · কমেন্ট"
+  },
+  "modInfoIgTitle": {
+    "message": "পোস্ট তথ্য ব্যাজ"
+  },
+  "modInfoIgDesc": {
+    "message": "লাইক · কমেন্ট · ভিউ"
+  },
+  "modDownloadTitle": {
+    "message": "ডাউনলোড বাটন"
+  },
+  "modDownloadTtDesc": {
+    "message": "ভিডিও mp4 হিসেবে ডাউনলোড করুন"
+  },
+  "modDownloadIgDesc": {
+    "message": "Reels / ছবি ডাউনলোড করুন"
+  },
+  "modToolbarTitle": {
+    "message": "পেজে সাজানোর বার"
+  },
+  "modToolbarDesc": {
+    "message": "গ্রিডের উপরে টুলবার"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok ফিড সর্টার"
+  },
+  "loginFeat1": {
+    "message": "ফিড লাইক · ভিউ · তারিখ অনুযায়ী সাজান"
+  },
+  "loginFeat2": {
+    "message": "প্রতিটি পোস্টে স্ট্যাট ব্যাজ"
+  },
+  "loginFeat3": {
+    "message": "এক ক্লিকে Reels ও ভিডিও ডাউনলোড"
+  },
+  "loginGoogle": {
+    "message": "Google দিয়ে চালিয়ে যান"
+  },
+  "loginError": {
+    "message": "সাইন-ইন ব্যর্থ হয়েছে। আবার চেষ্টা করুন।"
+  },
+  "logout": {
+    "message": "সাইন আউট"
+  },
+  "extEmpty": {
+    "message": "এখন দেখানোর মতো কোনো এক্সটেনশন নেই।"
+  },
+  "extError": {
+    "message": "এক্সটেনশন লোড করা যায়নি। আপনার সংযোগ পরীক্ষা করুন।"
+  },
+  "extView": {
+    "message": "Chrome-এ দেখুন"
+  },
+  "toolbarSort": {
+    "message": "সাজান:"
+  },
+  "dlVideo": {
+    "message": "ভিডিও ডাউনলোড"
+  },
+  "dlGeneric": {
+    "message": "ডাউনলোড"
+  },
+  "dlUnavailable": {
+    "message": "ভিডিও লিঙ্ক পাওয়া যায়নি। পৃষ্ঠাটি রিলোড করে আবার চেষ্টা করুন।"
+  },
+  "toolbarExport": {
+    "message": "CSV এক্সপোর্ট"
+  },
+  "csvNoData": {
+    "message": "এখনও রপ্তানি করার কিছু নেই — পোস্ট লোড করতে স্ক্রোল করুন"
+  },
+  "countVideos": {
+    "message": "$1টি ভিডিও",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1টি পোস্ট",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "মাসিক"
+  },
+  "planYearly": {
+    "message": "বার্ষিক"
+  },
+  "planSave": {
+    "message": "$1% সাশ্রয়",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "শীঘ্রই"
+  },
+  "plansFoot": {
+    "message": "নিরাপদ পেমেন্ট নতুন ট্যাবে খুলবে।"
+  },
+  "planBadgePremium": {
+    "message": "প্রিমিয়াম"
+  },
+  "frxLoadAll": {
+    "message": "সব লোড করুন"
+  },
+  "frxLoadAllTitle": {
+    "message": "প্রতিটি পোস্ট নিজে থেকে লোড করুন"
+  },
+  "frxFilter": {
+    "message": "দেখান"
+  },
+  "frxFilterAll": {
+    "message": "সব পোস্ট"
+  },
+  "frxFilterTop": {
+    "message": "সেরা পোস্ট (2×+)"
+  },
+  "frxFilter7": {
+    "message": "গত 7 দিন"
+  },
+  "frxFilter30": {
+    "message": "গত 30 দিন"
+  },
+  "frxFilter90": {
+    "message": "গত 90 দিন"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (প্রিমিয়াম)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "এটি প্রিমিয়াম ফিচার"
+  },
+  "frxPremBody": {
+    "message": "প্রিমিয়াম দিয়ে এই ফিচার আনলক করুন।"
+  },
+  "frxPremLoadAll": {
+    "message": "এক ক্লিকে সব পোস্ট লোড করুন, তারপর পুরো প্রোফাইল সাজান।"
+  },
+  "frxPremFilter": {
+    "message": "তারিখ দিয়ে ফিল্টার করুন, বা শুধু সেরা পোস্ট দেখুন।"
+  },
+  "frxPremIg": {
+    "message": "Instagram-এর প্রতিটি পোস্ট দেখুন ও সাজান, শুধু প্রথম $1টি নয়।",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "এখন নয়"
+  },
+  "frxPremGo": {
+    "message": "প্রিমিয়াম নিন"
+  },
+  "frxPremSignIn": {
+    "message": "টুলবারে FeedRank আইকনে ক্লিক করে আগে সাইন ইন করুন।"
+  },
+  "frxStop": {
+    "message": "থামান"
+  },
+  "frxLoading": {
+    "message": "সব পোস্ট লোড হচ্ছে…"
+  },
+  "frxCounter": {
+    "message": "$1টি পোস্ট লোড হয়েছে · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "সব লোড হয়েছে: $1টি পোস্ট",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "এখন সাজান, ফিল্টার করুন বা এক্সপোর্ট করুন।"
+  },
+  "frxTimesTitle": {
+    "message": "আপনার সাধারণ পোস্টের $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "বিনামূল্যে প্রিভিউ: প্রথম $1টি পোস্ট",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "সব আনলক করুন"
+  },
+  "tabPremium": {
+    "message": "প্রিমিয়াম"
+  },
+  "tabMore": {
+    "message": "আরও টুল"
+  },
+  "loginPrivacy": {
+    "message": "আমরা কখনও আপনার TikTok বা Instagram পাসওয়ার্ড চাই না।"
+  },
+  "signOutTitle": {
+    "message": "FeedRank থেকে সাইন আউট করবেন?"
+  },
+  "signOutText": {
+    "message": "আপনি যেকোনো সময় আবার সাইন ইন করতে পারবেন। সাজানোর সেটিংস এই ডিভাইসেই থাকবে।"
+  },
+  "cancel": {
+    "message": "বাতিল"
+  },
+  "premStrip": {
+    "message": "প্রিমিয়াম · কোনো সীমা নেই"
+  },
+  "premTitle": {
+    "message": "সবকিছু আনলক করুন"
+  },
+  "premLead": {
+    "message": "এক ক্লিকে পুরো প্রোফাইল লোড করুন এবং নিজের মতো ফিল্টার করুন।"
+  },
+  "premFeat1": {
+    "message": "এক ক্লিকে সব পোস্ট লোড করুন"
+  },
+  "premFeat2": {
+    "message": "তারিখ বা সেরা পোস্ট দিয়ে ফিল্টার"
+  },
+  "premFeat3": {
+    "message": "Instagram-এর প্রতিটি পোস্ট"
+  },
+  "premLimitNote": {
+    "message": "Instagram: প্রথম $1টি পোস্ট",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/মাস",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "বছরে একবার $1 বিল",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "প্রিমিয়াম নিন"
+  },
+  "premPricesError": {
+    "message": "দাম লোড করা যায়নি। সংযোগ দেখে আবার চেষ্টা করুন।"
+  },
+  "premSoonNote": {
+    "message": "প্ল্যান শীঘ্রই আসছে। একটু পরে আবার দেখুন।"
+  },
+  "retry": {
+    "message": "আবার চেষ্টা"
+  },
+  "memberTitle": {
+    "message": "প্রিমিয়াম চালু আছে"
+  },
+  "memberLead": {
+    "message": "সবকিছু আনলক করা আছে। কোনো সীমা নেই।"
+  },
+  "memberManage": {
+    "message": "প্ল্যান পরিচালনা"
+  },
+  "signInAgainTitle": {
+    "message": "আবার সাইন ইন করুন"
+  },
+  "signInAgainText": {
+    "message": "আপনার অ্যাকাউন্টের তথ্য পাওয়া যায়নি। চালিয়ে যেতে সাইন আউট করে আবার সাইন ইন করুন।"
+  },
+  "moreTitle": {
+    "message": "আমাদের আরও টুল"
+  },
+  "moreLead": {
+    "message": "আরও এক্সটেনশন, যা আপনার ভালো লাগতে পারে।"
+  }
+}

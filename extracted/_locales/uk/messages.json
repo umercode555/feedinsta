@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Сортувальник стрічки та постів"
+  },
+  "extShortName": {
+    "message": "Reels Сортувальник"
+  },
+  "extDesc": {
+    "message": "Сортуйте стрічку Instagram і TikTok за лайками, переглядами чи датою. Знаходьте вірусний контент. Безкоштовно."
+  },
+  "brandSub": {
+    "message": "Сортувальник стрічки"
+  },
+  "sectionSort": {
+    "message": "Сортування"
+  },
+  "sectionModules": {
+    "message": "Модулі"
+  },
+  "labelMetric": {
+    "message": "Сортувати за"
+  },
+  "labelDirection": {
+    "message": "Порядок"
+  },
+  "dirDesc": {
+    "message": "За спаданням"
+  },
+  "dirAsc": {
+    "message": "За зростанням"
+  },
+  "fieldOff": {
+    "message": "Вимкнено"
+  },
+  "fieldViews": {
+    "message": "Перегляди"
+  },
+  "fieldViewsReels": {
+    "message": "Перегляди (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Лайки"
+  },
+  "fieldComments": {
+    "message": "Коментарі"
+  },
+  "fieldShares": {
+    "message": "Поширення"
+  },
+  "fieldSaves": {
+    "message": "Збереження"
+  },
+  "fieldDate": {
+    "message": "Дата завантаження"
+  },
+  "fieldDuration": {
+    "message": "Тривалість"
+  },
+  "modInfoTtTitle": {
+    "message": "Бейджі з інфо про відео"
+  },
+  "modInfoTtDesc": {
+    "message": "Перегляди · лайки · коментарі"
+  },
+  "modInfoIgTitle": {
+    "message": "Бейджі з інфо про пост"
+  },
+  "modInfoIgDesc": {
+    "message": "Лайки · коментарі · перегляди"
+  },
+  "modDownloadTitle": {
+    "message": "Кнопки завантаження"
+  },
+  "modDownloadTtDesc": {
+    "message": "Завантажити відео у mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Завантажити Reels / фото"
+  },
+  "modToolbarTitle": {
+    "message": "Панель сортування на сторінці"
+  },
+  "modToolbarDesc": {
+    "message": "Панель над сіткою"
+  },
+  "loginTagline": {
+    "message": "Сортувальник стрічки Instagram і TikTok"
+  },
+  "loginFeat1": {
+    "message": "Сортуйте стрічку за лайками · переглядами · датою"
+  },
+  "loginFeat2": {
+    "message": "Бейджі зі статистикою на кожному пості"
+  },
+  "loginFeat3": {
+    "message": "Завантажуйте Reels і відео в один клік"
+  },
+  "loginGoogle": {
+    "message": "Продовжити з Google"
+  },
+  "loginError": {
+    "message": "Не вдалося увійти. Спробуйте ще раз."
+  },
+  "logout": {
+    "message": "Вийти"
+  },
+  "extEmpty": {
+    "message": "Наразі немає розширень для показу."
+  },
+  "extError": {
+    "message": "Не вдалося завантажити розширення. Перевірте з'єднання."
+  },
+  "extView": {
+    "message": "Переглянути в Chrome"
+  },
+  "toolbarSort": {
+    "message": "Сортувати:"
+  },
+  "dlVideo": {
+    "message": "Завантажити відео"
+  },
+  "dlGeneric": {
+    "message": "Завантажити"
+  },
+  "dlUnavailable": {
+    "message": "Посилання на відео недоступне. Перезавантажте сторінку та спробуйте ще раз."
+  },
+  "toolbarExport": {
+    "message": "Експорт у CSV"
+  },
+  "csvNoData": {
+    "message": "Поки нема чого експортувати — прокрутіть, щоб завантажити дописи"
+  },
+  "countVideos": {
+    "message": "$1 відео",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 дописів",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Щомісяця"
+  },
+  "planYearly": {
+    "message": "Щороку"
+  },
+  "planSave": {
+    "message": "Економія $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Незабаром"
+  },
+  "plansFoot": {
+    "message": "Безпечна оплата відкриється в новій вкладці."
+  },
+  "planBadgePremium": {
+    "message": "Преміум"
+  },
+  "frxLoadAll": {
+    "message": "Завантажити все"
+  },
+  "frxLoadAllTitle": {
+    "message": "Автоматично завантажити кожен пост"
+  },
+  "frxFilter": {
+    "message": "Показати"
+  },
+  "frxFilterAll": {
+    "message": "Усі пости"
+  },
+  "frxFilterTop": {
+    "message": "Найкращі (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Останні 7 днів"
+  },
+  "frxFilter30": {
+    "message": "Останні 30 днів"
+  },
+  "frxFilter90": {
+    "message": "Останні 90 днів"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Преміум)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Це функція Преміуму"
+  },
+  "frxPremBody": {
+    "message": "Відкрийте цю функцію з Преміумом."
+  },
+  "frxPremLoadAll": {
+    "message": "Завантажте кожен пост одним кліком, а потім відсортуйте весь профіль."
+  },
+  "frxPremFilter": {
+    "message": "Фільтруйте за датою або показуйте лише найкращі пости."
+  },
+  "frxPremIg": {
+    "message": "Переглядайте й сортуйте кожен пост з Instagram, а не лише перші $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Не зараз"
+  },
+  "frxPremGo": {
+    "message": "Отримати Преміум"
+  },
+  "frxPremSignIn": {
+    "message": "Натисніть значок FeedRank на панелі інструментів і спершу увійдіть."
+  },
+  "frxStop": {
+    "message": "Стоп"
+  },
+  "frxLoading": {
+    "message": "Завантаження всіх постів…"
+  },
+  "frxCounter": {
+    "message": "Завантажено дописів: $1 · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Усе завантажено: $1 дописів",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Тепер їх можна сортувати, фільтрувати чи експортувати."
+  },
+  "frxTimesTitle": {
+    "message": "$1 від вашого типового допису",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Безкоштовний перегляд: перші $1 постів",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Відкрити все"
+  },
+  "tabPremium": {
+    "message": "Преміум"
+  },
+  "tabMore": {
+    "message": "Ще"
+  },
+  "loginPrivacy": {
+    "message": "Ми ніколи не просимо ваш пароль від TikTok чи Instagram."
+  },
+  "signOutTitle": {
+    "message": "Вийти з FeedRank?"
+  },
+  "signOutText": {
+    "message": "Ви можете увійти знову будь-коли. Налаштування сортування залишаться на цьому пристрої."
+  },
+  "cancel": {
+    "message": "Скасувати"
+  },
+  "premStrip": {
+    "message": "Преміум · Без обмежень"
+  },
+  "premTitle": {
+    "message": "Відкрийте все"
+  },
+  "premLead": {
+    "message": "Завантажте весь профіль одним кліком і фільтруйте його як вам зручно."
+  },
+  "premFeat1": {
+    "message": "Завантажуйте всі пости одним кліком"
+  },
+  "premFeat2": {
+    "message": "Фільтр за датою або найкращими"
+  },
+  "premFeat3": {
+    "message": "Кожен пост з Instagram"
+  },
+  "premLimitNote": {
+    "message": "Instagram: перші $1 постів",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/міс.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Оплата щороку: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Отримати Преміум"
+  },
+  "premPricesError": {
+    "message": "Не вдалося завантажити ціни. Перевірте з'єднання й спробуйте ще раз."
+  },
+  "premSoonNote": {
+    "message": "Тарифи з'являться незабаром. Зазирніть трохи пізніше."
+  },
+  "retry": {
+    "message": "Ще раз"
+  },
+  "memberTitle": {
+    "message": "Преміум активний"
+  },
+  "memberLead": {
+    "message": "Усе відкрито. Без обмежень."
+  },
+  "memberManage": {
+    "message": "Керувати планом"
+  },
+  "signInAgainTitle": {
+    "message": "Увійдіть ще раз"
+  },
+  "signInAgainText": {
+    "message": "Ми не знайшли дані вашого облікового запису. Вийдіть і увійдіть знову, щоб продовжити."
+  },
+  "moreTitle": {
+    "message": "Більше наших інструментів"
+  },
+  "moreLead": {
+    "message": "Інші розширення, які можуть вам сподобатися."
+  }
+}

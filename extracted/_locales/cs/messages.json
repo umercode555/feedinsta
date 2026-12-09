@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok řazení příspěvků"
+  },
+  "extShortName": {
+    "message": "Řazení Reels"
+  },
+  "extDesc": {
+    "message": "Seřaďte feed na Instagramu a TikToku podle lajků, zhlédnutí, komentářů či data. Najděte virální a top obsah zdarma."
+  },
+  "brandSub": {
+    "message": "Řazení feedu"
+  },
+  "sectionSort": {
+    "message": "Řazení"
+  },
+  "sectionModules": {
+    "message": "Moduly"
+  },
+  "labelMetric": {
+    "message": "Seřadit podle"
+  },
+  "labelDirection": {
+    "message": "Pořadí"
+  },
+  "dirDesc": {
+    "message": "Sestupně"
+  },
+  "dirAsc": {
+    "message": "Vzestupně"
+  },
+  "fieldOff": {
+    "message": "Vypnuto"
+  },
+  "fieldViews": {
+    "message": "Zhlédnutí"
+  },
+  "fieldViewsReels": {
+    "message": "Zhlédnutí (Reels)"
+  },
+  "fieldLikes": {
+    "message": "To se mi líbí"
+  },
+  "fieldComments": {
+    "message": "Komentáře"
+  },
+  "fieldShares": {
+    "message": "Sdílení"
+  },
+  "fieldSaves": {
+    "message": "Uložení"
+  },
+  "fieldDate": {
+    "message": "Datum nahrání"
+  },
+  "fieldDuration": {
+    "message": "Délka"
+  },
+  "modInfoTtTitle": {
+    "message": "Štítky s informacemi o videu"
+  },
+  "modInfoTtDesc": {
+    "message": "Zhlédnutí · lajky · komentáře"
+  },
+  "modInfoIgTitle": {
+    "message": "Štítky s informacemi o příspěvku"
+  },
+  "modInfoIgDesc": {
+    "message": "Lajky · komentáře · zhlédnutí"
+  },
+  "modDownloadTitle": {
+    "message": "Tlačítka stahování"
+  },
+  "modDownloadTtDesc": {
+    "message": "Stáhnout video jako mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Stáhnout Reels / fotky"
+  },
+  "modToolbarTitle": {
+    "message": "Panel řazení na stránce"
+  },
+  "modToolbarDesc": {
+    "message": "Panel nástrojů nad mřížkou"
+  },
+  "loginTagline": {
+    "message": "Řazení feedu na Instagramu a TikToku"
+  },
+  "loginFeat1": {
+    "message": "Řaďte feed podle lajků · zhlédnutí · data"
+  },
+  "loginFeat2": {
+    "message": "Štítky se statistikami u každého příspěvku"
+  },
+  "loginFeat3": {
+    "message": "Stáhněte Reels a videa jedním kliknutím"
+  },
+  "loginGoogle": {
+    "message": "Pokračovat přes Google"
+  },
+  "loginError": {
+    "message": "Přihlášení se nezdařilo. Zkuste to prosím znovu."
+  },
+  "logout": {
+    "message": "Odhlásit se"
+  },
+  "extEmpty": {
+    "message": "Momentálně nejsou k zobrazení žádná rozšíření."
+  },
+  "extError": {
+    "message": "Rozšíření se nepodařilo načíst. Zkontrolujte připojení."
+  },
+  "extView": {
+    "message": "Zobrazit v Chromu"
+  },
+  "toolbarSort": {
+    "message": "Seřadit:"
+  },
+  "dlVideo": {
+    "message": "Stáhnout video"
+  },
+  "dlGeneric": {
+    "message": "Stáhnout"
+  },
+  "dlUnavailable": {
+    "message": "Odkaz na video není dostupný. Načtěte stránku znovu a zkuste to znovu."
+  },
+  "toolbarExport": {
+    "message": "Exportovat CSV"
+  },
+  "csvNoData": {
+    "message": "Zatím není co exportovat — posuňte se, aby se načetly příspěvky"
+  },
+  "countVideos": {
+    "message": "$1 videí",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 příspěvků",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Měsíční"
+  },
+  "planYearly": {
+    "message": "Roční"
+  },
+  "planSave": {
+    "message": "Ušetříte $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Brzy"
+  },
+  "plansFoot": {
+    "message": "Zabezpečená platba se otevře na nové kartě."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Načíst vše"
+  },
+  "frxLoadAllTitle": {
+    "message": "Automaticky načíst každý příspěvek"
+  },
+  "frxFilter": {
+    "message": "Zobrazit"
+  },
+  "frxFilterAll": {
+    "message": "Všechny příspěvky"
+  },
+  "frxFilterTop": {
+    "message": "Nejlepší (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Posledních 7 dní"
+  },
+  "frxFilter30": {
+    "message": "Posledních 30 dní"
+  },
+  "frxFilter90": {
+    "message": "Posledních 90 dní"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Toto je funkce Premium"
+  },
+  "frxPremBody": {
+    "message": "Odemkněte tuto funkci s Premium."
+  },
+  "frxPremLoadAll": {
+    "message": "Načtěte každý příspěvek jedním klikem a pak seřaďte celý profil."
+  },
+  "frxPremFilter": {
+    "message": "Filtrujte podle data nebo zobrazte jen své nejlepší příspěvky."
+  },
+  "frxPremIg": {
+    "message": "Zobrazte a řaďte každý příspěvek z Instagramu, ne jen prvních $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Teď ne"
+  },
+  "frxPremGo": {
+    "message": "Získat Premium"
+  },
+  "frxPremSignIn": {
+    "message": "Klikněte na ikonu FeedRank na liště a nejprve se přihlaste."
+  },
+  "frxStop": {
+    "message": "Stop"
+  },
+  "frxLoading": {
+    "message": "Načítání všech příspěvků…"
+  },
+  "frxCounter": {
+    "message": "Načteno $1 příspěvků · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Vše načteno: $1 příspěvků",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Teď je můžete řadit, filtrovat nebo exportovat."
+  },
+  "frxTimesTitle": {
+    "message": "$1 typického příspěvku",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Ukázka zdarma: prvních $1 příspěvků",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Odemknout vše"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Další"
+  },
+  "loginPrivacy": {
+    "message": "Nikdy nevyžadujeme vaše heslo k TikTok ani Instagram."
+  },
+  "signOutTitle": {
+    "message": "Odhlásit se z FeedRank?"
+  },
+  "signOutText": {
+    "message": "Kdykoli se můžete přihlásit znovu. Nastavení řazení zůstane v tomto zařízení."
+  },
+  "cancel": {
+    "message": "Zrušit"
+  },
+  "premStrip": {
+    "message": "Premium · Bez omezení"
+  },
+  "premTitle": {
+    "message": "Odemkněte vše"
+  },
+  "premLead": {
+    "message": "Načtěte celý profil jedním klikem a filtrujte ho po svém."
+  },
+  "premFeat1": {
+    "message": "Načtěte všechny příspěvky jedním klikem"
+  },
+  "premFeat2": {
+    "message": "Filtrujte podle data nebo nejlepších"
+  },
+  "premFeat3": {
+    "message": "Každý příspěvek z Instagramu"
+  },
+  "premLimitNote": {
+    "message": "Instagram: prvních $1 příspěvků",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/měs.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Účtováno ročně: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Získat Premium"
+  },
+  "premPricesError": {
+    "message": "Ceny se nepodařilo načíst. Zkontrolujte připojení a zkuste to znovu."
+  },
+  "premSoonNote": {
+    "message": "Tarify budou brzy k dispozici. Zkuste to za chvíli."
+  },
+  "retry": {
+    "message": "Znovu"
+  },
+  "memberTitle": {
+    "message": "Premium je aktivní"
+  },
+  "memberLead": {
+    "message": "Vše je odemčené. Bez omezení."
+  },
+  "memberManage": {
+    "message": "Spravovat tarif"
+  },
+  "signInAgainTitle": {
+    "message": "Přihlaste se prosím znovu"
+  },
+  "signInAgainText": {
+    "message": "Nenašli jsme údaje o vašem účtu. Odhlaste se a pro pokračování se přihlaste znovu."
+  },
+  "moreTitle": {
+    "message": "Další naše nástroje"
+  },
+  "moreLead": {
+    "message": "Jiná rozšíření, která se vám mohou líbit."
+  }
+}

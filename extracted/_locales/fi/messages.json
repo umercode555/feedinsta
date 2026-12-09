@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Julkaisujen Järjestäjä"
+  },
+  "extShortName": {
+    "message": "Reels-järjestäjä"
+  },
+  "extDesc": {
+    "message": "Järjestä Instagram- ja TikTok-feedit tykkäysten, katselujen tai päivämäärän mukaan. Löydä viraalit hitit. Ilmainen."
+  },
+  "brandSub": {
+    "message": "Feedin järjestäjä"
+  },
+  "sectionSort": {
+    "message": "Järjestäminen"
+  },
+  "sectionModules": {
+    "message": "Moduulit"
+  },
+  "labelMetric": {
+    "message": "Järjestä"
+  },
+  "labelDirection": {
+    "message": "Järjestys"
+  },
+  "dirDesc": {
+    "message": "Laskeva"
+  },
+  "dirAsc": {
+    "message": "Nouseva"
+  },
+  "fieldOff": {
+    "message": "Pois käytöstä"
+  },
+  "fieldViews": {
+    "message": "Katselut"
+  },
+  "fieldViewsReels": {
+    "message": "Katselut (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Tykkäykset"
+  },
+  "fieldComments": {
+    "message": "Kommentit"
+  },
+  "fieldShares": {
+    "message": "Jaot"
+  },
+  "fieldSaves": {
+    "message": "Tallennukset"
+  },
+  "fieldDate": {
+    "message": "Julkaisupäivä"
+  },
+  "fieldDuration": {
+    "message": "Kesto"
+  },
+  "modInfoTtTitle": {
+    "message": "Videon tietomerkit"
+  },
+  "modInfoTtDesc": {
+    "message": "Katselut · tykkäykset · kommentit"
+  },
+  "modInfoIgTitle": {
+    "message": "Julkaisun tietomerkit"
+  },
+  "modInfoIgDesc": {
+    "message": "Tykkäykset · kommentit · katselut"
+  },
+  "modDownloadTitle": {
+    "message": "Latauspainikkeet"
+  },
+  "modDownloadTtDesc": {
+    "message": "Lataa video mp4-muodossa"
+  },
+  "modDownloadIgDesc": {
+    "message": "Lataa Reels / kuvat"
+  },
+  "modToolbarTitle": {
+    "message": "Sivun järjestyspalkki"
+  },
+  "modToolbarDesc": {
+    "message": "Työkalupalkki ruudukon yläpuolella"
+  },
+  "loginTagline": {
+    "message": "Instagram- ja TikTok-feedin järjestäjä"
+  },
+  "loginFeat1": {
+    "message": "Järjestä feedit tykkäysten · katselujen · päivämäärän mukaan"
+  },
+  "loginFeat2": {
+    "message": "Tilastomerkit jokaisessa julkaisussa"
+  },
+  "loginFeat3": {
+    "message": "Lataa Reels ja videot yhdellä klikkauksella"
+  },
+  "loginGoogle": {
+    "message": "Jatka Google-tilillä"
+  },
+  "loginError": {
+    "message": "Kirjautuminen epäonnistui. Yritä uudelleen."
+  },
+  "logout": {
+    "message": "Kirjaudu ulos"
+  },
+  "extEmpty": {
+    "message": "Ei näytettäviä laajennuksia juuri nyt."
+  },
+  "extError": {
+    "message": "Laajennuksia ei voitu ladata. Tarkista yhteytesi."
+  },
+  "extView": {
+    "message": "Näytä Chromessa"
+  },
+  "toolbarSort": {
+    "message": "Järjestä:"
+  },
+  "dlVideo": {
+    "message": "Lataa video"
+  },
+  "dlGeneric": {
+    "message": "Lataa"
+  },
+  "dlUnavailable": {
+    "message": "Videolinkki ei ole saatavilla. Lataa sivu uudelleen ja yritä uudestaan."
+  },
+  "toolbarExport": {
+    "message": "Vie CSV"
+  },
+  "csvNoData": {
+    "message": "Ei vielä vietävää — vieritä ladataksesi julkaisuja"
+  },
+  "countVideos": {
+    "message": "$1 videota",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 julkaisua",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Kuukausittain"
+  },
+  "planYearly": {
+    "message": "Vuosittain"
+  },
+  "planSave": {
+    "message": "Säästä $1 %",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Pian"
+  },
+  "plansFoot": {
+    "message": "Turvallinen maksu avautuu uuteen välilehteen."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Lataa kaikki"
+  },
+  "frxLoadAllTitle": {
+    "message": "Lataa kaikki julkaisut automaattisesti"
+  },
+  "frxFilter": {
+    "message": "Näytä"
+  },
+  "frxFilterAll": {
+    "message": "Kaikki julkaisut"
+  },
+  "frxFilterTop": {
+    "message": "Parhaat (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Viimeiset 7 päivää"
+  },
+  "frxFilter30": {
+    "message": "Viimeiset 30 päivää"
+  },
+  "frxFilter90": {
+    "message": "Viimeiset 90 päivää"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Tämä on Premium-ominaisuus"
+  },
+  "frxPremBody": {
+    "message": "Avaa ominaisuus Premiumilla."
+  },
+  "frxPremLoadAll": {
+    "message": "Lataa kaikki julkaisut yhdellä klikkauksella ja järjestä koko profiili."
+  },
+  "frxPremFilter": {
+    "message": "Suodata päivämäärän mukaan tai näytä vain parhaat julkaisusi."
+  },
+  "frxPremIg": {
+    "message": "Näe ja järjestä kaikki Instagram-julkaisut, älä vain ensimmäisiä $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Ei nyt"
+  },
+  "frxPremGo": {
+    "message": "Hanki Premium"
+  },
+  "frxPremSignIn": {
+    "message": "Napsauta työkalupalkin FeedRank-kuvaketta ja kirjaudu ensin sisään."
+  },
+  "frxStop": {
+    "message": "Pysäytä"
+  },
+  "frxLoading": {
+    "message": "Ladataan kaikkia julkaisuja…"
+  },
+  "frxCounter": {
+    "message": "$1 julkaisua ladattu · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Kaikki ladattu: $1 julkaisua",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Nyt voit järjestää, suodattaa tai viedä ne."
+  },
+  "frxTimesTitle": {
+    "message": "$1 tyypillinen julkaisusi",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Ilmainen esikatselu: ensimmäiset $1 julkaisua",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Avaa kaikki"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Lisää"
+  },
+  "loginPrivacy": {
+    "message": "Emme koskaan kysy TikTok- tai Instagram-salasanaasi."
+  },
+  "signOutTitle": {
+    "message": "Kirjaudutaanko ulos FeedRankista?"
+  },
+  "signOutText": {
+    "message": "Voit kirjautua sisään milloin tahansa. Järjestysasetuksesi säilyvät tällä laitteella."
+  },
+  "cancel": {
+    "message": "Peruuta"
+  },
+  "premStrip": {
+    "message": "Premium · Ei rajoja"
+  },
+  "premTitle": {
+    "message": "Avaa kaikki"
+  },
+  "premLead": {
+    "message": "Lataa koko profiili yhdellä klikkauksella ja suodata haluamallasi tavalla."
+  },
+  "premFeat1": {
+    "message": "Lataa kaikki julkaisut yhdellä klikkauksella"
+  },
+  "premFeat2": {
+    "message": "Suodata päivämäärän tai parhaiden mukaan"
+  },
+  "premFeat3": {
+    "message": "Kaikki Instagram-julkaisut"
+  },
+  "premLimitNote": {
+    "message": "Instagram: ensimmäiset $1 julkaisua",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/kk",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Laskutetaan $1 vuodessa",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Hanki Premium"
+  },
+  "premPricesError": {
+    "message": "Hintoja ei voitu ladata. Tarkista yhteytesi ja yritä uudelleen."
+  },
+  "premSoonNote": {
+    "message": "Paketit tulevat pian. Palaa hetken päästä."
+  },
+  "retry": {
+    "message": "Yritä uudelleen"
+  },
+  "memberTitle": {
+    "message": "Premium on käytössä"
+  },
+  "memberLead": {
+    "message": "Kaikki on avattu. Ei rajoja."
+  },
+  "memberManage": {
+    "message": "Hallitse pakettia"
+  },
+  "signInAgainTitle": {
+    "message": "Kirjaudu sisään uudelleen"
+  },
+  "signInAgainText": {
+    "message": "Tilitietojasi ei löytynyt. Kirjaudu ulos ja takaisin sisään jatkaaksesi."
+  },
+  "moreTitle": {
+    "message": "Lisää työkaluja meiltä"
+  },
+  "moreLead": {
+    "message": "Muita laajennuksia, joista voit pitää."
+  }
+}

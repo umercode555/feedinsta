@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok पोस्ट सॉर्टर"
+  },
+  "extShortName": {
+    "message": "Reels सॉर्टर"
+  },
+  "extDesc": {
+    "message": "कोणतेही Instagram व TikTok फीड लाइक्स, व्ह्यूज, कमेंट्स, शेअर्स किंवा तारखेनुसार सॉर्ट करा. टॉप व व्हायरल पोस्ट लगेच शोधा. मोफत."
+  },
+  "brandSub": {
+    "message": "फीड सॉर्टर"
+  },
+  "sectionSort": {
+    "message": "सॉर्टिंग"
+  },
+  "sectionModules": {
+    "message": "मॉड्यूल्स"
+  },
+  "labelMetric": {
+    "message": "यानुसार सॉर्ट करा"
+  },
+  "labelDirection": {
+    "message": "क्रम"
+  },
+  "dirDesc": {
+    "message": "उतरता"
+  },
+  "dirAsc": {
+    "message": "चढता"
+  },
+  "fieldOff": {
+    "message": "बंद"
+  },
+  "fieldViews": {
+    "message": "व्ह्यूज"
+  },
+  "fieldViewsReels": {
+    "message": "व्ह्यूज (Reels)"
+  },
+  "fieldLikes": {
+    "message": "लाइक्स"
+  },
+  "fieldComments": {
+    "message": "कमेंट्स"
+  },
+  "fieldShares": {
+    "message": "शेअर्स"
+  },
+  "fieldSaves": {
+    "message": "सेव्ह्ज"
+  },
+  "fieldDate": {
+    "message": "अपलोड तारीख"
+  },
+  "fieldDuration": {
+    "message": "कालावधी"
+  },
+  "modInfoTtTitle": {
+    "message": "व्हिडिओ माहिती बॅजेस"
+  },
+  "modInfoTtDesc": {
+    "message": "व्ह्यूज · लाइक्स · कमेंट्स"
+  },
+  "modInfoIgTitle": {
+    "message": "पोस्ट माहिती बॅजेस"
+  },
+  "modInfoIgDesc": {
+    "message": "लाइक्स · कमेंट्स · व्ह्यूज"
+  },
+  "modDownloadTitle": {
+    "message": "डाउनलोड बटणे"
+  },
+  "modDownloadTtDesc": {
+    "message": "व्हिडिओ mp4 म्हणून डाउनलोड करा"
+  },
+  "modDownloadIgDesc": {
+    "message": "Reels / फोटो डाउनलोड करा"
+  },
+  "modToolbarTitle": {
+    "message": "पेजवरील सॉर्ट बार"
+  },
+  "modToolbarDesc": {
+    "message": "ग्रिडच्या वर टूलबार"
+  },
+  "loginTagline": {
+    "message": "Instagram व TikTok फीड सॉर्टर"
+  },
+  "loginFeat1": {
+    "message": "फीड लाइक्स · व्ह्यूज · तारखेनुसार सॉर्ट करा"
+  },
+  "loginFeat2": {
+    "message": "प्रत्येक पोस्टवर स्टॅट बॅजेस"
+  },
+  "loginFeat3": {
+    "message": "एका क्लिकमध्ये Reels व व्हिडिओ डाउनलोड करा"
+  },
+  "loginGoogle": {
+    "message": "Google सह सुरू ठेवा"
+  },
+  "loginError": {
+    "message": "साइन इन अयशस्वी. कृपया पुन्हा प्रयत्न करा."
+  },
+  "logout": {
+    "message": "साइन आउट"
+  },
+  "extEmpty": {
+    "message": "आत्ता दाखवण्यासाठी कोणतेही एक्स्टेंशन्स नाहीत."
+  },
+  "extError": {
+    "message": "एक्स्टेंशन्स लोड होऊ शकली नाहीत. तुमचे कनेक्शन तपासा."
+  },
+  "extView": {
+    "message": "Chrome मध्ये पाहा"
+  },
+  "toolbarSort": {
+    "message": "सॉर्ट:"
+  },
+  "dlVideo": {
+    "message": "व्हिडिओ डाउनलोड करा"
+  },
+  "dlGeneric": {
+    "message": "डाउनलोड"
+  },
+  "dlUnavailable": {
+    "message": "व्हिडिओ लिंक उपलब्ध नाही. पेज पुन्हा लोड करून पुन्हा प्रयत्न करा."
+  },
+  "toolbarExport": {
+    "message": "CSV निर्यात करा"
+  },
+  "csvNoData": {
+    "message": "अजून निर्यात करण्यासारखे काही नाही — पोस्ट लोड करण्यासाठी स्क्रोल करा"
+  },
+  "countVideos": {
+    "message": "$1 व्हिडिओ",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 पोस्ट",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "मासिक"
+  },
+  "planYearly": {
+    "message": "वार्षिक"
+  },
+  "planSave": {
+    "message": "$1% बचत",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "लवकरच"
+  },
+  "plansFoot": {
+    "message": "सुरक्षित पेमेंट नवीन टॅबमध्ये उघडेल."
+  },
+  "planBadgePremium": {
+    "message": "प्रीमियम"
+  },
+  "frxLoadAll": {
+    "message": "सर्व लोड करा"
+  },
+  "frxLoadAllTitle": {
+    "message": "प्रत्येक पोस्ट आपोआप लोड करा"
+  },
+  "frxFilter": {
+    "message": "दाखवा"
+  },
+  "frxFilterAll": {
+    "message": "सर्व पोस्ट"
+  },
+  "frxFilterTop": {
+    "message": "टॉप पोस्ट (2×+)"
+  },
+  "frxFilter7": {
+    "message": "गेले 7 दिवस"
+  },
+  "frxFilter30": {
+    "message": "गेले 30 दिवस"
+  },
+  "frxFilter90": {
+    "message": "गेले 90 दिवस"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (प्रीमियम)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "हे प्रीमियम फीचर आहे"
+  },
+  "frxPremBody": {
+    "message": "प्रीमियमने हे फीचर अनलॉक करा."
+  },
+  "frxPremLoadAll": {
+    "message": "एका क्लिकमध्ये प्रत्येक पोस्ट लोड करा, मग संपूर्ण प्रोफाइल सॉर्ट करा."
+  },
+  "frxPremFilter": {
+    "message": "तारखेनुसार फिल्टर करा, किंवा फक्त टॉप पोस्ट पाहा."
+  },
+  "frxPremIg": {
+    "message": "Instagram ची प्रत्येक पोस्ट पाहा आणि सॉर्ट करा, फक्त पहिल्या $1 नाही.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "आत्ता नाही"
+  },
+  "frxPremGo": {
+    "message": "प्रीमियम मिळवा"
+  },
+  "frxPremSignIn": {
+    "message": "टूलबारमधील FeedRank आयकॉनवर क्लिक करा आणि आधी साइन इन करा."
+  },
+  "frxStop": {
+    "message": "थांबवा"
+  },
+  "frxLoading": {
+    "message": "सर्व पोस्ट लोड होत आहेत…"
+  },
+  "frxCounter": {
+    "message": "$1 पोस्ट लोड झाल्या · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "सर्व लोड झाले: $1 पोस्ट",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "आता सॉर्ट, फिल्टर किंवा एक्सपोर्ट करा."
+  },
+  "frxTimesTitle": {
+    "message": "तुमच्या नेहमीच्या पोस्टच्या $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "मोफत पूर्वावलोकन: पहिल्या $1 पोस्ट",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "सर्व अनलॉक करा"
+  },
+  "tabPremium": {
+    "message": "प्रीमियम"
+  },
+  "tabMore": {
+    "message": "आणखी टूल्स"
+  },
+  "loginPrivacy": {
+    "message": "आम्ही तुमचा TikTok किंवा Instagram पासवर्ड कधीच मागत नाही."
+  },
+  "signOutTitle": {
+    "message": "FeedRank मधून साइन आउट करायचे?"
+  },
+  "signOutText": {
+    "message": "तुम्ही कधीही पुन्हा साइन इन करू शकता. तुमच्या सॉर्टिंग सेटिंग्ज या डिव्हाइसवरच राहतात."
+  },
+  "cancel": {
+    "message": "रद्द करा"
+  },
+  "premStrip": {
+    "message": "प्रीमियम · मर्यादा नाही"
+  },
+  "premTitle": {
+    "message": "सगळे अनलॉक करा"
+  },
+  "premLead": {
+    "message": "एका क्लिकमध्ये संपूर्ण प्रोफाइल लोड करा आणि हवे तसे फिल्टर करा."
+  },
+  "premFeat1": {
+    "message": "एका क्लिकमध्ये सर्व पोस्ट लोड करा"
+  },
+  "premFeat2": {
+    "message": "तारीख किंवा टॉप पोस्टने फिल्टर करा"
+  },
+  "premFeat3": {
+    "message": "Instagram ची प्रत्येक पोस्ट"
+  },
+  "premLimitNote": {
+    "message": "Instagram: पहिल्या $1 पोस्ट",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/महिना",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "वर्षातून एकदा $1 बिल",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "प्रीमियम मिळवा"
+  },
+  "premPricesError": {
+    "message": "किमती लोड होऊ शकल्या नाहीत. कनेक्शन तपासून पुन्हा प्रयत्न करा."
+  },
+  "premSoonNote": {
+    "message": "प्लॅन लवकरच येत आहेत. थोड्या वेळाने पुन्हा पाहा."
+  },
+  "retry": {
+    "message": "पुन्हा करा"
+  },
+  "memberTitle": {
+    "message": "प्रीमियम सुरू आहे"
+  },
+  "memberLead": {
+    "message": "सगळे अनलॉक आहे. मर्यादा नाही."
+  },
+  "memberManage": {
+    "message": "प्लॅन व्यवस्थापित करा"
+  },
+  "signInAgainTitle": {
+    "message": "कृपया पुन्हा साइन इन करा"
+  },
+  "signInAgainText": {
+    "message": "तुमच्या खात्याची माहिती सापडली नाही. पुढे जाण्यासाठी साइन आउट करून पुन्हा साइन इन करा."
+  },
+  "moreTitle": {
+    "message": "आमची आणखी टूल्स"
+  },
+  "moreLead": {
+    "message": "इतर एक्स्टेंशन्स जी तुम्हाला आवडू शकतात."
+  }
+}

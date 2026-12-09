@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – ממיין פוסטים ל-Instagram & TikTok"
+  },
+  "extShortName": {
+    "message": "ממיין Reels"
+  },
+  "extDesc": {
+    "message": "מיון פיד Instagram & TikTok לפי לייקים, צפיות, תגובות או תאריך. מצאו תוכן ויראלי מוביל. חינם, ללא הרשמה."
+  },
+  "brandSub": {
+    "message": "ממיין פיד"
+  },
+  "sectionSort": {
+    "message": "מיון"
+  },
+  "sectionModules": {
+    "message": "מודולים"
+  },
+  "labelMetric": {
+    "message": "מיין לפי"
+  },
+  "labelDirection": {
+    "message": "סדר"
+  },
+  "dirDesc": {
+    "message": "יורד"
+  },
+  "dirAsc": {
+    "message": "עולה"
+  },
+  "fieldOff": {
+    "message": "מושבת"
+  },
+  "fieldViews": {
+    "message": "צפיות"
+  },
+  "fieldViewsReels": {
+    "message": "צפיות (Reels)"
+  },
+  "fieldLikes": {
+    "message": "לייקים"
+  },
+  "fieldComments": {
+    "message": "תגובות"
+  },
+  "fieldShares": {
+    "message": "שיתופים"
+  },
+  "fieldSaves": {
+    "message": "שמירות"
+  },
+  "fieldDate": {
+    "message": "תאריך העלאה"
+  },
+  "fieldDuration": {
+    "message": "משך"
+  },
+  "modInfoTtTitle": {
+    "message": "תגי מידע לסרטון"
+  },
+  "modInfoTtDesc": {
+    "message": "צפיות · לייקים · תגובות"
+  },
+  "modInfoIgTitle": {
+    "message": "תגי מידע לפוסט"
+  },
+  "modInfoIgDesc": {
+    "message": "לייקים · תגובות · צפיות"
+  },
+  "modDownloadTitle": {
+    "message": "כפתורי הורדה"
+  },
+  "modDownloadTtDesc": {
+    "message": "הורדת סרטון כ-mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "הורדת Reels / תמונות"
+  },
+  "modToolbarTitle": {
+    "message": "סרגל מיון בעמוד"
+  },
+  "modToolbarDesc": {
+    "message": "סרגל כלים מעל הרשת"
+  },
+  "loginTagline": {
+    "message": "ממיין פיד Instagram & TikTok"
+  },
+  "loginFeat1": {
+    "message": "מיון פידים לפי לייקים · צפיות · תאריך"
+  },
+  "loginFeat2": {
+    "message": "תגי נתונים על כל פוסט"
+  },
+  "loginFeat3": {
+    "message": "הורדת Reels וסרטונים בלחיצה אחת"
+  },
+  "loginGoogle": {
+    "message": "המשך עם Google"
+  },
+  "loginError": {
+    "message": "ההתחברות נכשלה. נסה שוב."
+  },
+  "logout": {
+    "message": "התנתק"
+  },
+  "extEmpty": {
+    "message": "אין תוספים להצגה כרגע."
+  },
+  "extError": {
+    "message": "טעינת התוספים נכשלה. בדוק את החיבור."
+  },
+  "extView": {
+    "message": "צפה ב-Chrome"
+  },
+  "toolbarSort": {
+    "message": "מיין:"
+  },
+  "dlVideo": {
+    "message": "הורד סרטון"
+  },
+  "dlGeneric": {
+    "message": "הורד"
+  },
+  "dlUnavailable": {
+    "message": "קישור הווידאו אינו זמין. רענן את הדף ונסה שוב."
+  },
+  "toolbarExport": {
+    "message": "ייצוא CSV"
+  },
+  "csvNoData": {
+    "message": "אין עדיין מה לייצא — גלול כדי לטעון פוסטים"
+  },
+  "countVideos": {
+    "message": "$1 סרטונים",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 פוסטים",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "חודשי"
+  },
+  "planYearly": {
+    "message": "שנתי"
+  },
+  "planSave": {
+    "message": "חיסכון של $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "בקרוב"
+  },
+  "plansFoot": {
+    "message": "התשלום המאובטח ייפתח בלשונית חדשה."
+  },
+  "planBadgePremium": {
+    "message": "פרימיום"
+  },
+  "frxLoadAll": {
+    "message": "טען הכול"
+  },
+  "frxLoadAllTitle": {
+    "message": "טען את כל הפוסטים אוטומטית"
+  },
+  "frxFilter": {
+    "message": "הצג"
+  },
+  "frxFilterAll": {
+    "message": "כל הפוסטים"
+  },
+  "frxFilterTop": {
+    "message": "המובילים (2×+)"
+  },
+  "frxFilter7": {
+    "message": "7 הימים האחרונים"
+  },
+  "frxFilter30": {
+    "message": "30 הימים האחרונים"
+  },
+  "frxFilter90": {
+    "message": "90 הימים האחרונים"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (פרימיום)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "זו תכונת פרימיום"
+  },
+  "frxPremBody": {
+    "message": "פתח את התכונה הזו עם פרימיום."
+  },
+  "frxPremLoadAll": {
+    "message": "טען כל פוסט בלחיצה אחת, ואז מיין את הפרופיל כולו."
+  },
+  "frxPremFilter": {
+    "message": "סנן לפי תאריך, או הצג רק את הפוסטים המובילים."
+  },
+  "frxPremIg": {
+    "message": "ראה ומיין את כל הפוסטים ב-Instagram, לא רק את $1 הראשונים.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "לא עכשיו"
+  },
+  "frxPremGo": {
+    "message": "קבל פרימיום"
+  },
+  "frxPremSignIn": {
+    "message": "לחץ על סמל FeedRank בסרגל הכלים והתחבר קודם."
+  },
+  "frxStop": {
+    "message": "עצור"
+  },
+  "frxLoading": {
+    "message": "טוען את כל הפוסטים…"
+  },
+  "frxCounter": {
+    "message": "$1 פוסטים נטענו · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "הכול נטען: $1 פוסטים",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "עכשיו אפשר למיין, לסנן או לייצא."
+  },
+  "frxTimesTitle": {
+    "message": "$1 מהפוסט הרגיל שלך",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "תצוגה מקדימה חינם: $1 הפוסטים הראשונים",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "פתח הכול"
+  },
+  "tabPremium": {
+    "message": "פרימיום"
+  },
+  "tabMore": {
+    "message": "עוד"
+  },
+  "loginPrivacy": {
+    "message": "לעולם לא נבקש את הסיסמה שלך ל-TikTok או ל-Instagram."
+  },
+  "signOutTitle": {
+    "message": "להתנתק מ-FeedRank?"
+  },
+  "signOutText": {
+    "message": "אפשר להתחבר שוב בכל עת. הגדרות המיון נשארות במכשיר הזה."
+  },
+  "cancel": {
+    "message": "ביטול"
+  },
+  "premStrip": {
+    "message": "פרימיום · ללא הגבלה"
+  },
+  "premTitle": {
+    "message": "פתח הכול"
+  },
+  "premLead": {
+    "message": "טען פרופיל שלם בלחיצה אחת וסנן אותו כרצונך."
+  },
+  "premFeat1": {
+    "message": "טען את כל הפוסטים בלחיצה אחת"
+  },
+  "premFeat2": {
+    "message": "סינון לפי תאריך או הפוסטים המובילים"
+  },
+  "premFeat3": {
+    "message": "כל הפוסטים ב-Instagram"
+  },
+  "premLimitNote": {
+    "message": "Instagram: $1 הפוסטים הראשונים",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/חודש",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "חיוב שנתי של $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "קבל פרימיום"
+  },
+  "premPricesError": {
+    "message": "לא הצלחנו לטעון את המחירים. בדוק את החיבור ונסה שוב."
+  },
+  "premSoonNote": {
+    "message": "התוכניות יגיעו בקרוב. חזור בעוד רגע."
+  },
+  "retry": {
+    "message": "נסה שוב"
+  },
+  "memberTitle": {
+    "message": "פרימיום פעיל"
+  },
+  "memberLead": {
+    "message": "הכול פתוח. ללא הגבלה."
+  },
+  "memberManage": {
+    "message": "ניהול התוכנית"
+  },
+  "signInAgainTitle": {
+    "message": "התחבר שוב"
+  },
+  "signInAgainText": {
+    "message": "לא מצאנו את פרטי החשבון שלך. התנתק והתחבר שוב כדי להמשיך."
+  },
+  "moreTitle": {
+    "message": "עוד כלים מאיתנו"
+  },
+  "moreLead": {
+    "message": "תוספים נוספים שיכולים להתאים לך."
+  }
+}

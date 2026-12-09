@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Gönderi Sıralayıcı"
+  },
+  "extShortName": {
+    "message": "Reels Sıralayıcı"
+  },
+  "extDesc": {
+    "message": "Instagram & TikTok akışını beğeni, izlenme, yorum veya tarihe göre sırala. İstatistikleri gör, viral içeriği bul. Ücretsiz."
+  },
+  "brandSub": {
+    "message": "Akış Sıralayıcı"
+  },
+  "sectionSort": {
+    "message": "Sıralama"
+  },
+  "sectionModules": {
+    "message": "Modüller"
+  },
+  "labelMetric": {
+    "message": "Sıralama ölçütü"
+  },
+  "labelDirection": {
+    "message": "Sıra"
+  },
+  "dirDesc": {
+    "message": "Azalan"
+  },
+  "dirAsc": {
+    "message": "Artan"
+  },
+  "fieldOff": {
+    "message": "Kapalı"
+  },
+  "fieldViews": {
+    "message": "İzlenme"
+  },
+  "fieldViewsReels": {
+    "message": "İzlenme (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Beğeni"
+  },
+  "fieldComments": {
+    "message": "Yorum"
+  },
+  "fieldShares": {
+    "message": "Paylaşım"
+  },
+  "fieldSaves": {
+    "message": "Kaydetme"
+  },
+  "fieldDate": {
+    "message": "Yüklenme tarihi"
+  },
+  "fieldDuration": {
+    "message": "Süre"
+  },
+  "modInfoTtTitle": {
+    "message": "Video bilgi rozetleri"
+  },
+  "modInfoTtDesc": {
+    "message": "İzlenme · beğeni · yorum"
+  },
+  "modInfoIgTitle": {
+    "message": "Gönderi bilgi rozetleri"
+  },
+  "modInfoIgDesc": {
+    "message": "Beğeni · yorum · izlenme"
+  },
+  "modDownloadTitle": {
+    "message": "İndirme butonları"
+  },
+  "modDownloadTtDesc": {
+    "message": "Videoyu mp4 olarak indir"
+  },
+  "modDownloadIgDesc": {
+    "message": "Reels / fotoğraf indir"
+  },
+  "modToolbarTitle": {
+    "message": "Sayfa içi sıralama çubuğu"
+  },
+  "modToolbarDesc": {
+    "message": "Akışın üstünde araç çubuğu"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok Akış Sıralayıcı"
+  },
+  "loginFeat1": {
+    "message": "Akışı beğeni · izlenme · tarihe göre sırala"
+  },
+  "loginFeat2": {
+    "message": "Her gönderide istatistik rozetleri"
+  },
+  "loginFeat3": {
+    "message": "Reels ve videoları tek tıkla indir"
+  },
+  "loginGoogle": {
+    "message": "Google ile devam et"
+  },
+  "loginError": {
+    "message": "Giriş başarısız. Lütfen tekrar deneyin."
+  },
+  "logout": {
+    "message": "Çıkış yap"
+  },
+  "extEmpty": {
+    "message": "Şu anda gösterilecek eklenti yok."
+  },
+  "extError": {
+    "message": "Eklentiler yüklenemedi. Bağlantınızı kontrol edin."
+  },
+  "extView": {
+    "message": "Chrome'da görüntüle"
+  },
+  "toolbarSort": {
+    "message": "Sırala:"
+  },
+  "dlVideo": {
+    "message": "Videoyu indir"
+  },
+  "dlGeneric": {
+    "message": "İndir"
+  },
+  "dlUnavailable": {
+    "message": "Video bağlantısı alınamadı. Sayfayı yenileyip tekrar deneyin."
+  },
+  "toolbarExport": {
+    "message": "CSV olarak dışa aktar"
+  },
+  "csvNoData": {
+    "message": "Henüz dışa aktarılacak bir şey yok — gönderileri yüklemek için kaydırın"
+  },
+  "countVideos": {
+    "message": "$1 video",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 gönderi",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Aylık"
+  },
+  "planYearly": {
+    "message": "Yıllık"
+  },
+  "planSave": {
+    "message": "%$1 tasarruf",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Yakında"
+  },
+  "plansFoot": {
+    "message": "Güvenli ödeme yeni sekmede açılır."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Hepsini yükle"
+  },
+  "frxLoadAllTitle": {
+    "message": "Tüm gönderileri otomatik yükle"
+  },
+  "frxFilter": {
+    "message": "Göster"
+  },
+  "frxFilterAll": {
+    "message": "Tüm gönderiler"
+  },
+  "frxFilterTop": {
+    "message": "En iyiler (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Son 7 gün"
+  },
+  "frxFilter30": {
+    "message": "Son 30 gün"
+  },
+  "frxFilter90": {
+    "message": "Son 90 gün"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Bu bir Premium özelliği"
+  },
+  "frxPremBody": {
+    "message": "Bu özelliği Premium ile aç."
+  },
+  "frxPremLoadAll": {
+    "message": "Tek tıkla tüm gönderileri yükle, sonra bütün profili sırala."
+  },
+  "frxPremFilter": {
+    "message": "Tarihe göre süz ya da yalnız en iyi gönderileri göster."
+  },
+  "frxPremIg": {
+    "message": "Yalnız ilk $1 değil, Instagram'daki tüm gönderileri gör ve sırala.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Şimdi değil"
+  },
+  "frxPremGo": {
+    "message": "Premium'a geç"
+  },
+  "frxPremSignIn": {
+    "message": "Araç çubuğundaki FeedRank simgesine tıkla ve önce giriş yap."
+  },
+  "frxStop": {
+    "message": "Durdur"
+  },
+  "frxLoading": {
+    "message": "Tüm gönderiler yükleniyor…"
+  },
+  "frxCounter": {
+    "message": "$1 gönderi yüklendi · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Hepsi yüklendi: $1 gönderi",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Şimdi sırala, süz ya da dışa aktar."
+  },
+  "frxTimesTitle": {
+    "message": "Tipik gönderine göre $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Ücretsiz önizleme: ilk $1 gönderi",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Hepsinin kilidini aç"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Diğer araçlar"
+  },
+  "loginPrivacy": {
+    "message": "TikTok ya da Instagram parolanı asla istemeyiz."
+  },
+  "signOutTitle": {
+    "message": "FeedRank'ten çıkış yapılsın mı?"
+  },
+  "signOutText": {
+    "message": "İstediğin zaman yeniden giriş yapabilirsin. Sıralama ayarların bu cihazda kalır."
+  },
+  "cancel": {
+    "message": "Vazgeç"
+  },
+  "premStrip": {
+    "message": "Premium · Sınır yok"
+  },
+  "premTitle": {
+    "message": "Her şeyin kilidini aç"
+  },
+  "premLead": {
+    "message": "Profilin tamamını tek tıkla yükle, istediğin gibi süz."
+  },
+  "premFeat1": {
+    "message": "Tüm gönderileri tek tıkla yükle"
+  },
+  "premFeat2": {
+    "message": "Tarihe ya da en iyilere göre süz"
+  },
+  "premFeat3": {
+    "message": "Instagram'daki tüm gönderiler"
+  },
+  "premLimitNote": {
+    "message": "Instagram: ilk $1 gönderi",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/ay",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Yıllık $1 faturalanır",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Premium'a geç"
+  },
+  "premPricesError": {
+    "message": "Fiyatlar yüklenemedi. Bağlantını kontrol edip tekrar dene."
+  },
+  "premSoonNote": {
+    "message": "Paketler çok yakında. Biraz sonra tekrar bak."
+  },
+  "retry": {
+    "message": "Tekrar dene"
+  },
+  "memberTitle": {
+    "message": "Premium etkin"
+  },
+  "memberLead": {
+    "message": "Her şey açık. Sınır yok."
+  },
+  "memberManage": {
+    "message": "Planı yönet"
+  },
+  "signInAgainTitle": {
+    "message": "Lütfen yeniden giriş yap"
+  },
+  "signInAgainText": {
+    "message": "Hesap bilgilerini bulamadık. Devam etmek için çıkış yapıp yeniden giriş yap."
+  },
+  "moreTitle": {
+    "message": "Bizden daha fazla araç"
+  },
+  "moreLead": {
+    "message": "Beğenebileceğin diğer eklentiler."
+  }
+}

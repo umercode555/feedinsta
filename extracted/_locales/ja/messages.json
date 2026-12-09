@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok 投稿並べ替え"
+  },
+  "extShortName": {
+    "message": "Reels 並べ替え"
+  },
+  "extDesc": {
+    "message": "Instagram・TikTokのフィードをいいね・再生回数・コメント・日付で並べ替え。投稿の統計を一目で確認し、バズる人気動画をすぐ発見。無料・登録不要。"
+  },
+  "brandSub": {
+    "message": "フィード並べ替え"
+  },
+  "sectionSort": {
+    "message": "並べ替え"
+  },
+  "sectionModules": {
+    "message": "モジュール"
+  },
+  "labelMetric": {
+    "message": "並べ替え基準"
+  },
+  "labelDirection": {
+    "message": "順序"
+  },
+  "dirDesc": {
+    "message": "降順"
+  },
+  "dirAsc": {
+    "message": "昇順"
+  },
+  "fieldOff": {
+    "message": "無効"
+  },
+  "fieldViews": {
+    "message": "再生回数"
+  },
+  "fieldViewsReels": {
+    "message": "再生回数（Reels）"
+  },
+  "fieldLikes": {
+    "message": "いいね"
+  },
+  "fieldComments": {
+    "message": "コメント"
+  },
+  "fieldShares": {
+    "message": "シェア"
+  },
+  "fieldSaves": {
+    "message": "保存"
+  },
+  "fieldDate": {
+    "message": "投稿日"
+  },
+  "fieldDuration": {
+    "message": "再生時間"
+  },
+  "modInfoTtTitle": {
+    "message": "動画情報バッジ"
+  },
+  "modInfoTtDesc": {
+    "message": "再生回数 · いいね · コメント"
+  },
+  "modInfoIgTitle": {
+    "message": "投稿情報バッジ"
+  },
+  "modInfoIgDesc": {
+    "message": "いいね · コメント · 再生回数"
+  },
+  "modDownloadTitle": {
+    "message": "ダウンロードボタン"
+  },
+  "modDownloadTtDesc": {
+    "message": "動画をmp4でダウンロード"
+  },
+  "modDownloadIgDesc": {
+    "message": "Reels・写真をダウンロード"
+  },
+  "modToolbarTitle": {
+    "message": "ページ内並べ替えバー"
+  },
+  "modToolbarDesc": {
+    "message": "グリッド上部のツールバー"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok フィード並べ替え"
+  },
+  "loginFeat1": {
+    "message": "フィードをいいね · 再生回数 · 日付で並べ替え"
+  },
+  "loginFeat2": {
+    "message": "すべての投稿に統計バッジを表示"
+  },
+  "loginFeat3": {
+    "message": "Reels・動画をワンクリックでダウンロード"
+  },
+  "loginGoogle": {
+    "message": "Googleで続行"
+  },
+  "loginError": {
+    "message": "ログインに失敗しました。もう一度お試しください。"
+  },
+  "logout": {
+    "message": "ログアウト"
+  },
+  "extEmpty": {
+    "message": "現在表示できる拡張機能はありません。"
+  },
+  "extError": {
+    "message": "拡張機能を読み込めませんでした。接続を確認してください。"
+  },
+  "extView": {
+    "message": "Chromeで表示"
+  },
+  "toolbarSort": {
+    "message": "並べ替え："
+  },
+  "dlVideo": {
+    "message": "動画をダウンロード"
+  },
+  "dlGeneric": {
+    "message": "ダウンロード"
+  },
+  "dlUnavailable": {
+    "message": "動画のリンクを取得できませんでした。ページを再読み込みして、もう一度お試しください。"
+  },
+  "toolbarExport": {
+    "message": "CSVをエクスポート"
+  },
+  "csvNoData": {
+    "message": "まだ書き出すものがありません。スクロールして投稿を読み込んでください"
+  },
+  "countVideos": {
+    "message": "動画 $1 件",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "投稿 $1 件",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "月額"
+  },
+  "planYearly": {
+    "message": "年額"
+  },
+  "planSave": {
+    "message": "$1% お得",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "近日公開"
+  },
+  "plansFoot": {
+    "message": "安全な決済ページが新しいタブで開きます。"
+  },
+  "planBadgePremium": {
+    "message": "プレミアム"
+  },
+  "frxLoadAll": {
+    "message": "すべて読み込む"
+  },
+  "frxLoadAllTitle": {
+    "message": "すべての投稿を自動で読み込む"
+  },
+  "frxFilter": {
+    "message": "表示"
+  },
+  "frxFilterAll": {
+    "message": "すべての投稿"
+  },
+  "frxFilterTop": {
+    "message": "反応が良い投稿（2倍以上）"
+  },
+  "frxFilter7": {
+    "message": "過去7日間"
+  },
+  "frxFilter30": {
+    "message": "過去30日間"
+  },
+  "frxFilter90": {
+    "message": "過去90日間"
+  },
+  "frxPremiumOpt": {
+    "message": "$1（プレミアム）",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "これはプレミアム機能です"
+  },
+  "frxPremBody": {
+    "message": "プレミアムでこの機能が使えます。"
+  },
+  "frxPremLoadAll": {
+    "message": "ワンクリックで全投稿を読み込み、プロフィール全体を並べ替えられます。"
+  },
+  "frxPremFilter": {
+    "message": "日付で絞り込んだり、人気の投稿だけを表示できます。"
+  },
+  "frxPremIg": {
+    "message": "最初の $1 件だけでなく、Instagramの全投稿を表示・並べ替えできます。",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "今はしない"
+  },
+  "frxPremGo": {
+    "message": "プレミアムを入手"
+  },
+  "frxPremSignIn": {
+    "message": "ツールバーのFeedRankアイコンをクリックして、先にログインしてください。"
+  },
+  "frxStop": {
+    "message": "停止"
+  },
+  "frxLoading": {
+    "message": "すべての投稿を読み込み中…"
+  },
+  "frxCounter": {
+    "message": "$1 件の投稿を読み込み済み · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "すべて読み込み完了：$1 件",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "並べ替え、絞り込み、書き出しができます。"
+  },
+  "frxTimesTitle": {
+    "message": "普段の投稿の $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "無料プレビュー：最初の $1 件",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "すべて解除"
+  },
+  "tabPremium": {
+    "message": "プレミアム"
+  },
+  "tabMore": {
+    "message": "その他"
+  },
+  "loginPrivacy": {
+    "message": "TikTokやInstagramのパスワードは一切聞きません。"
+  },
+  "signOutTitle": {
+    "message": "FeedRankからログアウトしますか？"
+  },
+  "signOutText": {
+    "message": "いつでもまたログインできます。並べ替えの設定はこの端末に残ります。"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "premStrip": {
+    "message": "プレミアム・制限なし"
+  },
+  "premTitle": {
+    "message": "すべてを解放"
+  },
+  "premLead": {
+    "message": "プロフィール全体をワンクリックで読み込み、好きな条件で絞り込めます。"
+  },
+  "premFeat1": {
+    "message": "ワンクリックで全投稿を読み込み"
+  },
+  "premFeat2": {
+    "message": "日付や人気の投稿で絞り込み"
+  },
+  "premFeat3": {
+    "message": "Instagramの全投稿"
+  },
+  "premLimitNote": {
+    "message": "Instagram：最初の $1 件まで",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/月",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "年額 $1 でお支払い",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "プレミアムを入手"
+  },
+  "premPricesError": {
+    "message": "料金を読み込めませんでした。接続を確認してもう一度お試しください。"
+  },
+  "premSoonNote": {
+    "message": "プランは近日公開です。もうしばらくお待ちください。"
+  },
+  "retry": {
+    "message": "再試行"
+  },
+  "memberTitle": {
+    "message": "プレミアムは有効です"
+  },
+  "memberLead": {
+    "message": "すべて使えます。制限はありません。"
+  },
+  "memberManage": {
+    "message": "プランを管理"
+  },
+  "signInAgainTitle": {
+    "message": "もう一度ログインしてください"
+  },
+  "signInAgainText": {
+    "message": "アカウント情報が見つかりませんでした。ログアウトして、もう一度ログインしてください。"
+  },
+  "moreTitle": {
+    "message": "ほかのツール"
+  },
+  "moreLead": {
+    "message": "気に入るかもしれない拡張機能です。"
+  }
+}

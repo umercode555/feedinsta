@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Sắp Xếp Bài Đăng"
+  },
+  "extShortName": {
+    "message": "Sắp Xếp Reels"
+  },
+  "extDesc": {
+    "message": "Sắp xếp feed Instagram & TikTok theo lượt thích, lượt xem, bình luận hoặc ngày. Tìm nhanh video viral. Miễn phí."
+  },
+  "brandSub": {
+    "message": "Sắp Xếp Feed"
+  },
+  "sectionSort": {
+    "message": "Sắp xếp"
+  },
+  "sectionModules": {
+    "message": "Mô-đun"
+  },
+  "labelMetric": {
+    "message": "Sắp xếp theo"
+  },
+  "labelDirection": {
+    "message": "Thứ tự"
+  },
+  "dirDesc": {
+    "message": "Giảm dần"
+  },
+  "dirAsc": {
+    "message": "Tăng dần"
+  },
+  "fieldOff": {
+    "message": "Tắt"
+  },
+  "fieldViews": {
+    "message": "Lượt xem"
+  },
+  "fieldViewsReels": {
+    "message": "Lượt xem (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Lượt thích"
+  },
+  "fieldComments": {
+    "message": "Bình luận"
+  },
+  "fieldShares": {
+    "message": "Lượt chia sẻ"
+  },
+  "fieldSaves": {
+    "message": "Lượt lưu"
+  },
+  "fieldDate": {
+    "message": "Ngày đăng"
+  },
+  "fieldDuration": {
+    "message": "Thời lượng"
+  },
+  "modInfoTtTitle": {
+    "message": "Huy hiệu thông tin video"
+  },
+  "modInfoTtDesc": {
+    "message": "Lượt xem · thích · bình luận"
+  },
+  "modInfoIgTitle": {
+    "message": "Huy hiệu thông tin bài đăng"
+  },
+  "modInfoIgDesc": {
+    "message": "Thích · bình luận · lượt xem"
+  },
+  "modDownloadTitle": {
+    "message": "Nút tải xuống"
+  },
+  "modDownloadTtDesc": {
+    "message": "Tải video dạng mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Tải Reels / ảnh"
+  },
+  "modToolbarTitle": {
+    "message": "Thanh sắp xếp trên trang"
+  },
+  "modToolbarDesc": {
+    "message": "Thanh công cụ phía trên lưới"
+  },
+  "loginTagline": {
+    "message": "Sắp Xếp Feed Instagram & TikTok"
+  },
+  "loginFeat1": {
+    "message": "Sắp xếp feed theo thích · lượt xem · ngày"
+  },
+  "loginFeat2": {
+    "message": "Huy hiệu chỉ số trên mọi bài đăng"
+  },
+  "loginFeat3": {
+    "message": "Tải Reels & video chỉ với một cú nhấp"
+  },
+  "loginGoogle": {
+    "message": "Tiếp tục với Google"
+  },
+  "loginError": {
+    "message": "Đăng nhập thất bại. Vui lòng thử lại."
+  },
+  "logout": {
+    "message": "Đăng xuất"
+  },
+  "extEmpty": {
+    "message": "Hiện chưa có tiện ích nào để hiển thị."
+  },
+  "extError": {
+    "message": "Không thể tải tiện ích. Kiểm tra kết nối của bạn."
+  },
+  "extView": {
+    "message": "Xem trong Chrome"
+  },
+  "toolbarSort": {
+    "message": "Sắp xếp:"
+  },
+  "dlVideo": {
+    "message": "Tải video"
+  },
+  "dlGeneric": {
+    "message": "Tải xuống"
+  },
+  "dlUnavailable": {
+    "message": "Không lấy được liên kết video. Hãy tải lại trang và thử lại."
+  },
+  "toolbarExport": {
+    "message": "Xuất CSV"
+  },
+  "csvNoData": {
+    "message": "Chưa có gì để xuất — cuộn để tải bài viết"
+  },
+  "countVideos": {
+    "message": "$1 video",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 bài viết",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Hằng tháng"
+  },
+  "planYearly": {
+    "message": "Hằng năm"
+  },
+  "planSave": {
+    "message": "Tiết kiệm $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Sắp có"
+  },
+  "plansFoot": {
+    "message": "Trang thanh toán an toàn mở trong tab mới."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Tải tất cả"
+  },
+  "frxLoadAllTitle": {
+    "message": "Tự động tải mọi bài đăng"
+  },
+  "frxFilter": {
+    "message": "Hiển thị"
+  },
+  "frxFilterAll": {
+    "message": "Tất cả bài đăng"
+  },
+  "frxFilterTop": {
+    "message": "Nổi bật nhất (từ 2×)"
+  },
+  "frxFilter7": {
+    "message": "7 ngày qua"
+  },
+  "frxFilter30": {
+    "message": "30 ngày qua"
+  },
+  "frxFilter90": {
+    "message": "90 ngày qua"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Đây là tính năng Premium"
+  },
+  "frxPremBody": {
+    "message": "Mở khóa tính năng này với Premium."
+  },
+  "frxPremLoadAll": {
+    "message": "Tải mọi bài đăng bằng một cú nhấp, rồi sắp xếp cả trang cá nhân."
+  },
+  "frxPremFilter": {
+    "message": "Lọc theo ngày, hoặc chỉ hiện các bài nổi bật của bạn."
+  },
+  "frxPremIg": {
+    "message": "Xem và sắp xếp mọi bài đăng Instagram, không chỉ $1 bài đầu.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Để sau"
+  },
+  "frxPremGo": {
+    "message": "Nhận Premium"
+  },
+  "frxPremSignIn": {
+    "message": "Nhấp biểu tượng FeedRank trên thanh công cụ và đăng nhập trước."
+  },
+  "frxStop": {
+    "message": "Dừng"
+  },
+  "frxLoading": {
+    "message": "Đang tải tất cả bài đăng…"
+  },
+  "frxCounter": {
+    "message": "Đã tải $1 bài đăng · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Đã tải xong: $1 bài đăng",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Giờ bạn có thể sắp xếp, lọc hoặc xuất."
+  },
+  "frxTimesTitle": {
+    "message": "$1 so với bài thường của bạn",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Xem thử miễn phí: $1 bài đầu",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Mở khóa tất cả"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Thêm"
+  },
+  "loginPrivacy": {
+    "message": "Chúng tôi không bao giờ hỏi mật khẩu TikTok hay Instagram của bạn."
+  },
+  "signOutTitle": {
+    "message": "Đăng xuất khỏi FeedRank?"
+  },
+  "signOutText": {
+    "message": "Bạn có thể đăng nhập lại bất cứ lúc nào. Cài đặt sắp xếp vẫn được giữ trên thiết bị này."
+  },
+  "cancel": {
+    "message": "Hủy"
+  },
+  "premStrip": {
+    "message": "Premium · Không giới hạn"
+  },
+  "premTitle": {
+    "message": "Mở khóa tất cả"
+  },
+  "premLead": {
+    "message": "Tải cả trang cá nhân chỉ với một cú nhấp và lọc theo ý bạn."
+  },
+  "premFeat1": {
+    "message": "Tải tất cả bài đăng bằng một cú nhấp"
+  },
+  "premFeat2": {
+    "message": "Lọc theo ngày hoặc bài nổi bật"
+  },
+  "premFeat3": {
+    "message": "Mọi bài đăng trên Instagram"
+  },
+  "premLimitNote": {
+    "message": "Instagram: $1 bài đầu tiên",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/tháng",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Thanh toán $1 mỗi năm",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Nhận Premium"
+  },
+  "premPricesError": {
+    "message": "Không tải được giá. Hãy kiểm tra kết nối rồi thử lại."
+  },
+  "premSoonNote": {
+    "message": "Các gói sắp ra mắt. Hãy quay lại sau nhé."
+  },
+  "retry": {
+    "message": "Thử lại"
+  },
+  "memberTitle": {
+    "message": "Premium đang bật"
+  },
+  "memberLead": {
+    "message": "Mọi thứ đã được mở khóa. Không giới hạn."
+  },
+  "memberManage": {
+    "message": "Quản lý gói"
+  },
+  "signInAgainTitle": {
+    "message": "Vui lòng đăng nhập lại"
+  },
+  "signInAgainText": {
+    "message": "Chúng tôi không tìm thấy thông tin tài khoản. Hãy đăng xuất rồi đăng nhập lại."
+  },
+  "moreTitle": {
+    "message": "Thêm công cụ từ chúng tôi"
+  },
+  "moreLead": {
+    "message": "Các tiện ích khác bạn có thể thích."
+  }
+}

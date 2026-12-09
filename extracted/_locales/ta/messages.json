@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok போஸ்ட் வரிசைப்படுத்தி"
+  },
+  "extShortName": {
+    "message": "Reels வரிசை"
+  },
+  "extDesc": {
+    "message": "Instagram & TikTok ஃபீடை லைக்ஸ், வியூஸ், கமெண்ட்ஸ், தேதி வாரியாக வரிசைப்படுத்துங்கள். வைரல் போஸ்ட்களை உடனே கண்டறியுங்கள். இலவசம்."
+  },
+  "brandSub": {
+    "message": "ஃபீட் வரிசைப்படுத்தி"
+  },
+  "sectionSort": {
+    "message": "வரிசைப்படுத்துதல்"
+  },
+  "sectionModules": {
+    "message": "தொகுதிகள்"
+  },
+  "labelMetric": {
+    "message": "வரிசைப்படுத்து"
+  },
+  "labelDirection": {
+    "message": "வரிசை முறை"
+  },
+  "dirDesc": {
+    "message": "இறங்குவரிசை"
+  },
+  "dirAsc": {
+    "message": "ஏறுவரிசை"
+  },
+  "fieldOff": {
+    "message": "முடக்கப்பட்டது"
+  },
+  "fieldViews": {
+    "message": "வியூஸ்"
+  },
+  "fieldViewsReels": {
+    "message": "வியூஸ் (Reels)"
+  },
+  "fieldLikes": {
+    "message": "லைக்ஸ்"
+  },
+  "fieldComments": {
+    "message": "கமெண்ட்ஸ்"
+  },
+  "fieldShares": {
+    "message": "ஷேர்கள்"
+  },
+  "fieldSaves": {
+    "message": "சேமிப்புகள்"
+  },
+  "fieldDate": {
+    "message": "பதிவேற்றிய தேதி"
+  },
+  "fieldDuration": {
+    "message": "கால அளவு"
+  },
+  "modInfoTtTitle": {
+    "message": "வீடியோ தகவல் பேட்ஜ்கள்"
+  },
+  "modInfoTtDesc": {
+    "message": "வியூஸ் · லைக்ஸ் · கமெண்ட்ஸ்"
+  },
+  "modInfoIgTitle": {
+    "message": "போஸ்ட் தகவல் பேட்ஜ்கள்"
+  },
+  "modInfoIgDesc": {
+    "message": "லைக்ஸ் · கமெண்ட்ஸ் · வியூஸ்"
+  },
+  "modDownloadTitle": {
+    "message": "பதிவிறக்க பட்டன்கள்"
+  },
+  "modDownloadTtDesc": {
+    "message": "வீடியோவை mp4 ஆக பதிவிறக்கு"
+  },
+  "modDownloadIgDesc": {
+    "message": "Reels / புகைப்படங்களை பதிவிறக்கு"
+  },
+  "modToolbarTitle": {
+    "message": "பக்கத்தில் வரிசை பட்டை"
+  },
+  "modToolbarDesc": {
+    "message": "கிரிட்டிற்கு மேல் கருவிப்பட்டை"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok ஃபீட் வரிசைப்படுத்தி"
+  },
+  "loginFeat1": {
+    "message": "ஃபீடை லைக்ஸ் · வியூஸ் · தேதி வாரியாக வரிசைப்படுத்து"
+  },
+  "loginFeat2": {
+    "message": "ஒவ்வொரு போஸ்ட்டிலும் புள்ளிவிவர பேட்ஜ்கள்"
+  },
+  "loginFeat3": {
+    "message": "Reels & வீடியோக்களை ஒரே கிளிக்கில் பதிவிறக்கு"
+  },
+  "loginGoogle": {
+    "message": "Google மூலம் தொடரவும்"
+  },
+  "loginError": {
+    "message": "உள்நுழைவு தோல்வியடைந்தது. மீண்டும் முயற்சிக்கவும்."
+  },
+  "logout": {
+    "message": "வெளியேறு"
+  },
+  "extEmpty": {
+    "message": "இப்போது காட்ட நீட்டிப்புகள் எதுவும் இல்லை."
+  },
+  "extError": {
+    "message": "நீட்டிப்புகளை ஏற்ற முடியவில்லை. உங்கள் இணைப்பைச் சரிபார்க்கவும்."
+  },
+  "extView": {
+    "message": "Chrome இல் காண்க"
+  },
+  "toolbarSort": {
+    "message": "வரிசை:"
+  },
+  "dlVideo": {
+    "message": "வீடியோவை பதிவிறக்கு"
+  },
+  "dlGeneric": {
+    "message": "பதிவிறக்கு"
+  },
+  "dlUnavailable": {
+    "message": "வீடியோ இணைப்பு கிடைக்கவில்லை. பக்கத்தை மீண்டும் ஏற்றி முயற்சிக்கவும்."
+  },
+  "toolbarExport": {
+    "message": "CSV ஏற்றுமதி"
+  },
+  "csvNoData": {
+    "message": "இன்னும் ஏற்றுமதி செய்ய ஒன்றுமில்லை — இடுகைகளை ஏற்ற உருட்டவும்"
+  },
+  "countVideos": {
+    "message": "$1 வீடியோ",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 இடுகை",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "மாதாந்திரம்"
+  },
+  "planYearly": {
+    "message": "ஆண்டுதோறும்"
+  },
+  "planSave": {
+    "message": "$1% சேமிப்பு",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "விரைவில்"
+  },
+  "plansFoot": {
+    "message": "பாதுகாப்பான கட்டணப் பக்கம் புதிய தாவலில் திறக்கும்."
+  },
+  "planBadgePremium": {
+    "message": "பிரீமியம்"
+  },
+  "frxLoadAll": {
+    "message": "அனைத்தையும் ஏற்று"
+  },
+  "frxLoadAllTitle": {
+    "message": "ஒவ்வொரு போஸ்ட்டையும் தானாக ஏற்று"
+  },
+  "frxFilter": {
+    "message": "காட்டு"
+  },
+  "frxFilterAll": {
+    "message": "அனைத்து போஸ்ட்கள்"
+  },
+  "frxFilterTop": {
+    "message": "சிறந்த போஸ்ட்கள் (2×+)"
+  },
+  "frxFilter7": {
+    "message": "கடந்த 7 நாட்கள்"
+  },
+  "frxFilter30": {
+    "message": "கடந்த 30 நாட்கள்"
+  },
+  "frxFilter90": {
+    "message": "கடந்த 90 நாட்கள்"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (பிரீமியம்)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "இது பிரீமியம் வசதி"
+  },
+  "frxPremBody": {
+    "message": "பிரீமியம் மூலம் இந்த வசதியைத் திறக்கவும்."
+  },
+  "frxPremLoadAll": {
+    "message": "ஒரே கிளிக்கில் ஒவ்வொரு போஸ்ட்டையும் ஏற்றி, முழு சுயவிவரத்தையும் வரிசைப்படுத்துங்கள்."
+  },
+  "frxPremFilter": {
+    "message": "தேதி வாரியாக வடிகட்டுங்கள், அல்லது சிறந்த போஸ்ட்களை மட்டும் பாருங்கள்."
+  },
+  "frxPremIg": {
+    "message": "Instagram-இன் ஒவ்வொரு போஸ்ட்டையும் பார்த்து வரிசைப்படுத்துங்கள், முதல் $1 மட்டும் அல்ல.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "இப்போது வேண்டாம்"
+  },
+  "frxPremGo": {
+    "message": "பிரீமியம் பெறுங்கள்"
+  },
+  "frxPremSignIn": {
+    "message": "கருவிப்பட்டியில் FeedRank ஐகானைக் கிளிக் செய்து, முதலில் உள்நுழையுங்கள்."
+  },
+  "frxStop": {
+    "message": "நிறுத்து"
+  },
+  "frxLoading": {
+    "message": "அனைத்து போஸ்ட்களும் ஏற்றப்படுகின்றன…"
+  },
+  "frxCounter": {
+    "message": "$1 போஸ்ட்கள் ஏற்றப்பட்டன · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "அனைத்தும் ஏற்றப்பட்டன: $1 போஸ்ட்கள்",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "இனி வரிசைப்படுத்தி, வடிகட்டி, ஏற்றுமதி செய்யலாம்."
+  },
+  "frxTimesTitle": {
+    "message": "உங்கள் வழக்கமான போஸ்ட்டை விட $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "இலவச முன்னோட்டம்: முதல் $1 போஸ்ட்கள்",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "அனைத்தையும் திற"
+  },
+  "tabPremium": {
+    "message": "பிரீமியம்"
+  },
+  "tabMore": {
+    "message": "மேலும்"
+  },
+  "loginPrivacy": {
+    "message": "உங்கள் TikTok அல்லது Instagram கடவுச்சொல்லை நாங்கள் ஒருபோதும் கேட்க மாட்டோம்."
+  },
+  "signOutTitle": {
+    "message": "FeedRank-இலிருந்து வெளியேறவா?"
+  },
+  "signOutText": {
+    "message": "எப்போது வேண்டுமானாலும் மீண்டும் உள்நுழையலாம். உங்கள் வரிசைப்படுத்தும் அமைப்புகள் இந்தச் சாதனத்திலேயே இருக்கும்."
+  },
+  "cancel": {
+    "message": "ரத்துசெய்"
+  },
+  "premStrip": {
+    "message": "பிரீமியம் · வரம்பு இல்லை"
+  },
+  "premTitle": {
+    "message": "அனைத்தையும் திறக்கவும்"
+  },
+  "premLead": {
+    "message": "ஒரே கிளிக்கில் முழு சுயவிவரத்தையும் ஏற்றி, உங்கள் விருப்பப்படி வடிகட்டுங்கள்."
+  },
+  "premFeat1": {
+    "message": "ஒரே கிளிக்கில் அனைத்து போஸ்ட்களையும் ஏற்று"
+  },
+  "premFeat2": {
+    "message": "தேதி அல்லது சிறந்த போஸ்ட்கள் மூலம் வடிகட்டு"
+  },
+  "premFeat3": {
+    "message": "Instagram-இன் ஒவ்வொரு போஸ்ட்டும்"
+  },
+  "premLimitNote": {
+    "message": "Instagram: முதல் $1 போஸ்ட்கள்",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/மாதம்",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "ஆண்டுக்கு ஒருமுறை $1 கட்டணம்",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "பிரீமியம் பெறுங்கள்"
+  },
+  "premPricesError": {
+    "message": "விலைகளை ஏற்ற முடியவில்லை. இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்."
+  },
+  "premSoonNote": {
+    "message": "திட்டங்கள் விரைவில் வருகின்றன. சிறிது நேரம் கழித்துப் பாருங்கள்."
+  },
+  "retry": {
+    "message": "மீண்டும் முயல்"
+  },
+  "memberTitle": {
+    "message": "பிரீமியம் செயலில் உள்ளது"
+  },
+  "memberLead": {
+    "message": "அனைத்தும் திறக்கப்பட்டுள்ளன. வரம்பு இல்லை."
+  },
+  "memberManage": {
+    "message": "திட்டத்தை நிர்வகி"
+  },
+  "signInAgainTitle": {
+    "message": "மீண்டும் உள்நுழையவும்"
+  },
+  "signInAgainText": {
+    "message": "உங்கள் கணக்கு விவரங்கள் கிடைக்கவில்லை. தொடர, வெளியேறி மீண்டும் உள்நுழையவும்."
+  },
+  "moreTitle": {
+    "message": "எங்களின் மேலும் கருவிகள்"
+  },
+  "moreLead": {
+    "message": "உங்களுக்குப் பிடிக்கக்கூடிய பிற நீட்டிப்புகள்."
+  }
+}

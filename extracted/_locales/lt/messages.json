@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok įrašų rūšiavimas"
+  },
+  "extShortName": {
+    "message": "Reels rūšiuoklė"
+  },
+  "extDesc": {
+    "message": "Rūšiuok Instagram ir TikTok srautą pagal patiktukus, peržiūras, komentarus ar datą. Rask viral įrašus. Nemokama."
+  },
+  "brandSub": {
+    "message": "Srauto rūšiuoklė"
+  },
+  "sectionSort": {
+    "message": "Rūšiavimas"
+  },
+  "sectionModules": {
+    "message": "Moduliai"
+  },
+  "labelMetric": {
+    "message": "Rūšiuoti pagal"
+  },
+  "labelDirection": {
+    "message": "Tvarka"
+  },
+  "dirDesc": {
+    "message": "Mažėjančia tvarka"
+  },
+  "dirAsc": {
+    "message": "Didėjančia tvarka"
+  },
+  "fieldOff": {
+    "message": "Išjungta"
+  },
+  "fieldViews": {
+    "message": "Peržiūros"
+  },
+  "fieldViewsReels": {
+    "message": "Peržiūros (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Patiktukai"
+  },
+  "fieldComments": {
+    "message": "Komentarai"
+  },
+  "fieldShares": {
+    "message": "Pasidalijimai"
+  },
+  "fieldSaves": {
+    "message": "Išsaugojimai"
+  },
+  "fieldDate": {
+    "message": "Įkėlimo data"
+  },
+  "fieldDuration": {
+    "message": "Trukmė"
+  },
+  "modInfoTtTitle": {
+    "message": "Vaizdo įrašo info ženkleliai"
+  },
+  "modInfoTtDesc": {
+    "message": "Peržiūros · patiktukai · komentarai"
+  },
+  "modInfoIgTitle": {
+    "message": "Įrašo info ženkleliai"
+  },
+  "modInfoIgDesc": {
+    "message": "Patiktukai · komentarai · peržiūros"
+  },
+  "modDownloadTitle": {
+    "message": "Atsisiuntimo mygtukai"
+  },
+  "modDownloadTtDesc": {
+    "message": "Atsisiųsti vaizdo įrašą kaip mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Atsisiųsti Reels / nuotraukas"
+  },
+  "modToolbarTitle": {
+    "message": "Rūšiavimo juosta puslapyje"
+  },
+  "modToolbarDesc": {
+    "message": "Įrankių juosta virš tinklelio"
+  },
+  "loginTagline": {
+    "message": "Instagram ir TikTok srauto rūšiuoklė"
+  },
+  "loginFeat1": {
+    "message": "Rūšiuok srautus pagal patiktukus · peržiūras · datą"
+  },
+  "loginFeat2": {
+    "message": "Statistikos ženkleliai ant kiekvieno įrašo"
+  },
+  "loginFeat3": {
+    "message": "Atsisiųsk Reels ir vaizdo įrašus vienu paspaudimu"
+  },
+  "loginGoogle": {
+    "message": "Tęsti su Google"
+  },
+  "loginError": {
+    "message": "Prisijungti nepavyko. Bandykite dar kartą."
+  },
+  "logout": {
+    "message": "Atsijungti"
+  },
+  "extEmpty": {
+    "message": "Šiuo metu nėra plėtinių, kuriuos būtų galima rodyti."
+  },
+  "extError": {
+    "message": "Nepavyko įkelti plėtinių. Patikrinkite ryšį."
+  },
+  "extView": {
+    "message": "Peržiūrėti Chrome"
+  },
+  "toolbarSort": {
+    "message": "Rūšiuoti:"
+  },
+  "dlVideo": {
+    "message": "Atsisiųsti vaizdo įrašą"
+  },
+  "dlGeneric": {
+    "message": "Atsisiųsti"
+  },
+  "dlUnavailable": {
+    "message": "Vaizdo įrašo nuoroda nepasiekiama. Iš naujo įkelkite puslapį ir bandykite dar kartą."
+  },
+  "toolbarExport": {
+    "message": "Eksportuoti CSV"
+  },
+  "csvNoData": {
+    "message": "Kol kas nėra ką eksportuoti — slinkite, kad būtų įkelti įrašai"
+  },
+  "countVideos": {
+    "message": "$1 vaizdo įrašų",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 įrašų",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Mėnesinis"
+  },
+  "planYearly": {
+    "message": "Metinis"
+  },
+  "planSave": {
+    "message": "Sutaupote $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Netrukus"
+  },
+  "plansFoot": {
+    "message": "Saugus mokėjimas atsidarys naujame skirtuke."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Įkelti viską"
+  },
+  "frxLoadAllTitle": {
+    "message": "Įkelti visus įrašus automatiškai"
+  },
+  "frxFilter": {
+    "message": "Rodyti"
+  },
+  "frxFilterAll": {
+    "message": "Visi įrašai"
+  },
+  "frxFilterTop": {
+    "message": "Geriausi (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Paskutinės 7 dienos"
+  },
+  "frxFilter30": {
+    "message": "Paskutinės 30 dienų"
+  },
+  "frxFilter90": {
+    "message": "Paskutinės 90 dienų"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Tai Premium funkcija"
+  },
+  "frxPremBody": {
+    "message": "Atrakinkite šią funkciją su Premium."
+  },
+  "frxPremLoadAll": {
+    "message": "Įkelkite visus įrašus vienu spustelėjimu ir rūšiuokite visą profilį."
+  },
+  "frxPremFilter": {
+    "message": "Filtruokite pagal datą arba rodykite tik geriausius įrašus."
+  },
+  "frxPremIg": {
+    "message": "Matykite ir rūšiuokite visus Instagram įrašus, ne tik pirmuosius $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Ne dabar"
+  },
+  "frxPremGo": {
+    "message": "Gauti Premium"
+  },
+  "frxPremSignIn": {
+    "message": "Spustelėkite FeedRank piktogramą įrankių juostoje ir pirmiausia prisijunkite."
+  },
+  "frxStop": {
+    "message": "Stabdyti"
+  },
+  "frxLoading": {
+    "message": "Įkeliami visi įrašai…"
+  },
+  "frxCounter": {
+    "message": "Įkelta įrašų: $1 · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Viskas įkelta: $1 įrašų",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Dabar galite juos rūšiuoti, filtruoti ar eksportuoti."
+  },
+  "frxTimesTitle": {
+    "message": "$1 jūsų įprasto įrašo",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Nemokama peržiūra: pirmieji $1 įrašai",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Atrakinti viską"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Daugiau"
+  },
+  "loginPrivacy": {
+    "message": "Niekada neprašome jūsų TikTok ar Instagram slaptažodžio."
+  },
+  "signOutTitle": {
+    "message": "Atsijungti nuo FeedRank?"
+  },
+  "signOutText": {
+    "message": "Prisijungti vėl galite bet kada. Rūšiavimo nustatymai liks šiame įrenginyje."
+  },
+  "cancel": {
+    "message": "Atšaukti"
+  },
+  "premStrip": {
+    "message": "Premium · Be apribojimų"
+  },
+  "premTitle": {
+    "message": "Atrakinkite viską"
+  },
+  "premLead": {
+    "message": "Įkelkite visą profilį vienu spustelėjimu ir filtruokite kaip norite."
+  },
+  "premFeat1": {
+    "message": "Įkelti visus įrašus vienu spustelėjimu"
+  },
+  "premFeat2": {
+    "message": "Filtruoti pagal datą ar geriausius"
+  },
+  "premFeat3": {
+    "message": "Visi Instagram įrašai"
+  },
+  "premLimitNote": {
+    "message": "Instagram: pirmieji $1 įrašai",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/mėn.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Sąskaita $1 per metus",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Gauti Premium"
+  },
+  "premPricesError": {
+    "message": "Nepavyko įkelti kainų. Patikrinkite ryšį ir bandykite dar kartą."
+  },
+  "premSoonNote": {
+    "message": "Planai netrukus bus pasiekiami. Užsukite vėliau."
+  },
+  "retry": {
+    "message": "Dar kartą"
+  },
+  "memberTitle": {
+    "message": "Premium aktyvus"
+  },
+  "memberLead": {
+    "message": "Viskas atrakinta. Be apribojimų."
+  },
+  "memberManage": {
+    "message": "Tvarkyti planą"
+  },
+  "signInAgainTitle": {
+    "message": "Prisijunkite iš naujo"
+  },
+  "signInAgainText": {
+    "message": "Nepavyko rasti jūsų paskyros duomenų. Atsijunkite ir prisijunkite iš naujo, kad tęstumėte."
+  },
+  "moreTitle": {
+    "message": "Daugiau įrankių iš mūsų"
+  },
+  "moreLead": {
+    "message": "Kiti plėtiniai, kurie jums gali patikti."
+  }
+}

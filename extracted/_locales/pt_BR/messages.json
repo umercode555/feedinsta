@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Organizador de Feed"
+  },
+  "extShortName": {
+    "message": "Organizar Reels"
+  },
+  "extDesc": {
+    "message": "Organize feeds do Instagram e TikTok por curtidas, views, comentários ou data. Veja stats dos posts e ache o conteúdo viral. Grátis."
+  },
+  "brandSub": {
+    "message": "Organizador de Feed"
+  },
+  "sectionSort": {
+    "message": "Ordenação"
+  },
+  "sectionModules": {
+    "message": "Módulos"
+  },
+  "labelMetric": {
+    "message": "Ordenar por"
+  },
+  "labelDirection": {
+    "message": "Ordem"
+  },
+  "dirDesc": {
+    "message": "Decrescente"
+  },
+  "dirAsc": {
+    "message": "Crescente"
+  },
+  "fieldOff": {
+    "message": "Desativado"
+  },
+  "fieldViews": {
+    "message": "Visualizações"
+  },
+  "fieldViewsReels": {
+    "message": "Visualizações (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Curtidas"
+  },
+  "fieldComments": {
+    "message": "Comentários"
+  },
+  "fieldShares": {
+    "message": "Compartilhamentos"
+  },
+  "fieldSaves": {
+    "message": "Salvos"
+  },
+  "fieldDate": {
+    "message": "Data de publicação"
+  },
+  "fieldDuration": {
+    "message": "Duração"
+  },
+  "modInfoTtTitle": {
+    "message": "Badges de info do vídeo"
+  },
+  "modInfoTtDesc": {
+    "message": "Visualizações · curtidas · comentários"
+  },
+  "modInfoIgTitle": {
+    "message": "Badges de info do post"
+  },
+  "modInfoIgDesc": {
+    "message": "Curtidas · comentários · visualizações"
+  },
+  "modDownloadTitle": {
+    "message": "Botões de download"
+  },
+  "modDownloadTtDesc": {
+    "message": "Baixar vídeo em mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Baixar Reels / fotos"
+  },
+  "modToolbarTitle": {
+    "message": "Barra de ordenação na página"
+  },
+  "modToolbarDesc": {
+    "message": "Barra acima da grade"
+  },
+  "loginTagline": {
+    "message": "Organizador de Feed do Instagram e TikTok"
+  },
+  "loginFeat1": {
+    "message": "Ordene feeds por curtidas · visualizações · data"
+  },
+  "loginFeat2": {
+    "message": "Badges de stats em cada post"
+  },
+  "loginFeat3": {
+    "message": "Baixe Reels e vídeos com um clique"
+  },
+  "loginGoogle": {
+    "message": "Continuar com o Google"
+  },
+  "loginError": {
+    "message": "Falha ao entrar. Tente novamente."
+  },
+  "logout": {
+    "message": "Sair"
+  },
+  "extEmpty": {
+    "message": "Nenhuma extensão para mostrar agora."
+  },
+  "extError": {
+    "message": "Não foi possível carregar as extensões. Verifique sua conexão."
+  },
+  "extView": {
+    "message": "Ver no Chrome"
+  },
+  "toolbarSort": {
+    "message": "Ordenar:"
+  },
+  "dlVideo": {
+    "message": "Baixar vídeo"
+  },
+  "dlGeneric": {
+    "message": "Baixar"
+  },
+  "dlUnavailable": {
+    "message": "Link do vídeo indisponível. Recarregue a página e tente novamente."
+  },
+  "toolbarExport": {
+    "message": "Exportar CSV"
+  },
+  "csvNoData": {
+    "message": "Ainda não há nada para exportar — role para carregar as publicações"
+  },
+  "countVideos": {
+    "message": "$1 vídeos",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 publicações",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Mensal"
+  },
+  "planYearly": {
+    "message": "Anual"
+  },
+  "planSave": {
+    "message": "Economize $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Em breve"
+  },
+  "plansFoot": {
+    "message": "O pagamento seguro abre em uma nova aba."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Carregar tudo"
+  },
+  "frxLoadAllTitle": {
+    "message": "Carregar todos os posts automaticamente"
+  },
+  "frxFilter": {
+    "message": "Mostrar"
+  },
+  "frxFilterAll": {
+    "message": "Todos os posts"
+  },
+  "frxFilterTop": {
+    "message": "Posts de destaque (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Últimos 7 dias"
+  },
+  "frxFilter30": {
+    "message": "Últimos 30 dias"
+  },
+  "frxFilter90": {
+    "message": "Últimos 90 dias"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Este é um recurso Premium"
+  },
+  "frxPremBody": {
+    "message": "Desbloqueie este recurso com o Premium."
+  },
+  "frxPremLoadAll": {
+    "message": "Carregue todos os posts com um clique e ordene o perfil inteiro."
+  },
+  "frxPremFilter": {
+    "message": "Filtre por data ou mostre só seus melhores posts."
+  },
+  "frxPremIg": {
+    "message": "Veja e ordene todos os posts do Instagram, não só os primeiros $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Agora não"
+  },
+  "frxPremGo": {
+    "message": "Assinar Premium"
+  },
+  "frxPremSignIn": {
+    "message": "Clique primeiro no ícone do FeedRank na barra e entre na sua conta."
+  },
+  "frxStop": {
+    "message": "Parar"
+  },
+  "frxLoading": {
+    "message": "Carregando todos os posts…"
+  },
+  "frxCounter": {
+    "message": "$1 posts carregados · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Tudo carregado: $1 posts",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Agora ordene, filtre ou exporte."
+  },
+  "frxTimesTitle": {
+    "message": "$1 seu post típico",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Prévia grátis: primeiros $1 posts",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Desbloquear tudo"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Mais"
+  },
+  "loginPrivacy": {
+    "message": "Nunca pedimos sua senha do TikTok ou do Instagram."
+  },
+  "signOutTitle": {
+    "message": "Sair do FeedRank?"
+  },
+  "signOutText": {
+    "message": "Você pode entrar de novo quando quiser. Suas configurações de ordenação ficam neste dispositivo."
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "premStrip": {
+    "message": "Premium · Sem limites"
+  },
+  "premTitle": {
+    "message": "Desbloqueie tudo"
+  },
+  "premLead": {
+    "message": "Carregue um perfil inteiro com um clique e filtre do seu jeito."
+  },
+  "premFeat1": {
+    "message": "Carregue todos os posts com um clique"
+  },
+  "premFeat2": {
+    "message": "Filtre por data ou melhores posts"
+  },
+  "premFeat3": {
+    "message": "Todos os posts do Instagram"
+  },
+  "premLimitNote": {
+    "message": "Instagram: primeiros $1 posts",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/mês",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Cobrado $1 por ano",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Assinar Premium"
+  },
+  "premPricesError": {
+    "message": "Não foi possível carregar os preços. Verifique sua conexão e tente de novo."
+  },
+  "premSoonNote": {
+    "message": "Os planos chegam em breve. Volte daqui a pouco."
+  },
+  "retry": {
+    "message": "Tentar de novo"
+  },
+  "memberTitle": {
+    "message": "O Premium está ativo"
+  },
+  "memberLead": {
+    "message": "Tudo desbloqueado. Sem limites."
+  },
+  "memberManage": {
+    "message": "Gerenciar plano"
+  },
+  "signInAgainTitle": {
+    "message": "Entre de novo"
+  },
+  "signInAgainText": {
+    "message": "Não encontramos os dados da sua conta. Saia e entre de novo para continuar."
+  },
+  "moreTitle": {
+    "message": "Mais ferramentas nossas"
+  },
+  "moreLead": {
+    "message": "Outras extensões que você pode gostar."
+  }
+}

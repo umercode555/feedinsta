@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="fonts.css" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body class="p-tiktok">
+  <div class="glow" aria-hidden="true"></div>
+
+  <!-- İlk açılış marka yükleyicisi -->
+  <div id="boot" class="boot" role="status">
+    <div class="boot-mark"><i></i><i></i><span data-icon="logo"></span></div>
+    <div class="boot-name">FeedRank</div>
+    <div class="boot-sub" data-i18n="brandSub">Feed Sorter</div>
+    <div class="boot-bar"><i></i></div>
+  </div>
+
+  <!-- Giriş ekranı (oturum yokken; hiç ağ isteği yok) -->
+  <main id="gate" class="gate" hidden>
+    <div class="gate-top">
+      <span class="logo big" data-icon="logo"></span>
+      <h1>FeedRank</h1>
+      <p class="tag" data-i18n="loginTagline">Instagram &amp; TikTok Feed Sorter</p>
+    </div>
+    <ul class="feats">
+      <li><span class="bubble" data-icon="stats"></span><span data-i18n="loginFeat1">Sort feeds by likes · views · date</span></li>
+      <li><span class="bubble" data-icon="heart"></span><span data-i18n="loginFeat2">Stat badges on every post</span></li>
+      <li><span class="bubble" data-icon="download"></span><span data-i18n="loginFeat3">Download Reels &amp; videos in one click</span></li>
+    </ul>
+    <button id="googleBtn" class="btn primary big gbtn" type="button">
+      <span class="g-slot"></span>
+      <span class="g-txt" data-i18n="loginGoogle">Continue with Google</span>
+      <span class="spin"></span>
+    </button>
+    <div id="loginErr" class="alert bad" role="alert" hidden><span class="alert-ico" data-icon="alert"></span><span id="loginErrText"></span></div>
+    <p class="privacy"><span data-icon="shield"></span><span data-i18n="loginPrivacy">We never ask for your TikTok or Instagram password.</span></p>
+  </main>
+
+  <!-- Uygulama -->
+  <div id="app" hidden>
+    <header class="hd">
+      <div class="brand"><span class="logo" data-icon="logo"></span><span class="brand-name">FeedRank</span></div>
+      <div class="who" id="who" hidden>
+        <span class="avatar"><img id="userPic" alt="" referrerpolicy="no-referrer" hidden /><b id="userLetter"></b><i class="cap" data-icon="crown"></i></span>
+        <span class="uname"><span class="nm"><span id="userFirst"></span><span class="sur" id="userSur"></span></span><span class="uplan" id="userPlan" hidden data-i18n="planBadgePremium">Premium</span></span>
+        <button class="out" id="outBtn" type="button" data-icon="logout" data-i18n-title="logout"></button>
+      </div>
+    </header>
+
+    <nav class="tabs" id="tabs" role="tablist">
+      <i class="ink" aria-hidden="true"></i>
+      <button type="button" class="tab" role="tab" data-tab="tiktok" data-icon="tiktok"><span>TikTok</span></button>
+      <button type="button" class="tab" role="tab" data-tab="instagram" data-icon="instagram"><span>Instagram</span></button>
+      <button type="button" class="tab" role="tab" data-tab="premium" data-icon="crown"><span data-i18n="tabPremium">Premium</span></button>
+      <button type="button" class="tab" role="tab" data-tab="more" data-icon="grid"><span data-i18n="tabMore">More tools</span></button>
+    </nav>
+
+    <div class="panels" id="panels">
+
+      <!-- ============ TikTok ============ -->
+      <section class="panel" data-panel="tiktok" role="tabpanel" hidden>
+        <div class="strip" hidden><span data-icon="crown"></span><span data-i18n="premStrip">Premium · No limits</span></div>
+        <section class="card">
+          <h3 class="card-h"><span data-icon="stats"></span><span data-i18n="sectionSort">Sorting</span></h3>
+          <div class="chips" id="field-tiktok" role="radiogroup" data-i18n-aria="labelMetric"></div>
+          <div class="row dirrow">
+            <span class="row-l" data-i18n="labelDirection">Order</span>
+            <div class="seg" id="dir-tiktok" role="radiogroup">
+              <button type="button" role="radio" data-v="desc" data-icon="down"><span data-i18n="dirDesc">Descending</span></button>
+              <button type="button" role="radio" data-v="asc" data-icon="up"><span data-i18n="dirAsc">Ascending</span></button>
+            </div>
+          </div>
+        </section>
+        <section class="card">
+          <h3 class="card-h"><span data-icon="panel"></span><span data-i18n="sectionModules">Modules</span></h3>
+          <label class="tog" for="info-tiktok"><span class="bubble" data-icon="stats"></span><span class="tog-txt"><b data-i18n="modInfoTtTitle">Video info badges</b><small data-i18n="modInfoTtDesc">Views · likes · comments</small></span><span class="sw"><input type="checkbox" id="info-tiktok" /><span class="kn"></span></span></label>
+          <label class="tog" for="dl-tiktok"><span class="bubble" data-icon="download"></span><span class="tog-txt"><b data-i18n="modDownloadTitle">Download buttons</b><small data-i18n="modDownloadTtDesc">Download video as mp4</small></span><span class="sw"><input type="checkbox" id="dl-tiktok" /><span class="kn"></span></span></label>
+          <label class="tog" for="toolbar-tiktok"><span class="bubble" data-icon="panel"></span><span class="tog-txt"><b data-i18n="modToolbarTitle">On-page sort bar</b><small data-i18n="modToolbarDesc">Toolbar above the grid</small></span><span class="sw"><input type="checkbox" id="toolbar-tiktok" /><span class="kn"></span></span></label>
+        </section>
+      </section>
+
+      <!-- ============ Instagram ============ -->
+      <section class="panel" data-panel="instagram" role="tabpanel" hidden>
+        <div class="strip" hidden><span data-icon="crown"></span><span data-i18n="premStrip">Premium · No limits</span></div>
+        <div class="freeinfo" id="igFree" hidden>
+          <span class="bubble" data-icon="lock"></span>
+          <span class="fi-txt" id="igFreeText"></span>
+          <button type="button" class="link" id="igUnlock"><span data-i18n="frxIgUnlock">Unlock all</span></button>
+        </div>
+        <section class="card">
+          <h3 class="card-h"><span data-icon="stats"></span><span data-i18n="sectionSort">Sorting</span></h3>
+          <div class="chips" id="field-instagram" role="radiogroup" data-i18n-aria="labelMetric"></div>
+          <div class="row dirrow">
+            <span class="row-l" data-i18n="labelDirection">Order</span>
+            <div class="seg" id="dir-instagram" role="radiogroup">
+              <button type="button" role="radio" data-v="desc" data-icon="down"><span data-i18n="dirDesc">Descending</span></button>
+              <button type="button" role="radio" data-v="asc" data-icon="up"><span data-i18n="dirAsc">Ascending</span></button>
+            </div>
+          </div>
+        </section>
+        <section class="card">
+          <h3 class="card-h"><span data-icon="panel"></span><span data-i18n="sectionModules">Modules</span></h3>
+          <label class="tog" for="info-instagram"><span class="bubble" data-icon="stats"></span><span class="tog-txt"><b data-i18n="modInfoIgTitle">Post info badges</b><small data-i18n="modInfoIgDesc">Likes · comments · views</small></span><span class="sw"><input type="checkbox" id="info-instagram" /><span class="kn"></span></span></label>
+          <label class="tog" for="dl-instagram"><span class="bubble" data-icon="download"></span><span class="tog-txt"><b data-i18n="modDownloadTitle">Download buttons</b><small data-i18n="modDownloadIgDesc">Download Reels / photos</small></span><span class="sw"><input type="checkbox" id="dl-instagram" /><span class="kn"></span></span></label>
+          <label class="tog" for="toolbar-instagram"><span class="bubble" data-icon="panel"></span><span class="tog-txt"><b data-i18n="modToolbarTitle">On-page sort bar</b><small data-i18n="modToolbarDesc">Toolbar above the grid</small></span><span class="sw"><input type="checkbox" id="toolbar-instagram" /><span class="kn"></span></span></label>
+        </section>
+      </section>
+
+      <!-- ============ Premium ============ -->
+      <section class="panel" data-panel="premium" role="tabpanel" hidden>
+        <!-- Satış ekranı (premium olmayan üye) -->
+        <div id="premSales">
+          <section class="card hero">
+            <span class="crown" data-icon="crown"></span>
+            <div class="hero-txt"><h2 data-i18n="premTitle">Unlock everything</h2><p data-i18n="premLead">Load a whole profile in one click and filter it your way.</p></div>
+          </section>
+          <ul class="perks card">
+            <li><span class="bubble" data-icon="bolt"></span><span data-i18n="premFeat1">Load all posts in one click</span><i class="tick" data-icon="check"></i></li>
+            <li><span class="bubble" data-icon="filter"></span><span data-i18n="premFeat2">Filter by date or top performers</span><i class="tick" data-icon="check"></i></li>
+            <li><span class="bubble" data-icon="images"></span><span data-i18n="premFeat3">Every Instagram post</span><i class="tick" data-icon="check"></i></li>
+            <li class="limit"><span class="bubble" data-icon="lock"></span><span id="premLimit"></span></li>
+          </ul>
+          <div class="plans" id="plans" role="radiogroup"></div>
+          <div id="premNote" class="alert" hidden><span class="alert-ico" data-icon="info"></span><span id="premNoteText"></span><button type="button" class="link" id="premRetry" hidden><span data-i18n="retry">Try again</span></button></div>
+          <button type="button" class="btn primary big shine" id="buyBtn"><span data-icon="crown"></span><span data-i18n="premGet">Get Premium</span><span class="spin"></span></button>
+          <p class="foot" data-i18n="plansFoot">Secure checkout opens in a new tab.</p>
+        </div>
+
+        <!-- Üyelik kartı (premium üye) -->
+        <div id="premMember" hidden>
+          <section class="card member">
+            <span class="crown big" data-icon="crown"></span>
+            <h2 data-i18n="memberTitle">Premium is active</h2>
+            <p class="who2" id="memberName"></p>
+            <p class="lead" data-i18n="memberLead">Everything is unlocked. No limits.</p>
+            <ul class="mperks">
+              <li><span data-icon="bolt"></span><span data-i18n="premFeat1">Load all posts in one click</span><i class="tick" data-icon="check"></i></li>
+              <li><span data-icon="filter"></span><span data-i18n="premFeat2">Filter by date or top performers</span><i class="tick" data-icon="check"></i></li>
+              <li><span data-icon="images"></span><span data-i18n="premFeat3">Every Instagram post</span><i class="tick" data-icon="check"></i></li>
+            </ul>
+          </section>
+          <button type="button" class="btn big gold" id="manageBtn"><span data-icon="external"></span><span data-i18n="memberManage">Manage plan</span></button>
+        </div>
+      </section>
+
+      <!-- ============ More tools ============ -->
+      <section class="panel" data-panel="more" role="tabpanel" hidden>
+        <div class="more-h"><h2 data-i18n="moreTitle">More tools from us</h2><p data-i18n="moreLead">Other extensions you may like.</p></div>
+        <div class="apps" id="apps"></div>
+        <div class="state" id="moreState" hidden>
+          <span class="mark-slot" id="moreMark"></span>
+          <p id="moreStateText"></p>
+          <button type="button" class="btn" id="moreRetry"><span data-icon="retry"></span><span data-i18n="retry">Try again</span></button>
+        </div>
+      </section>
+
+    </div>
+    <div class="party" id="party" aria-hidden="true"></div>
+  </div>
+
+  <script src="ikon.js"></script>
+  <script src="modal.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

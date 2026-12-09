@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Berichten Sorteren"
+  },
+  "extShortName": {
+    "message": "Reels Sorteren"
+  },
+  "extDesc": {
+    "message": "Sorteer elke Instagram & TikTok feed op likes, views, reacties of datum. Vind direct virale top-content. Gratis, geen account nodig."
+  },
+  "brandSub": {
+    "message": "Feed Sorteren"
+  },
+  "sectionSort": {
+    "message": "Sorteren"
+  },
+  "sectionModules": {
+    "message": "Modules"
+  },
+  "labelMetric": {
+    "message": "Sorteren op"
+  },
+  "labelDirection": {
+    "message": "Volgorde"
+  },
+  "dirDesc": {
+    "message": "Aflopend"
+  },
+  "dirAsc": {
+    "message": "Oplopend"
+  },
+  "fieldOff": {
+    "message": "Uitgeschakeld"
+  },
+  "fieldViews": {
+    "message": "Weergaven"
+  },
+  "fieldViewsReels": {
+    "message": "Weergaven (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Likes"
+  },
+  "fieldComments": {
+    "message": "Reacties"
+  },
+  "fieldShares": {
+    "message": "Keren gedeeld"
+  },
+  "fieldSaves": {
+    "message": "Opgeslagen"
+  },
+  "fieldDate": {
+    "message": "Uploaddatum"
+  },
+  "fieldDuration": {
+    "message": "Duur"
+  },
+  "modInfoTtTitle": {
+    "message": "Video-infobadges"
+  },
+  "modInfoTtDesc": {
+    "message": "Weergaven · likes · reacties"
+  },
+  "modInfoIgTitle": {
+    "message": "Bericht-infobadges"
+  },
+  "modInfoIgDesc": {
+    "message": "Likes · reacties · weergaven"
+  },
+  "modDownloadTitle": {
+    "message": "Downloadknoppen"
+  },
+  "modDownloadTtDesc": {
+    "message": "Video downloaden als mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Reels / foto's downloaden"
+  },
+  "modToolbarTitle": {
+    "message": "Sorteerbalk op pagina"
+  },
+  "modToolbarDesc": {
+    "message": "Werkbalk boven het raster"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok Feed Sorteren"
+  },
+  "loginFeat1": {
+    "message": "Sorteer feeds op likes · weergaven · datum"
+  },
+  "loginFeat2": {
+    "message": "Statbadges op elk bericht"
+  },
+  "loginFeat3": {
+    "message": "Download Reels & video's met één klik"
+  },
+  "loginGoogle": {
+    "message": "Doorgaan met Google"
+  },
+  "loginError": {
+    "message": "Inloggen mislukt. Probeer het opnieuw."
+  },
+  "logout": {
+    "message": "Uitloggen"
+  },
+  "extEmpty": {
+    "message": "Momenteel geen extensies om te tonen."
+  },
+  "extError": {
+    "message": "Kon extensies niet laden. Controleer je verbinding."
+  },
+  "extView": {
+    "message": "Bekijken in Chrome"
+  },
+  "toolbarSort": {
+    "message": "Sorteren:"
+  },
+  "dlVideo": {
+    "message": "Video downloaden"
+  },
+  "dlGeneric": {
+    "message": "Downloaden"
+  },
+  "dlUnavailable": {
+    "message": "Videolink niet beschikbaar. Laad de pagina opnieuw en probeer het nog eens."
+  },
+  "toolbarExport": {
+    "message": "CSV exporteren"
+  },
+  "csvNoData": {
+    "message": "Nog niets om te exporteren — scrol om berichten te laden"
+  },
+  "countVideos": {
+    "message": "$1 video's",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 berichten",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Maandelijks"
+  },
+  "planYearly": {
+    "message": "Jaarlijks"
+  },
+  "planSave": {
+    "message": "Bespaar $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Binnenkort"
+  },
+  "plansFoot": {
+    "message": "Veilig afrekenen opent in een nieuw tabblad."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Alles laden"
+  },
+  "frxLoadAllTitle": {
+    "message": "Alle berichten automatisch laden"
+  },
+  "frxFilter": {
+    "message": "Tonen"
+  },
+  "frxFilterAll": {
+    "message": "Alle berichten"
+  },
+  "frxFilterTop": {
+    "message": "Topberichten (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Laatste 7 dagen"
+  },
+  "frxFilter30": {
+    "message": "Laatste 30 dagen"
+  },
+  "frxFilter90": {
+    "message": "Laatste 90 dagen"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Dit is een Premium-functie"
+  },
+  "frxPremBody": {
+    "message": "Ontgrendel deze functie met Premium."
+  },
+  "frxPremLoadAll": {
+    "message": "Laad elk bericht met één klik en sorteer dan het hele profiel."
+  },
+  "frxPremFilter": {
+    "message": "Filter op datum of toon alleen je topberichten."
+  },
+  "frxPremIg": {
+    "message": "Bekijk en sorteer elk Instagram-bericht, niet alleen de eerste $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Niet nu"
+  },
+  "frxPremGo": {
+    "message": "Premium nemen"
+  },
+  "frxPremSignIn": {
+    "message": "Klik eerst op het FeedRank-icoon in de werkbalk en log in."
+  },
+  "frxStop": {
+    "message": "Stop"
+  },
+  "frxLoading": {
+    "message": "Alle berichten laden…"
+  },
+  "frxCounter": {
+    "message": "$1 berichten geladen · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Alles geladen: $1 berichten",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Nu kun je sorteren, filteren of exporteren."
+  },
+  "frxTimesTitle": {
+    "message": "$1 je gemiddelde bericht",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Gratis voorbeeld: eerste $1 berichten",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Alles ontgrendelen"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Meer"
+  },
+  "loginPrivacy": {
+    "message": "We vragen nooit om je TikTok- of Instagram-wachtwoord."
+  },
+  "signOutTitle": {
+    "message": "Uitloggen bij FeedRank?"
+  },
+  "signOutText": {
+    "message": "Je kunt altijd weer inloggen. Je sorteerinstellingen blijven op dit apparaat."
+  },
+  "cancel": {
+    "message": "Annuleren"
+  },
+  "premStrip": {
+    "message": "Premium · Geen limiet"
+  },
+  "premTitle": {
+    "message": "Ontgrendel alles"
+  },
+  "premLead": {
+    "message": "Laad een heel profiel met één klik en filter het zoals jij wilt."
+  },
+  "premFeat1": {
+    "message": "Alle berichten laden met één klik"
+  },
+  "premFeat2": {
+    "message": "Filter op datum of topberichten"
+  },
+  "premFeat3": {
+    "message": "Elk Instagram-bericht"
+  },
+  "premLimitNote": {
+    "message": "Instagram: eerste $1 berichten",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/mnd",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "$1 per jaar gefactureerd",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Premium nemen"
+  },
+  "premPricesError": {
+    "message": "De prijzen konden niet worden geladen. Controleer je verbinding en probeer het opnieuw."
+  },
+  "premSoonNote": {
+    "message": "De abonnementen komen binnenkort. Kom straks nog eens kijken."
+  },
+  "retry": {
+    "message": "Opnieuw"
+  },
+  "memberTitle": {
+    "message": "Premium is actief"
+  },
+  "memberLead": {
+    "message": "Alles is ontgrendeld. Geen limieten."
+  },
+  "memberManage": {
+    "message": "Abonnement beheren"
+  },
+  "signInAgainTitle": {
+    "message": "Log opnieuw in"
+  },
+  "signInAgainText": {
+    "message": "We konden je accountgegevens niet vinden. Log uit en weer in om verder te gaan."
+  },
+  "moreTitle": {
+    "message": "Meer tools van ons"
+  },
+  "moreLead": {
+    "message": "Andere extensies die je misschien leuk vindt."
+  }
+}

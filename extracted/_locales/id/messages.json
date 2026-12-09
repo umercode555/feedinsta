@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Pengurut Feed"
+  },
+  "extShortName": {
+    "message": "Pengurut Reels"
+  },
+  "extDesc": {
+    "message": "Urutkan feed Instagram & TikTok berdasarkan like, views, komentar atau tanggal. Temukan konten viral. Gratis."
+  },
+  "brandSub": {
+    "message": "Pengurut Feed"
+  },
+  "sectionSort": {
+    "message": "Pengurutan"
+  },
+  "sectionModules": {
+    "message": "Modul"
+  },
+  "labelMetric": {
+    "message": "Urutkan berdasarkan"
+  },
+  "labelDirection": {
+    "message": "Urutan"
+  },
+  "dirDesc": {
+    "message": "Menurun"
+  },
+  "dirAsc": {
+    "message": "Menaik"
+  },
+  "fieldOff": {
+    "message": "Nonaktif"
+  },
+  "fieldViews": {
+    "message": "Views"
+  },
+  "fieldViewsReels": {
+    "message": "Views (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Like"
+  },
+  "fieldComments": {
+    "message": "Komentar"
+  },
+  "fieldShares": {
+    "message": "Share"
+  },
+  "fieldSaves": {
+    "message": "Simpanan"
+  },
+  "fieldDate": {
+    "message": "Tanggal unggah"
+  },
+  "fieldDuration": {
+    "message": "Durasi"
+  },
+  "modInfoTtTitle": {
+    "message": "Badge info video"
+  },
+  "modInfoTtDesc": {
+    "message": "Views · like · komentar"
+  },
+  "modInfoIgTitle": {
+    "message": "Badge info postingan"
+  },
+  "modInfoIgDesc": {
+    "message": "Like · komentar · views"
+  },
+  "modDownloadTitle": {
+    "message": "Tombol unduh"
+  },
+  "modDownloadTtDesc": {
+    "message": "Unduh video sebagai mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Unduh Reels / foto"
+  },
+  "modToolbarTitle": {
+    "message": "Bar urut di halaman"
+  },
+  "modToolbarDesc": {
+    "message": "Toolbar di atas grid"
+  },
+  "loginTagline": {
+    "message": "Pengurut Feed Instagram & TikTok"
+  },
+  "loginFeat1": {
+    "message": "Urutkan feed berdasarkan like · views · tanggal"
+  },
+  "loginFeat2": {
+    "message": "Badge statistik di setiap postingan"
+  },
+  "loginFeat3": {
+    "message": "Unduh Reels & video sekali klik"
+  },
+  "loginGoogle": {
+    "message": "Lanjutkan dengan Google"
+  },
+  "loginError": {
+    "message": "Gagal masuk. Silakan coba lagi."
+  },
+  "logout": {
+    "message": "Keluar"
+  },
+  "extEmpty": {
+    "message": "Tidak ada ekstensi untuk ditampilkan saat ini."
+  },
+  "extError": {
+    "message": "Gagal memuat ekstensi. Periksa koneksi Anda."
+  },
+  "extView": {
+    "message": "Lihat di Chrome"
+  },
+  "toolbarSort": {
+    "message": "Urutkan:"
+  },
+  "dlVideo": {
+    "message": "Unduh video"
+  },
+  "dlGeneric": {
+    "message": "Unduh"
+  },
+  "dlUnavailable": {
+    "message": "Tautan video tidak tersedia. Muat ulang halaman dan coba lagi."
+  },
+  "toolbarExport": {
+    "message": "Ekspor CSV"
+  },
+  "csvNoData": {
+    "message": "Belum ada yang bisa diekspor — gulir untuk memuat postingan"
+  },
+  "countVideos": {
+    "message": "$1 video",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 postingan",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Bulanan"
+  },
+  "planYearly": {
+    "message": "Tahunan"
+  },
+  "planSave": {
+    "message": "Hemat $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Segera"
+  },
+  "plansFoot": {
+    "message": "Pembayaran aman terbuka di tab baru."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Muat semua"
+  },
+  "frxLoadAllTitle": {
+    "message": "Muat semua postingan otomatis"
+  },
+  "frxFilter": {
+    "message": "Tampilkan"
+  },
+  "frxFilterAll": {
+    "message": "Semua postingan"
+  },
+  "frxFilterTop": {
+    "message": "Terbaik (2×+)"
+  },
+  "frxFilter7": {
+    "message": "7 hari terakhir"
+  },
+  "frxFilter30": {
+    "message": "30 hari terakhir"
+  },
+  "frxFilter90": {
+    "message": "90 hari terakhir"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Ini fitur Premium"
+  },
+  "frxPremBody": {
+    "message": "Buka fitur ini dengan Premium."
+  },
+  "frxPremLoadAll": {
+    "message": "Muat semua postingan dengan satu klik, lalu urutkan seluruh profil."
+  },
+  "frxPremFilter": {
+    "message": "Saring menurut tanggal, atau tampilkan postingan terbaik saja."
+  },
+  "frxPremIg": {
+    "message": "Lihat dan urutkan semua postingan Instagram, bukan hanya $1 pertama.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Nanti saja"
+  },
+  "frxPremGo": {
+    "message": "Dapatkan Premium"
+  },
+  "frxPremSignIn": {
+    "message": "Klik ikon FeedRank di bilah alat dan masuk dulu."
+  },
+  "frxStop": {
+    "message": "Berhenti"
+  },
+  "frxLoading": {
+    "message": "Memuat semua postingan…"
+  },
+  "frxCounter": {
+    "message": "$1 postingan dimuat · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Semua dimuat: $1 postingan",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Sekarang urutkan, saring, atau ekspor."
+  },
+  "frxTimesTitle": {
+    "message": "$1 dari postingan biasa Anda",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Pratinjau gratis: $1 postingan pertama",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Buka semua"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Lainnya"
+  },
+  "loginPrivacy": {
+    "message": "Kami tidak pernah meminta kata sandi TikTok atau Instagram Anda."
+  },
+  "signOutTitle": {
+    "message": "Keluar dari FeedRank?"
+  },
+  "signOutText": {
+    "message": "Anda bisa masuk lagi kapan saja. Pengaturan urutan tetap ada di perangkat ini."
+  },
+  "cancel": {
+    "message": "Batal"
+  },
+  "premStrip": {
+    "message": "Premium · Tanpa batas"
+  },
+  "premTitle": {
+    "message": "Buka semuanya"
+  },
+  "premLead": {
+    "message": "Muat seluruh profil dengan satu klik dan saring sesuai keinginan."
+  },
+  "premFeat1": {
+    "message": "Muat semua postingan dengan satu klik"
+  },
+  "premFeat2": {
+    "message": "Saring menurut tanggal atau yang terbaik"
+  },
+  "premFeat3": {
+    "message": "Semua postingan Instagram"
+  },
+  "premLimitNote": {
+    "message": "Instagram: $1 postingan pertama",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/bln",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Ditagih $1 per tahun",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Dapatkan Premium"
+  },
+  "premPricesError": {
+    "message": "Harga tidak bisa dimuat. Periksa koneksi lalu coba lagi."
+  },
+  "premSoonNote": {
+    "message": "Paket segera hadir. Cek lagi nanti ya."
+  },
+  "retry": {
+    "message": "Coba lagi"
+  },
+  "memberTitle": {
+    "message": "Premium aktif"
+  },
+  "memberLead": {
+    "message": "Semuanya terbuka. Tanpa batas."
+  },
+  "memberManage": {
+    "message": "Kelola paket"
+  },
+  "signInAgainTitle": {
+    "message": "Silakan masuk lagi"
+  },
+  "signInAgainText": {
+    "message": "Data akun Anda tidak ditemukan. Keluar lalu masuk lagi untuk melanjutkan."
+  },
+  "moreTitle": {
+    "message": "Alat lain dari kami"
+  },
+  "moreLead": {
+    "message": "Ekstensi lain yang mungkin Anda suka."
+  }
+}

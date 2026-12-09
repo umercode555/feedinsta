@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Inläggssorterare"
+  },
+  "extShortName": {
+    "message": "Reels-sortering"
+  },
+  "extDesc": {
+    "message": "Sortera Instagram- & TikTok-flöden efter gilla, visningar, kommentarer eller datum. Hitta viralt innehåll. Gratis."
+  },
+  "brandSub": {
+    "message": "Flödessorterare"
+  },
+  "sectionSort": {
+    "message": "Sortering"
+  },
+  "sectionModules": {
+    "message": "Moduler"
+  },
+  "labelMetric": {
+    "message": "Sortera efter"
+  },
+  "labelDirection": {
+    "message": "Ordning"
+  },
+  "dirDesc": {
+    "message": "Fallande"
+  },
+  "dirAsc": {
+    "message": "Stigande"
+  },
+  "fieldOff": {
+    "message": "Inaktiverad"
+  },
+  "fieldViews": {
+    "message": "Visningar"
+  },
+  "fieldViewsReels": {
+    "message": "Visningar (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Gilla-markeringar"
+  },
+  "fieldComments": {
+    "message": "Kommentarer"
+  },
+  "fieldShares": {
+    "message": "Delningar"
+  },
+  "fieldSaves": {
+    "message": "Sparade"
+  },
+  "fieldDate": {
+    "message": "Uppladdningsdatum"
+  },
+  "fieldDuration": {
+    "message": "Längd"
+  },
+  "modInfoTtTitle": {
+    "message": "Videoinfo-märken"
+  },
+  "modInfoTtDesc": {
+    "message": "Visningar · gilla · kommentarer"
+  },
+  "modInfoIgTitle": {
+    "message": "Inläggsinfo-märken"
+  },
+  "modInfoIgDesc": {
+    "message": "Gilla · kommentarer · visningar"
+  },
+  "modDownloadTitle": {
+    "message": "Nedladdningsknappar"
+  },
+  "modDownloadTtDesc": {
+    "message": "Ladda ner video som mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Ladda ner Reels / foton"
+  },
+  "modToolbarTitle": {
+    "message": "Sorteringsfält på sidan"
+  },
+  "modToolbarDesc": {
+    "message": "Verktygsfält ovanför rutnätet"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok Flödessorterare"
+  },
+  "loginFeat1": {
+    "message": "Sortera flöden efter gilla · visningar · datum"
+  },
+  "loginFeat2": {
+    "message": "Statistikmärken på varje inlägg"
+  },
+  "loginFeat3": {
+    "message": "Ladda ner Reels & videor med ett klick"
+  },
+  "loginGoogle": {
+    "message": "Fortsätt med Google"
+  },
+  "loginError": {
+    "message": "Inloggningen misslyckades. Försök igen."
+  },
+  "logout": {
+    "message": "Logga ut"
+  },
+  "extEmpty": {
+    "message": "Inga tillägg att visa just nu."
+  },
+  "extError": {
+    "message": "Kunde inte ladda tillägg. Kontrollera din anslutning."
+  },
+  "extView": {
+    "message": "Visa i Chrome"
+  },
+  "toolbarSort": {
+    "message": "Sortera:"
+  },
+  "dlVideo": {
+    "message": "Ladda ner video"
+  },
+  "dlGeneric": {
+    "message": "Ladda ner"
+  },
+  "dlUnavailable": {
+    "message": "Videolänken är inte tillgänglig. Ladda om sidan och försök igen."
+  },
+  "toolbarExport": {
+    "message": "Exportera CSV"
+  },
+  "csvNoData": {
+    "message": "Inget att exportera ännu – skrolla för att ladda inlägg"
+  },
+  "countVideos": {
+    "message": "$1 videor",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 inlägg",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Månadsvis"
+  },
+  "planYearly": {
+    "message": "Årsvis"
+  },
+  "planSave": {
+    "message": "Spara $1 %",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Snart"
+  },
+  "plansFoot": {
+    "message": "Säker betalning öppnas i en ny flik."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Ladda alla"
+  },
+  "frxLoadAllTitle": {
+    "message": "Ladda alla inlägg automatiskt"
+  },
+  "frxFilter": {
+    "message": "Visa"
+  },
+  "frxFilterAll": {
+    "message": "Alla inlägg"
+  },
+  "frxFilterTop": {
+    "message": "Toppinlägg (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Senaste 7 dagarna"
+  },
+  "frxFilter30": {
+    "message": "Senaste 30 dagarna"
+  },
+  "frxFilter90": {
+    "message": "Senaste 90 dagarna"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Det här är en Premium-funktion"
+  },
+  "frxPremBody": {
+    "message": "Lås upp funktionen med Premium."
+  },
+  "frxPremLoadAll": {
+    "message": "Ladda alla inlägg med ett klick och sortera sedan hela profilen."
+  },
+  "frxPremFilter": {
+    "message": "Filtrera efter datum eller visa bara dina toppinlägg."
+  },
+  "frxPremIg": {
+    "message": "Se och sortera alla Instagram-inlägg, inte bara de första $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Inte nu"
+  },
+  "frxPremGo": {
+    "message": "Skaffa Premium"
+  },
+  "frxPremSignIn": {
+    "message": "Klicka på FeedRank-ikonen i verktygsfältet och logga in först."
+  },
+  "frxStop": {
+    "message": "Stopp"
+  },
+  "frxLoading": {
+    "message": "Laddar alla inlägg…"
+  },
+  "frxCounter": {
+    "message": "$1 inlägg laddade · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Alla laddade: $1 inlägg",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Nu kan du sortera, filtrera eller exportera dem."
+  },
+  "frxTimesTitle": {
+    "message": "$1 ditt vanliga inlägg",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Gratis förhandsvisning: första $1 inläggen",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Lås upp alla"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Fler verktyg"
+  },
+  "loginPrivacy": {
+    "message": "Vi frågar aldrig efter ditt lösenord till TikTok eller Instagram."
+  },
+  "signOutTitle": {
+    "message": "Logga ut från FeedRank?"
+  },
+  "signOutText": {
+    "message": "Du kan logga in igen när som helst. Dina sorteringsinställningar finns kvar på den här enheten."
+  },
+  "cancel": {
+    "message": "Avbryt"
+  },
+  "premStrip": {
+    "message": "Premium · Utan gränser"
+  },
+  "premTitle": {
+    "message": "Lås upp allt"
+  },
+  "premLead": {
+    "message": "Ladda en hel profil med ett klick och filtrera som du vill."
+  },
+  "premFeat1": {
+    "message": "Ladda alla inlägg med ett klick"
+  },
+  "premFeat2": {
+    "message": "Filtrera efter datum eller toppinlägg"
+  },
+  "premFeat3": {
+    "message": "Alla Instagram-inlägg"
+  },
+  "premLimitNote": {
+    "message": "Instagram: första $1 inläggen",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/mån",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Faktureras $1 per år",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Skaffa Premium"
+  },
+  "premPricesError": {
+    "message": "Det gick inte att ladda priserna. Kontrollera anslutningen och försök igen."
+  },
+  "premSoonNote": {
+    "message": "Paketen kommer snart. Kom tillbaka om en stund."
+  },
+  "retry": {
+    "message": "Försök igen"
+  },
+  "memberTitle": {
+    "message": "Premium är aktivt"
+  },
+  "memberLead": {
+    "message": "Allt är upplåst. Inga gränser."
+  },
+  "memberManage": {
+    "message": "Hantera paket"
+  },
+  "signInAgainTitle": {
+    "message": "Logga in igen"
+  },
+  "signInAgainText": {
+    "message": "Vi hittade inte dina kontouppgifter. Logga ut och logga in igen för att fortsätta."
+  },
+  "moreTitle": {
+    "message": "Fler verktyg från oss"
+  },
+  "moreLead": {
+    "message": "Andra tillägg du kanske gillar."
+  }
+}

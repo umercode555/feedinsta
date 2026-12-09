@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Sortare Postări"
+  },
+  "extShortName": {
+    "message": "Sortare Reels"
+  },
+  "extDesc": {
+    "message": "Sortează feedul Instagram & TikTok după aprecieri, vizualizări, comentarii sau dată. Găsești conținut viral. Gratis."
+  },
+  "brandSub": {
+    "message": "Sortare Feed"
+  },
+  "sectionSort": {
+    "message": "Sortare"
+  },
+  "sectionModules": {
+    "message": "Module"
+  },
+  "labelMetric": {
+    "message": "Sortează după"
+  },
+  "labelDirection": {
+    "message": "Ordine"
+  },
+  "dirDesc": {
+    "message": "Descrescător"
+  },
+  "dirAsc": {
+    "message": "Crescător"
+  },
+  "fieldOff": {
+    "message": "Dezactivat"
+  },
+  "fieldViews": {
+    "message": "Vizualizări"
+  },
+  "fieldViewsReels": {
+    "message": "Vizualizări (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Aprecieri"
+  },
+  "fieldComments": {
+    "message": "Comentarii"
+  },
+  "fieldShares": {
+    "message": "Distribuiri"
+  },
+  "fieldSaves": {
+    "message": "Salvări"
+  },
+  "fieldDate": {
+    "message": "Data publicării"
+  },
+  "fieldDuration": {
+    "message": "Durată"
+  },
+  "modInfoTtTitle": {
+    "message": "Etichete info video"
+  },
+  "modInfoTtDesc": {
+    "message": "Vizualizări · aprecieri · comentarii"
+  },
+  "modInfoIgTitle": {
+    "message": "Etichete info postare"
+  },
+  "modInfoIgDesc": {
+    "message": "Aprecieri · comentarii · vizualizări"
+  },
+  "modDownloadTitle": {
+    "message": "Butoane de descărcare"
+  },
+  "modDownloadTtDesc": {
+    "message": "Descarcă videoclipul ca mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Descarcă Reels / fotografii"
+  },
+  "modToolbarTitle": {
+    "message": "Bară de sortare pe pagină"
+  },
+  "modToolbarDesc": {
+    "message": "Bară de instrumente deasupra grilei"
+  },
+  "loginTagline": {
+    "message": "Sortare feed Instagram & TikTok"
+  },
+  "loginFeat1": {
+    "message": "Sortează feedul după aprecieri · vizualizări · dată"
+  },
+  "loginFeat2": {
+    "message": "Etichete cu statistici pe fiecare postare"
+  },
+  "loginFeat3": {
+    "message": "Descarcă Reels și videoclipuri dintr-un clic"
+  },
+  "loginGoogle": {
+    "message": "Continuă cu Google"
+  },
+  "loginError": {
+    "message": "Autentificarea a eșuat. Te rugăm să încerci din nou."
+  },
+  "logout": {
+    "message": "Deconectare"
+  },
+  "extEmpty": {
+    "message": "Nicio extensie de afișat momentan."
+  },
+  "extError": {
+    "message": "Nu s-au putut încărca extensiile. Verifică conexiunea."
+  },
+  "extView": {
+    "message": "Vezi în Chrome"
+  },
+  "toolbarSort": {
+    "message": "Sortează:"
+  },
+  "dlVideo": {
+    "message": "Descarcă videoclipul"
+  },
+  "dlGeneric": {
+    "message": "Descarcă"
+  },
+  "dlUnavailable": {
+    "message": "Linkul videoclipului nu este disponibil. Reîncarcă pagina și încearcă din nou."
+  },
+  "toolbarExport": {
+    "message": "Exportă CSV"
+  },
+  "csvNoData": {
+    "message": "Nu există încă nimic de exportat — derulează pentru a încărca postările"
+  },
+  "countVideos": {
+    "message": "$1 videoclipuri",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 postări",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Lunar"
+  },
+  "planYearly": {
+    "message": "Anual"
+  },
+  "planSave": {
+    "message": "Economisești $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "În curând"
+  },
+  "plansFoot": {
+    "message": "Plata securizată se deschide într-o filă nouă."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Încarcă tot"
+  },
+  "frxLoadAllTitle": {
+    "message": "Încarcă automat fiecare postare"
+  },
+  "frxFilter": {
+    "message": "Arată"
+  },
+  "frxFilterAll": {
+    "message": "Toate postările"
+  },
+  "frxFilterTop": {
+    "message": "Cele mai bune (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Ultimele 7 zile"
+  },
+  "frxFilter30": {
+    "message": "Ultimele 30 de zile"
+  },
+  "frxFilter90": {
+    "message": "Ultimele 90 de zile"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Aceasta este o funcție Premium"
+  },
+  "frxPremBody": {
+    "message": "Deblochează această funcție cu Premium."
+  },
+  "frxPremLoadAll": {
+    "message": "Încarcă fiecare postare cu un clic, apoi sortează tot profilul."
+  },
+  "frxPremFilter": {
+    "message": "Filtrează după dată sau arată doar cele mai bune postări."
+  },
+  "frxPremIg": {
+    "message": "Vezi și sortează fiecare postare de pe Instagram, nu doar primele $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Nu acum"
+  },
+  "frxPremGo": {
+    "message": "Treci la Premium"
+  },
+  "frxPremSignIn": {
+    "message": "Apasă pe pictograma FeedRank din bara de instrumente și conectează-te mai întâi."
+  },
+  "frxStop": {
+    "message": "Stop"
+  },
+  "frxLoading": {
+    "message": "Se încarcă toate postările…"
+  },
+  "frxCounter": {
+    "message": "$1 postări încărcate · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Totul încărcat: $1 postări",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Acum le poți sorta, filtra sau exporta."
+  },
+  "frxTimesTitle": {
+    "message": "$1 din postarea ta obișnuită",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Previzualizare gratuită: primele $1 postări",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Deblochează tot"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Mai multe"
+  },
+  "loginPrivacy": {
+    "message": "Nu îți cerem niciodată parola de la TikTok sau Instagram."
+  },
+  "signOutTitle": {
+    "message": "Te deconectezi de la FeedRank?"
+  },
+  "signOutText": {
+    "message": "Te poți conecta din nou oricând. Setările de sortare rămân pe acest dispozitiv."
+  },
+  "cancel": {
+    "message": "Anulează"
+  },
+  "premStrip": {
+    "message": "Premium · Fără limite"
+  },
+  "premTitle": {
+    "message": "Deblochează tot"
+  },
+  "premLead": {
+    "message": "Încarcă un profil întreg cu un singur clic și filtrează-l cum vrei."
+  },
+  "premFeat1": {
+    "message": "Încarcă toate postările cu un clic"
+  },
+  "premFeat2": {
+    "message": "Filtrează după dată sau cele mai bune"
+  },
+  "premFeat3": {
+    "message": "Toate postările de pe Instagram"
+  },
+  "premLimitNote": {
+    "message": "Instagram: primele $1 postări",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/lună",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Facturat anual: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Treci la Premium"
+  },
+  "premPricesError": {
+    "message": "Nu s-au putut încărca prețurile. Verifică conexiunea și încearcă din nou."
+  },
+  "premSoonNote": {
+    "message": "Planurile vin în curând. Revino peste puțin timp."
+  },
+  "retry": {
+    "message": "Reîncearcă"
+  },
+  "memberTitle": {
+    "message": "Premium este activ"
+  },
+  "memberLead": {
+    "message": "Totul este deblocat. Fără limite."
+  },
+  "memberManage": {
+    "message": "Gestionează planul"
+  },
+  "signInAgainTitle": {
+    "message": "Conectează-te din nou"
+  },
+  "signInAgainText": {
+    "message": "Nu am găsit detaliile contului tău. Deconectează-te și conectează-te din nou pentru a continua."
+  },
+  "moreTitle": {
+    "message": "Mai multe instrumente de la noi"
+  },
+  "moreLead": {
+    "message": "Alte extensii care ți-ar putea plăcea."
+  }
+}

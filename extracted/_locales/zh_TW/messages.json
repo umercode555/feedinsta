@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok 貼文排序器"
+  },
+  "extShortName": {
+    "message": "Reels 排序器"
+  },
+  "extDesc": {
+    "message": "依讚數、觀看數、留言、分享或日期排序 Instagram 與 TikTok 動態，一眼看穿貼文數據，秒找熱門爆紅內容。免費、免註冊。"
+  },
+  "brandSub": {
+    "message": "動態排序器"
+  },
+  "sectionSort": {
+    "message": "排序"
+  },
+  "sectionModules": {
+    "message": "模組"
+  },
+  "labelMetric": {
+    "message": "排序依據"
+  },
+  "labelDirection": {
+    "message": "順序"
+  },
+  "dirDesc": {
+    "message": "由高到低"
+  },
+  "dirAsc": {
+    "message": "由低到高"
+  },
+  "fieldOff": {
+    "message": "停用"
+  },
+  "fieldViews": {
+    "message": "觀看數"
+  },
+  "fieldViewsReels": {
+    "message": "觀看數（Reels）"
+  },
+  "fieldLikes": {
+    "message": "讚數"
+  },
+  "fieldComments": {
+    "message": "留言數"
+  },
+  "fieldShares": {
+    "message": "分享數"
+  },
+  "fieldSaves": {
+    "message": "儲存數"
+  },
+  "fieldDate": {
+    "message": "上傳日期"
+  },
+  "fieldDuration": {
+    "message": "時長"
+  },
+  "modInfoTtTitle": {
+    "message": "影片資訊標籤"
+  },
+  "modInfoTtDesc": {
+    "message": "觀看數 · 讚數 · 留言數"
+  },
+  "modInfoIgTitle": {
+    "message": "貼文資訊標籤"
+  },
+  "modInfoIgDesc": {
+    "message": "讚數 · 留言數 · 觀看數"
+  },
+  "modDownloadTitle": {
+    "message": "下載按鈕"
+  },
+  "modDownloadTtDesc": {
+    "message": "將影片下載為 mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "下載 Reels／相片"
+  },
+  "modToolbarTitle": {
+    "message": "頁面內排序列"
+  },
+  "modToolbarDesc": {
+    "message": "格狀版面上方的工具列"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok 動態排序器"
+  },
+  "loginFeat1": {
+    "message": "依讚數 · 觀看數 · 日期排序動態"
+  },
+  "loginFeat2": {
+    "message": "每則貼文都有數據標籤"
+  },
+  "loginFeat3": {
+    "message": "一鍵下載 Reels 與影片"
+  },
+  "loginGoogle": {
+    "message": "使用 Google 繼續"
+  },
+  "loginError": {
+    "message": "登入失敗，請再試一次。"
+  },
+  "logout": {
+    "message": "登出"
+  },
+  "extEmpty": {
+    "message": "目前沒有可顯示的擴充功能。"
+  },
+  "extError": {
+    "message": "無法載入擴充功能，請檢查您的連線。"
+  },
+  "extView": {
+    "message": "在 Chrome 中查看"
+  },
+  "toolbarSort": {
+    "message": "排序："
+  },
+  "dlVideo": {
+    "message": "下載影片"
+  },
+  "dlGeneric": {
+    "message": "下載"
+  },
+  "dlUnavailable": {
+    "message": "無法取得影片連結。請重新載入頁面後再試一次。"
+  },
+  "toolbarExport": {
+    "message": "匯出 CSV"
+  },
+  "csvNoData": {
+    "message": "目前沒有可匯出的內容 — 捲動以載入貼文"
+  },
+  "countVideos": {
+    "message": "$1 部影片",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 則貼文",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "按月"
+  },
+  "planYearly": {
+    "message": "按年"
+  },
+  "planSave": {
+    "message": "省 $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "即將推出"
+  },
+  "plansFoot": {
+    "message": "安全結帳將在新分頁中開啟。"
+  },
+  "planBadgePremium": {
+    "message": "進階版"
+  },
+  "frxLoadAll": {
+    "message": "全部載入"
+  },
+  "frxLoadAllTitle": {
+    "message": "自動載入每一則貼文"
+  },
+  "frxFilter": {
+    "message": "顯示"
+  },
+  "frxFilterAll": {
+    "message": "所有貼文"
+  },
+  "frxFilterTop": {
+    "message": "表現最佳（2倍以上）"
+  },
+  "frxFilter7": {
+    "message": "最近 7 天"
+  },
+  "frxFilter30": {
+    "message": "最近 30 天"
+  },
+  "frxFilter90": {
+    "message": "最近 90 天"
+  },
+  "frxPremiumOpt": {
+    "message": "$1（進階版）",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "這是進階版功能"
+  },
+  "frxPremBody": {
+    "message": "升級進階版即可解鎖此功能。"
+  },
+  "frxPremLoadAll": {
+    "message": "一鍵載入每一則貼文，再對整個個人檔案排序。"
+  },
+  "frxPremFilter": {
+    "message": "依日期篩選，或只顯示你的熱門貼文。"
+  },
+  "frxPremIg": {
+    "message": "查看並排序 Instagram 的所有貼文，不只前 $1 則。",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "暫不"
+  },
+  "frxPremGo": {
+    "message": "取得進階版"
+  },
+  "frxPremSignIn": {
+    "message": "請先點擊工具列中的 FeedRank 圖示並登入。"
+  },
+  "frxStop": {
+    "message": "停止"
+  },
+  "frxLoading": {
+    "message": "正在載入所有貼文…"
+  },
+  "frxCounter": {
+    "message": "已載入 $1 則貼文 · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "全部載入完成：$1 則貼文",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "現在可以排序、篩選或匯出了。"
+  },
+  "frxTimesTitle": {
+    "message": "是平時貼文的 $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "免費預覽：前 $1 則貼文",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "全部解鎖"
+  },
+  "tabPremium": {
+    "message": "進階版"
+  },
+  "tabMore": {
+    "message": "更多"
+  },
+  "loginPrivacy": {
+    "message": "我們絕不會索取你的 TikTok 或 Instagram 密碼。"
+  },
+  "signOutTitle": {
+    "message": "要登出 FeedRank 嗎？"
+  },
+  "signOutText": {
+    "message": "你隨時可以再次登入。排序設定會保留在這台裝置上。"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "premStrip": {
+    "message": "進階版 · 無限制"
+  },
+  "premTitle": {
+    "message": "解鎖全部功能"
+  },
+  "premLead": {
+    "message": "一鍵載入整個個人檔案，依你的方式篩選。"
+  },
+  "premFeat1": {
+    "message": "一鍵載入所有貼文"
+  },
+  "premFeat2": {
+    "message": "依日期或熱門貼文篩選"
+  },
+  "premFeat3": {
+    "message": "Instagram 所有貼文"
+  },
+  "premLimitNote": {
+    "message": "Instagram：前 $1 則貼文",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/月",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "按年計費 $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "取得進階版"
+  },
+  "premPricesError": {
+    "message": "無法載入價格。請檢查網路後再試一次。"
+  },
+  "premSoonNote": {
+    "message": "方案即將推出，請稍後再來。"
+  },
+  "retry": {
+    "message": "重試"
+  },
+  "memberTitle": {
+    "message": "進階版已啟用"
+  },
+  "memberLead": {
+    "message": "全部功能已解鎖，沒有限制。"
+  },
+  "memberManage": {
+    "message": "管理方案"
+  },
+  "signInAgainTitle": {
+    "message": "請重新登入"
+  },
+  "signInAgainText": {
+    "message": "找不到你的帳號資料。請登出後重新登入。"
+  },
+  "moreTitle": {
+    "message": "我們的更多工具"
+  },
+  "moreLead": {
+    "message": "你可能會喜歡的其他擴充功能。"
+  }
+}

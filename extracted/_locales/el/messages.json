@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Ταξινόμηση Αναρτήσεων"
+  },
+  "extShortName": {
+    "message": "Ταξινόμηση Reels"
+  },
+  "extDesc": {
+    "message": "Ταξινόμησε το feed σε Instagram & TikTok κατά likes, προβολές, σχόλια ή ημερομηνία. Βρες viral περιεχόμενο, δωρεάν."
+  },
+  "brandSub": {
+    "message": "Ταξινόμηση Feed"
+  },
+  "sectionSort": {
+    "message": "Ταξινόμηση"
+  },
+  "sectionModules": {
+    "message": "Λειτουργίες"
+  },
+  "labelMetric": {
+    "message": "Ταξινόμηση κατά"
+  },
+  "labelDirection": {
+    "message": "Σειρά"
+  },
+  "dirDesc": {
+    "message": "Φθίνουσα"
+  },
+  "dirAsc": {
+    "message": "Αύξουσα"
+  },
+  "fieldOff": {
+    "message": "Απενεργοποιημένο"
+  },
+  "fieldViews": {
+    "message": "Προβολές"
+  },
+  "fieldViewsReels": {
+    "message": "Προβολές (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Likes"
+  },
+  "fieldComments": {
+    "message": "Σχόλια"
+  },
+  "fieldShares": {
+    "message": "Κοινοποιήσεις"
+  },
+  "fieldSaves": {
+    "message": "Αποθηκεύσεις"
+  },
+  "fieldDate": {
+    "message": "Ημερομηνία ανάρτησης"
+  },
+  "fieldDuration": {
+    "message": "Διάρκεια"
+  },
+  "modInfoTtTitle": {
+    "message": "Σήματα πληροφοριών βίντεο"
+  },
+  "modInfoTtDesc": {
+    "message": "Προβολές · likes · σχόλια"
+  },
+  "modInfoIgTitle": {
+    "message": "Σήματα πληροφοριών ανάρτησης"
+  },
+  "modInfoIgDesc": {
+    "message": "Likes · σχόλια · προβολές"
+  },
+  "modDownloadTitle": {
+    "message": "Κουμπιά λήψης"
+  },
+  "modDownloadTtDesc": {
+    "message": "Λήψη βίντεο ως mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Λήψη Reels / φωτογραφιών"
+  },
+  "modToolbarTitle": {
+    "message": "Μπάρα ταξινόμησης στη σελίδα"
+  },
+  "modToolbarDesc": {
+    "message": "Γραμμή εργαλείων πάνω από το πλέγμα"
+  },
+  "loginTagline": {
+    "message": "Ταξινόμηση Feed σε Instagram & TikTok"
+  },
+  "loginFeat1": {
+    "message": "Ταξινόμησε feed κατά likes · προβολές · ημερομηνία"
+  },
+  "loginFeat2": {
+    "message": "Σήματα στατιστικών σε κάθε ανάρτηση"
+  },
+  "loginFeat3": {
+    "message": "Λήψη Reels & βίντεο με ένα κλικ"
+  },
+  "loginGoogle": {
+    "message": "Συνέχεια με Google"
+  },
+  "loginError": {
+    "message": "Η σύνδεση απέτυχε. Δοκίμασε ξανά."
+  },
+  "logout": {
+    "message": "Αποσύνδεση"
+  },
+  "extEmpty": {
+    "message": "Δεν υπάρχουν επεκτάσεις για εμφάνιση αυτή τη στιγμή."
+  },
+  "extError": {
+    "message": "Δεν ήταν δυνατή η φόρτωση των επεκτάσεων. Έλεγξε τη σύνδεσή σου."
+  },
+  "extView": {
+    "message": "Προβολή στο Chrome"
+  },
+  "toolbarSort": {
+    "message": "Ταξινόμηση:"
+  },
+  "dlVideo": {
+    "message": "Λήψη βίντεο"
+  },
+  "dlGeneric": {
+    "message": "Λήψη"
+  },
+  "dlUnavailable": {
+    "message": "Ο σύνδεσμος του βίντεο δεν είναι διαθέσιμος. Ανανεώστε τη σελίδα και δοκιμάστε ξανά."
+  },
+  "toolbarExport": {
+    "message": "Εξαγωγή CSV"
+  },
+  "csvNoData": {
+    "message": "Δεν υπάρχει ακόμη τίποτα για εξαγωγή — κυλήστε για να φορτωθούν αναρτήσεις"
+  },
+  "countVideos": {
+    "message": "$1 βίντεο",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 αναρτήσεις",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Μηνιαίο"
+  },
+  "planYearly": {
+    "message": "Ετήσιο"
+  },
+  "planSave": {
+    "message": "Κερδίζετε $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Σύντομα"
+  },
+  "plansFoot": {
+    "message": "Η ασφαλής πληρωμή ανοίγει σε νέα καρτέλα."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Φόρτωση όλων"
+  },
+  "frxLoadAllTitle": {
+    "message": "Αυτόματη φόρτωση κάθε ανάρτησης"
+  },
+  "frxFilter": {
+    "message": "Εμφάνιση"
+  },
+  "frxFilterAll": {
+    "message": "Όλες οι αναρτήσεις"
+  },
+  "frxFilterTop": {
+    "message": "Κορυφαίες (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Τελευταίες 7 ημέρες"
+  },
+  "frxFilter30": {
+    "message": "Τελευταίες 30 ημέρες"
+  },
+  "frxFilter90": {
+    "message": "Τελευταίες 90 ημέρες"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Αυτή είναι λειτουργία Premium"
+  },
+  "frxPremBody": {
+    "message": "Ξεκλείδωσε αυτή τη λειτουργία με το Premium."
+  },
+  "frxPremLoadAll": {
+    "message": "Φόρτωσε κάθε ανάρτηση με ένα κλικ και μετά ταξινόμησε ολόκληρο το προφίλ."
+  },
+  "frxPremFilter": {
+    "message": "Φίλτραρε ανά ημερομηνία ή δες μόνο τις κορυφαίες αναρτήσεις σου."
+  },
+  "frxPremIg": {
+    "message": "Δες και ταξινόμησε κάθε ανάρτηση στο Instagram, όχι μόνο τις πρώτες $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Όχι τώρα"
+  },
+  "frxPremGo": {
+    "message": "Απόκτησε το Premium"
+  },
+  "frxPremSignIn": {
+    "message": "Πάτα το εικονίδιο FeedRank στη γραμμή εργαλείων και συνδέσου πρώτα."
+  },
+  "frxStop": {
+    "message": "Διακοπή"
+  },
+  "frxLoading": {
+    "message": "Φόρτωση όλων των αναρτήσεων…"
+  },
+  "frxCounter": {
+    "message": "Φορτώθηκαν $1 αναρτήσεις · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Όλα φορτώθηκαν: $1 αναρτήσεις",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Τώρα μπορείς να τις ταξινομήσεις, να τις φιλτράρεις ή να τις εξαγάγεις."
+  },
+  "frxTimesTitle": {
+    "message": "$1 της τυπικής σου ανάρτησης",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Δωρεάν προεπισκόπηση: οι πρώτες $1 αναρτήσεις",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Ξεκλείδωμα όλων"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Περισσότερα"
+  },
+  "loginPrivacy": {
+    "message": "Δεν ζητάμε ποτέ τον κωδικό σου για TikTok ή Instagram."
+  },
+  "signOutTitle": {
+    "message": "Αποσύνδεση από το FeedRank;"
+  },
+  "signOutText": {
+    "message": "Μπορείς να συνδεθείς ξανά οποιαδήποτε στιγμή. Οι ρυθμίσεις ταξινόμησης μένουν σε αυτή τη συσκευή."
+  },
+  "cancel": {
+    "message": "Ακύρωση"
+  },
+  "premStrip": {
+    "message": "Premium · Χωρίς όρια"
+  },
+  "premTitle": {
+    "message": "Ξεκλείδωσε τα πάντα"
+  },
+  "premLead": {
+    "message": "Φόρτωσε ολόκληρο το προφίλ με ένα κλικ και φίλτραρέ το όπως θέλεις."
+  },
+  "premFeat1": {
+    "message": "Φόρτωση όλων των αναρτήσεων με ένα κλικ"
+  },
+  "premFeat2": {
+    "message": "Φίλτρο ανά ημερομηνία ή κορυφαίες"
+  },
+  "premFeat3": {
+    "message": "Κάθε ανάρτηση στο Instagram"
+  },
+  "premLimitNote": {
+    "message": "Instagram: οι πρώτες $1 αναρτήσεις",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/μήνα",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Χρέωση ετησίως: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Απόκτησε το Premium"
+  },
+  "premPricesError": {
+    "message": "Δεν φορτώθηκαν οι τιμές. Έλεγξε τη σύνδεσή σου και δοκίμασε ξανά."
+  },
+  "premSoonNote": {
+    "message": "Τα πακέτα έρχονται σύντομα. Ξαναδές μας σε λίγο."
+  },
+  "retry": {
+    "message": "Ξανά"
+  },
+  "memberTitle": {
+    "message": "Το Premium είναι ενεργό"
+  },
+  "memberLead": {
+    "message": "Όλα ξεκλείδωτα. Χωρίς όρια."
+  },
+  "memberManage": {
+    "message": "Διαχείριση πακέτου"
+  },
+  "signInAgainTitle": {
+    "message": "Συνδέσου ξανά"
+  },
+  "signInAgainText": {
+    "message": "Δεν βρήκαμε τα στοιχεία του λογαριασμού σου. Αποσυνδέσου και συνδέσου ξανά για να συνεχίσεις."
+  },
+  "moreTitle": {
+    "message": "Περισσότερα εργαλεία μας"
+  },
+  "moreLead": {
+    "message": "Άλλες επεκτάσεις που μπορεί να σου αρέσουν."
+  }
+}

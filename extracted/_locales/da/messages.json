@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Feed-sortering"
+  },
+  "extShortName": {
+    "message": "Reels-sortering"
+  },
+  "extDesc": {
+    "message": "Sortér Instagram & TikTok-feed efter likes, visninger, kommentarer eller dato. Se stats og find viralt indhold. Gratis."
+  },
+  "brandSub": {
+    "message": "Feed-sortering"
+  },
+  "sectionSort": {
+    "message": "Sortering"
+  },
+  "sectionModules": {
+    "message": "Moduler"
+  },
+  "labelMetric": {
+    "message": "Sortér efter"
+  },
+  "labelDirection": {
+    "message": "Rækkefølge"
+  },
+  "dirDesc": {
+    "message": "Faldende"
+  },
+  "dirAsc": {
+    "message": "Stigende"
+  },
+  "fieldOff": {
+    "message": "Deaktiveret"
+  },
+  "fieldViews": {
+    "message": "Visninger"
+  },
+  "fieldViewsReels": {
+    "message": "Visninger (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Likes"
+  },
+  "fieldComments": {
+    "message": "Kommentarer"
+  },
+  "fieldShares": {
+    "message": "Delinger"
+  },
+  "fieldSaves": {
+    "message": "Gemte"
+  },
+  "fieldDate": {
+    "message": "Uploaddato"
+  },
+  "fieldDuration": {
+    "message": "Varighed"
+  },
+  "modInfoTtTitle": {
+    "message": "Videoinfo-badges"
+  },
+  "modInfoTtDesc": {
+    "message": "Visninger · likes · kommentarer"
+  },
+  "modInfoIgTitle": {
+    "message": "Opslagsinfo-badges"
+  },
+  "modInfoIgDesc": {
+    "message": "Likes · kommentarer · visninger"
+  },
+  "modDownloadTitle": {
+    "message": "Download-knapper"
+  },
+  "modDownloadTtDesc": {
+    "message": "Download video som mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Download Reels / billeder"
+  },
+  "modToolbarTitle": {
+    "message": "Sorteringsbjælke på siden"
+  },
+  "modToolbarDesc": {
+    "message": "Værktøjslinje over gitteret"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok Feed-sortering"
+  },
+  "loginFeat1": {
+    "message": "Sortér feed efter likes · visninger · dato"
+  },
+  "loginFeat2": {
+    "message": "Stat-badges på hvert opslag"
+  },
+  "loginFeat3": {
+    "message": "Download Reels & videoer med ét klik"
+  },
+  "loginGoogle": {
+    "message": "Fortsæt med Google"
+  },
+  "loginError": {
+    "message": "Login mislykkedes. Prøv igen."
+  },
+  "logout": {
+    "message": "Log ud"
+  },
+  "extEmpty": {
+    "message": "Ingen udvidelser at vise lige nu."
+  },
+  "extError": {
+    "message": "Kunne ikke indlæse udvidelser. Tjek din forbindelse."
+  },
+  "extView": {
+    "message": "Vis i Chrome"
+  },
+  "toolbarSort": {
+    "message": "Sortér:"
+  },
+  "dlVideo": {
+    "message": "Download video"
+  },
+  "dlGeneric": {
+    "message": "Download"
+  },
+  "dlUnavailable": {
+    "message": "Videolinket er ikke tilgængeligt. Genindlæs siden, og prøv igen."
+  },
+  "toolbarExport": {
+    "message": "Eksportér CSV"
+  },
+  "csvNoData": {
+    "message": "Der er endnu intet at eksportere — rul for at indlæse opslag"
+  },
+  "countVideos": {
+    "message": "$1 videoer",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 opslag",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Månedligt"
+  },
+  "planYearly": {
+    "message": "Årligt"
+  },
+  "planSave": {
+    "message": "Spar $1 %",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Snart"
+  },
+  "plansFoot": {
+    "message": "Sikker betaling åbner i en ny fane."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Indlæs alle"
+  },
+  "frxLoadAllTitle": {
+    "message": "Indlæs alle opslag automatisk"
+  },
+  "frxFilter": {
+    "message": "Vis"
+  },
+  "frxFilterAll": {
+    "message": "Alle opslag"
+  },
+  "frxFilterTop": {
+    "message": "Bedste opslag (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Seneste 7 dage"
+  },
+  "frxFilter30": {
+    "message": "Seneste 30 dage"
+  },
+  "frxFilter90": {
+    "message": "Seneste 90 dage"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Det her er en Premium-funktion"
+  },
+  "frxPremBody": {
+    "message": "Lås funktionen op med Premium."
+  },
+  "frxPremLoadAll": {
+    "message": "Indlæs alle opslag med ét klik, og sortér så hele profilen."
+  },
+  "frxPremFilter": {
+    "message": "Filtrér efter dato, eller vis kun dine bedste opslag."
+  },
+  "frxPremIg": {
+    "message": "Se og sortér alle Instagram-opslag, ikke kun de første $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Ikke nu"
+  },
+  "frxPremGo": {
+    "message": "Få Premium"
+  },
+  "frxPremSignIn": {
+    "message": "Klik på FeedRank-ikonet i værktøjslinjen, og log ind først."
+  },
+  "frxStop": {
+    "message": "Stop"
+  },
+  "frxLoading": {
+    "message": "Indlæser alle opslag…"
+  },
+  "frxCounter": {
+    "message": "$1 opslag indlæst · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Alt indlæst: $1 opslag",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Nu kan du sortere, filtrere eller eksportere dem."
+  },
+  "frxTimesTitle": {
+    "message": "$1 dit typiske opslag",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Gratis prøve: de første $1 opslag",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Lås alle op"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Mere"
+  },
+  "loginPrivacy": {
+    "message": "Vi spørger aldrig om din TikTok- eller Instagram-adgangskode."
+  },
+  "signOutTitle": {
+    "message": "Log ud af FeedRank?"
+  },
+  "signOutText": {
+    "message": "Du kan logge ind igen når som helst. Dine sorteringsindstillinger bliver på denne enhed."
+  },
+  "cancel": {
+    "message": "Annullér"
+  },
+  "premStrip": {
+    "message": "Premium · Uden grænser"
+  },
+  "premTitle": {
+    "message": "Lås alt op"
+  },
+  "premLead": {
+    "message": "Indlæs en hel profil med ét klik, og filtrér som du vil."
+  },
+  "premFeat1": {
+    "message": "Indlæs alle opslag med ét klik"
+  },
+  "premFeat2": {
+    "message": "Filtrér efter dato eller bedste opslag"
+  },
+  "premFeat3": {
+    "message": "Alle Instagram-opslag"
+  },
+  "premLimitNote": {
+    "message": "Instagram: de første $1 opslag",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/md.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Faktureres $1 om året",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Få Premium"
+  },
+  "premPricesError": {
+    "message": "Priserne kunne ikke indlæses. Tjek din forbindelse, og prøv igen."
+  },
+  "premSoonNote": {
+    "message": "Abonnementerne kommer snart. Kig forbi igen om lidt."
+  },
+  "retry": {
+    "message": "Prøv igen"
+  },
+  "memberTitle": {
+    "message": "Premium er aktivt"
+  },
+  "memberLead": {
+    "message": "Alt er låst op. Ingen grænser."
+  },
+  "memberManage": {
+    "message": "Administrér abonnement"
+  },
+  "signInAgainTitle": {
+    "message": "Log ind igen"
+  },
+  "signInAgainText": {
+    "message": "Vi kunne ikke finde dine kontooplysninger. Log ud, og log ind igen for at fortsætte."
+  },
+  "moreTitle": {
+    "message": "Flere værktøjer fra os"
+  },
+  "moreLead": {
+    "message": "Andre udvidelser, du måske kan lide."
+  }
+}

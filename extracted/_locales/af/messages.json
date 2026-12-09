@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Plasings Sorteerder"
+  },
+  "extShortName": {
+    "message": "Reels Sorteerder"
+  },
+  "extDesc": {
+    "message": "Sorteer Instagram & TikTok-voer volgens likes, kyke, kommentaar of datum. Vind virale inhoud dadelik. Gratis."
+  },
+  "brandSub": {
+    "message": "Voer Sorteerder"
+  },
+  "sectionSort": {
+    "message": "Sortering"
+  },
+  "sectionModules": {
+    "message": "Modules"
+  },
+  "labelMetric": {
+    "message": "Sorteer volgens"
+  },
+  "labelDirection": {
+    "message": "Orde"
+  },
+  "dirDesc": {
+    "message": "Dalend"
+  },
+  "dirAsc": {
+    "message": "Stygend"
+  },
+  "fieldOff": {
+    "message": "Afgeskakel"
+  },
+  "fieldViews": {
+    "message": "Kyke"
+  },
+  "fieldViewsReels": {
+    "message": "Kyke (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Likes"
+  },
+  "fieldComments": {
+    "message": "Kommentaar"
+  },
+  "fieldShares": {
+    "message": "Dele"
+  },
+  "fieldSaves": {
+    "message": "Stories"
+  },
+  "fieldDate": {
+    "message": "Oplaaidatum"
+  },
+  "fieldDuration": {
+    "message": "Duur"
+  },
+  "modInfoTtTitle": {
+    "message": "Video-inligtingkentekens"
+  },
+  "modInfoTtDesc": {
+    "message": "Kyke · likes · kommentaar"
+  },
+  "modInfoIgTitle": {
+    "message": "Plasing-inligtingkentekens"
+  },
+  "modInfoIgDesc": {
+    "message": "Likes · kommentaar · kyke"
+  },
+  "modDownloadTitle": {
+    "message": "Aflaaiknoppies"
+  },
+  "modDownloadTtDesc": {
+    "message": "Laai video as mp4 af"
+  },
+  "modDownloadIgDesc": {
+    "message": "Laai Reels / foto's af"
+  },
+  "modToolbarTitle": {
+    "message": "Op-bladsy sorteerbalk"
+  },
+  "modToolbarDesc": {
+    "message": "Nutsbalk bo die rooster"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok Voer Sorteerder"
+  },
+  "loginFeat1": {
+    "message": "Sorteer voere volgens likes · kyke · datum"
+  },
+  "loginFeat2": {
+    "message": "Statistiekkentekens op elke plasing"
+  },
+  "loginFeat3": {
+    "message": "Laai Reels & video's met een klik af"
+  },
+  "loginGoogle": {
+    "message": "Gaan voort met Google"
+  },
+  "loginError": {
+    "message": "Aanmelding het misluk. Probeer asseblief weer."
+  },
+  "logout": {
+    "message": "Meld af"
+  },
+  "extEmpty": {
+    "message": "Geen uitbreidings om nou te wys nie."
+  },
+  "extError": {
+    "message": "Kon nie uitbreidings laai nie. Kontroleer jou verbinding."
+  },
+  "extView": {
+    "message": "Bekyk in Chrome"
+  },
+  "toolbarSort": {
+    "message": "Sorteer:"
+  },
+  "dlVideo": {
+    "message": "Laai video af"
+  },
+  "dlGeneric": {
+    "message": "Laai af"
+  },
+  "dlUnavailable": {
+    "message": "Videoskakel nie beskikbaar nie. Herlaai die bladsy en probeer weer."
+  },
+  "toolbarExport": {
+    "message": "Voer CSV uit"
+  },
+  "csvNoData": {
+    "message": "Nog niks om uit te voer nie — rolleer om plasings te laai"
+  },
+  "countVideos": {
+    "message": "$1 video's",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 plasings",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Maandeliks"
+  },
+  "planYearly": {
+    "message": "Jaarliks"
+  },
+  "planSave": {
+    "message": "Bespaar $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Binnekort"
+  },
+  "plansFoot": {
+    "message": "Veilige betaling open in ’n nuwe oortjie."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Laai almal"
+  },
+  "frxLoadAllTitle": {
+    "message": "Laai elke plasing outomaties"
+  },
+  "frxFilter": {
+    "message": "Wys"
+  },
+  "frxFilterAll": {
+    "message": "Alle plasings"
+  },
+  "frxFilterTop": {
+    "message": "Beste plasings (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Laaste 7 dae"
+  },
+  "frxFilter30": {
+    "message": "Laaste 30 dae"
+  },
+  "frxFilter90": {
+    "message": "Laaste 90 dae"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Dit is 'n Premium-kenmerk"
+  },
+  "frxPremBody": {
+    "message": "Ontsluit hierdie kenmerk met Premium."
+  },
+  "frxPremLoadAll": {
+    "message": "Laai elke plasing met een klik en sorteer dan die hele profiel."
+  },
+  "frxPremFilter": {
+    "message": "Filter volgens datum, of wys net jou beste plasings."
+  },
+  "frxPremIg": {
+    "message": "Sien en sorteer elke Instagram-plasing, nie net die eerste $1 nie.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Nie nou nie"
+  },
+  "frxPremGo": {
+    "message": "Kry Premium"
+  },
+  "frxPremSignIn": {
+    "message": "Klik op die FeedRank-ikoon in die nutsbalk en meld eers aan."
+  },
+  "frxStop": {
+    "message": "Stop"
+  },
+  "frxLoading": {
+    "message": "Laai alle plasings…"
+  },
+  "frxCounter": {
+    "message": "$1 plasings gelaai · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Alles gelaai: $1 plasings",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Sorteer, filter of voer dit nou uit."
+  },
+  "frxTimesTitle": {
+    "message": "$1 jou gewone plasing",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Gratis voorskou: eerste $1 plasings",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Ontsluit alles"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Meer"
+  },
+  "loginPrivacy": {
+    "message": "Ons vra nooit vir jou TikTok- of Instagram-wagwoord nie."
+  },
+  "signOutTitle": {
+    "message": "Meld af by FeedRank?"
+  },
+  "signOutText": {
+    "message": "Jy kan enige tyd weer aanmeld. Jou sorteerinstellings bly op hierdie toestel."
+  },
+  "cancel": {
+    "message": "Kanselleer"
+  },
+  "premStrip": {
+    "message": "Premium · Geen perke"
+  },
+  "premTitle": {
+    "message": "Ontsluit alles"
+  },
+  "premLead": {
+    "message": "Laai 'n hele profiel met een klik en filter dit soos jy wil."
+  },
+  "premFeat1": {
+    "message": "Laai alle plasings met een klik"
+  },
+  "premFeat2": {
+    "message": "Filter volgens datum of beste plasings"
+  },
+  "premFeat3": {
+    "message": "Elke Instagram-plasing"
+  },
+  "premLimitNote": {
+    "message": "Instagram: eerste $1 plasings",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/maand",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Jaarliks $1 gehef",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Kry Premium"
+  },
+  "premPricesError": {
+    "message": "Kon nie die pryse laai nie. Kontroleer jou verbinding en probeer weer."
+  },
+  "premSoonNote": {
+    "message": "Planne kom binnekort. Loer gou weer later in."
+  },
+  "retry": {
+    "message": "Probeer weer"
+  },
+  "memberTitle": {
+    "message": "Premium is aktief"
+  },
+  "memberLead": {
+    "message": "Alles is ontsluit. Geen perke."
+  },
+  "memberManage": {
+    "message": "Bestuur plan"
+  },
+  "signInAgainTitle": {
+    "message": "Meld asseblief weer aan"
+  },
+  "signInAgainText": {
+    "message": "Ons kon nie jou rekeningbesonderhede vind nie. Meld af en weer aan om voort te gaan."
+  },
+  "moreTitle": {
+    "message": "Meer gereedskap van ons"
+  },
+  "moreLead": {
+    "message": "Ander uitbreidings wat jy dalk sal hou van."
+  }
+}

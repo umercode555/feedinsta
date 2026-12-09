@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok сортировка ленты и Reels"
+  },
+  "extShortName": {
+    "message": "Сортировка Reels"
+  },
+  "extDesc": {
+    "message": "Сортируйте ленту Instagram и TikTok по лайкам, просмотрам, комментариям и дате. Статистика постов и вирусные видео сразу. Бесплатно."
+  },
+  "brandSub": {
+    "message": "Сортировка ленты"
+  },
+  "sectionSort": {
+    "message": "Сортировка"
+  },
+  "sectionModules": {
+    "message": "Модули"
+  },
+  "labelMetric": {
+    "message": "Сортировать по"
+  },
+  "labelDirection": {
+    "message": "Порядок"
+  },
+  "dirDesc": {
+    "message": "По убыванию"
+  },
+  "dirAsc": {
+    "message": "По возрастанию"
+  },
+  "fieldOff": {
+    "message": "Отключено"
+  },
+  "fieldViews": {
+    "message": "Просмотры"
+  },
+  "fieldViewsReels": {
+    "message": "Просмотры (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Лайки"
+  },
+  "fieldComments": {
+    "message": "Комментарии"
+  },
+  "fieldShares": {
+    "message": "Репосты"
+  },
+  "fieldSaves": {
+    "message": "Сохранения"
+  },
+  "fieldDate": {
+    "message": "Дата публикации"
+  },
+  "fieldDuration": {
+    "message": "Длительность"
+  },
+  "modInfoTtTitle": {
+    "message": "Бейджи с инфо о видео"
+  },
+  "modInfoTtDesc": {
+    "message": "Просмотры · лайки · комментарии"
+  },
+  "modInfoIgTitle": {
+    "message": "Бейджи с инфо о постах"
+  },
+  "modInfoIgDesc": {
+    "message": "Лайки · комментарии · просмотры"
+  },
+  "modDownloadTitle": {
+    "message": "Кнопки загрузки"
+  },
+  "modDownloadTtDesc": {
+    "message": "Скачать видео в mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Скачать Reels / фото"
+  },
+  "modToolbarTitle": {
+    "message": "Панель сортировки на странице"
+  },
+  "modToolbarDesc": {
+    "message": "Панель над сеткой"
+  },
+  "loginTagline": {
+    "message": "Сортировка ленты Instagram и TikTok"
+  },
+  "loginFeat1": {
+    "message": "Сортировка ленты по лайкам · просмотрам · дате"
+  },
+  "loginFeat2": {
+    "message": "Бейджи статистики на каждом посте"
+  },
+  "loginFeat3": {
+    "message": "Скачивайте Reels и видео в один клик"
+  },
+  "loginGoogle": {
+    "message": "Продолжить с Google"
+  },
+  "loginError": {
+    "message": "Не удалось войти. Попробуйте ещё раз."
+  },
+  "logout": {
+    "message": "Выйти"
+  },
+  "extEmpty": {
+    "message": "Сейчас нет расширений для показа."
+  },
+  "extError": {
+    "message": "Не удалось загрузить расширения. Проверьте соединение."
+  },
+  "extView": {
+    "message": "Открыть в Chrome"
+  },
+  "toolbarSort": {
+    "message": "Сортировка:"
+  },
+  "dlVideo": {
+    "message": "Скачать видео"
+  },
+  "dlGeneric": {
+    "message": "Скачать"
+  },
+  "dlUnavailable": {
+    "message": "Ссылка на видео недоступна. Перезагрузите страницу и попробуйте снова."
+  },
+  "toolbarExport": {
+    "message": "Экспорт в CSV"
+  },
+  "csvNoData": {
+    "message": "Пока нечего экспортировать — прокрутите, чтобы загрузить публикации"
+  },
+  "countVideos": {
+    "message": "$1 видео",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 публикаций",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Ежемесячно"
+  },
+  "planYearly": {
+    "message": "Ежегодно"
+  },
+  "planSave": {
+    "message": "Экономия $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Скоро"
+  },
+  "plansFoot": {
+    "message": "Безопасная оплата откроется в новой вкладке."
+  },
+  "planBadgePremium": {
+    "message": "Премиум"
+  },
+  "frxLoadAll": {
+    "message": "Загрузить все"
+  },
+  "frxLoadAllTitle": {
+    "message": "Автоматически загрузить каждый пост"
+  },
+  "frxFilter": {
+    "message": "Показать"
+  },
+  "frxFilterAll": {
+    "message": "Все посты"
+  },
+  "frxFilterTop": {
+    "message": "Лучшие (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Последние 7 дней"
+  },
+  "frxFilter30": {
+    "message": "Последние 30 дней"
+  },
+  "frxFilter90": {
+    "message": "Последние 90 дней"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Премиум)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Это функция Премиума"
+  },
+  "frxPremBody": {
+    "message": "Откройте эту функцию с Премиумом."
+  },
+  "frxPremLoadAll": {
+    "message": "Загрузите каждый пост одним щелчком, затем отсортируйте весь профиль."
+  },
+  "frxPremFilter": {
+    "message": "Фильтруйте по дате или показывайте только лучшие посты."
+  },
+  "frxPremIg": {
+    "message": "Смотрите и сортируйте каждый пост из Instagram, а не только первые $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Не сейчас"
+  },
+  "frxPremGo": {
+    "message": "Получить Премиум"
+  },
+  "frxPremSignIn": {
+    "message": "Нажмите на значок FeedRank на панели инструментов и сначала войдите."
+  },
+  "frxStop": {
+    "message": "Стоп"
+  },
+  "frxLoading": {
+    "message": "Загрузка всех постов…"
+  },
+  "frxCounter": {
+    "message": "Загружено постов: $1 · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Всё загружено: $1 постов",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Теперь их можно сортировать, фильтровать или экспортировать."
+  },
+  "frxTimesTitle": {
+    "message": "$1 от вашего обычного поста",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Бесплатный просмотр: первые $1 постов",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Открыть все"
+  },
+  "tabPremium": {
+    "message": "Премиум"
+  },
+  "tabMore": {
+    "message": "Ещё"
+  },
+  "loginPrivacy": {
+    "message": "Мы никогда не просим пароль от TikTok или Instagram."
+  },
+  "signOutTitle": {
+    "message": "Выйти из FeedRank?"
+  },
+  "signOutText": {
+    "message": "Вы можете войти снова в любой момент. Настройки сортировки останутся на этом устройстве."
+  },
+  "cancel": {
+    "message": "Отмена"
+  },
+  "premStrip": {
+    "message": "Премиум · Без ограничений"
+  },
+  "premTitle": {
+    "message": "Откройте всё"
+  },
+  "premLead": {
+    "message": "Загрузите весь профиль одним щелчком и фильтруйте как удобно."
+  },
+  "premFeat1": {
+    "message": "Загрузка всех постов одним щелчком"
+  },
+  "premFeat2": {
+    "message": "Фильтр по дате или лучшим"
+  },
+  "premFeat3": {
+    "message": "Каждый пост из Instagram"
+  },
+  "premLimitNote": {
+    "message": "Instagram: первые $1 постов",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/мес.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Оплата раз в год: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Получить Премиум"
+  },
+  "premPricesError": {
+    "message": "Не удалось загрузить цены. Проверьте соединение и попробуйте ещё раз."
+  },
+  "premSoonNote": {
+    "message": "Тарифы появятся скоро. Загляните чуть позже."
+  },
+  "retry": {
+    "message": "Ещё раз"
+  },
+  "memberTitle": {
+    "message": "Премиум активен"
+  },
+  "memberLead": {
+    "message": "Всё открыто. Без ограничений."
+  },
+  "memberManage": {
+    "message": "Управлять тарифом"
+  },
+  "signInAgainTitle": {
+    "message": "Войдите снова"
+  },
+  "signInAgainText": {
+    "message": "Мы не нашли данные вашего аккаунта. Выйдите и войдите снова, чтобы продолжить."
+  },
+  "moreTitle": {
+    "message": "Ещё наши инструменты"
+  },
+  "moreLead": {
+    "message": "Другие расширения, которые могут вам понравиться."
+  }
+}

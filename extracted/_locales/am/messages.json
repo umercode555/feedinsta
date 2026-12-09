@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok ልጥፍ ማደራጃ"
+  },
+  "extShortName": {
+    "message": "Reels ማደራጃ"
+  },
+  "extDesc": {
+    "message": "ማንኛውንም Instagram & TikTok ፊድ በላይክ፣ እይታ፣ አስተያየት ወይም ቀን ደርድር። የልጥፍ ስታቲስቲክስ እይ፣ ቫይራል ይዘት ወዲያው አግኝ። ነፃ።"
+  },
+  "brandSub": {
+    "message": "ፊድ ማደራጃ"
+  },
+  "sectionSort": {
+    "message": "ድርድር"
+  },
+  "sectionModules": {
+    "message": "ሞጁሎች"
+  },
+  "labelMetric": {
+    "message": "ድርድር በ"
+  },
+  "labelDirection": {
+    "message": "ቅደም ተከተል"
+  },
+  "dirDesc": {
+    "message": "ከከፍተኛ ወደ ዝቅተኛ"
+  },
+  "dirAsc": {
+    "message": "ከዝቅተኛ ወደ ከፍተኛ"
+  },
+  "fieldOff": {
+    "message": "ተሰናክሏል"
+  },
+  "fieldViews": {
+    "message": "እይታዎች"
+  },
+  "fieldViewsReels": {
+    "message": "እይታዎች (Reels)"
+  },
+  "fieldLikes": {
+    "message": "ላይኮች"
+  },
+  "fieldComments": {
+    "message": "አስተያየቶች"
+  },
+  "fieldShares": {
+    "message": "ማጋራቶች"
+  },
+  "fieldSaves": {
+    "message": "መቀመጫዎች"
+  },
+  "fieldDate": {
+    "message": "የተለቀቀበት ቀን"
+  },
+  "fieldDuration": {
+    "message": "ቆይታ"
+  },
+  "modInfoTtTitle": {
+    "message": "የቪዲዮ መረጃ ባጆች"
+  },
+  "modInfoTtDesc": {
+    "message": "እይታዎች · ላይኮች · አስተያየቶች"
+  },
+  "modInfoIgTitle": {
+    "message": "የልጥፍ መረጃ ባጆች"
+  },
+  "modInfoIgDesc": {
+    "message": "ላይኮች · አስተያየቶች · እይታዎች"
+  },
+  "modDownloadTitle": {
+    "message": "የማውረጃ አዝራሮች"
+  },
+  "modDownloadTtDesc": {
+    "message": "ቪዲዮ እንደ mp4 አውርድ"
+  },
+  "modDownloadIgDesc": {
+    "message": "Reels / ፎቶዎች አውርድ"
+  },
+  "modToolbarTitle": {
+    "message": "በገጹ ላይ የድርድር አሞሌ"
+  },
+  "modToolbarDesc": {
+    "message": "ከግሪዱ በላይ ያለ የመሣሪያ አሞሌ"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok ፊድ ማደራጃ"
+  },
+  "loginFeat1": {
+    "message": "ፊዶችን በላይክ · እይታ · ቀን ደርድር"
+  },
+  "loginFeat2": {
+    "message": "በእያንዳንዱ ልጥፍ ላይ የስታቲስቲክስ ባጆች"
+  },
+  "loginFeat3": {
+    "message": "Reels እና ቪዲዮዎችን በአንድ ጠቅታ አውርድ"
+  },
+  "loginGoogle": {
+    "message": "በGoogle ቀጥል"
+  },
+  "loginError": {
+    "message": "መግባት አልተሳካም። እባክዎ እንደገና ይሞክሩ።"
+  },
+  "logout": {
+    "message": "ውጣ"
+  },
+  "extEmpty": {
+    "message": "አሁን የሚታይ ኤክስቴንሽን የለም።"
+  },
+  "extError": {
+    "message": "ኤክስቴንሽኖችን መጫን አልተቻለም። ግንኙነትዎን ያረጋግጡ።"
+  },
+  "extView": {
+    "message": "በChrome ይመልከቱ"
+  },
+  "toolbarSort": {
+    "message": "ድርድር:"
+  },
+  "dlVideo": {
+    "message": "ቪዲዮ አውርድ"
+  },
+  "dlGeneric": {
+    "message": "አውርድ"
+  },
+  "dlUnavailable": {
+    "message": "የቪዲዮ አገናኝ አልተገኘም። ገጹን እንደገና ጫኑና ይሞክሩ።"
+  },
+  "toolbarExport": {
+    "message": "CSV ላክ"
+  },
+  "csvNoData": {
+    "message": "እስካሁን የሚላክ ነገር የለም — ልጥፎችን ለመጫን ይሸብልሉ"
+  },
+  "countVideos": {
+    "message": "$1 ቪዲዮ",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 ልጥፍ",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "ወርሃዊ"
+  },
+  "planYearly": {
+    "message": "ዓመታዊ"
+  },
+  "planSave": {
+    "message": "$1% ይቆጥቡ",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "በቅርቡ"
+  },
+  "plansFoot": {
+    "message": "ደህንነቱ የተጠበቀ ክፍያ በአዲስ ትር ይከፈታል።"
+  },
+  "planBadgePremium": {
+    "message": "ፕሪሚየም"
+  },
+  "frxLoadAll": {
+    "message": "ሁሉንም ጫን"
+  },
+  "frxLoadAllTitle": {
+    "message": "ሁሉንም ልጥፎች በራስ-ሰር ጫን"
+  },
+  "frxFilter": {
+    "message": "አሳይ"
+  },
+  "frxFilterAll": {
+    "message": "ሁሉም ልጥፎች"
+  },
+  "frxFilterTop": {
+    "message": "ምርጦች (2×+)"
+  },
+  "frxFilter7": {
+    "message": "ያለፉት 7 ቀናት"
+  },
+  "frxFilter30": {
+    "message": "ያለፉት 30 ቀናት"
+  },
+  "frxFilter90": {
+    "message": "ያለፉት 90 ቀናት"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (ፕሪሚየም)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "ይህ የፕሪሚየም ባህሪ ነው"
+  },
+  "frxPremBody": {
+    "message": "ይህን ባህሪ በፕሪሚየም ይክፈቱ።"
+  },
+  "frxPremLoadAll": {
+    "message": "ሁሉንም ልጥፎች በአንድ ጠቅታ ጫን፣ ከዚያ መገለጫውን ደርድር።"
+  },
+  "frxPremFilter": {
+    "message": "በቀን አጣራ፣ ወይም ምርጦችን ብቻ አሳይ።"
+  },
+  "frxPremIg": {
+    "message": "የመጀመሪያዎቹን $1 ብቻ ሳይሆን ሁሉንም የInstagram ልጥፎች ይደርድሩ።",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "አሁን አይደለም"
+  },
+  "frxPremGo": {
+    "message": "ፕሪሚየም ያግኙ"
+  },
+  "frxPremSignIn": {
+    "message": "በመሣሪያ አሞሌው ላይ የFeedRank አዶን ጠቅ አድርገው መጀመሪያ ይግቡ።"
+  },
+  "frxStop": {
+    "message": "አቁም"
+  },
+  "frxLoading": {
+    "message": "ሁሉንም ልጥፎች በመጫን ላይ…"
+  },
+  "frxCounter": {
+    "message": "$1 ልጥፎች ተጭነዋል · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "ሁሉም ተጭኗል፦ $1 ልጥፎች",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "አሁን ደርድር፣ አጣራ ወይም ላክ።"
+  },
+  "frxTimesTitle": {
+    "message": "$1 የተለመደው ልጥፍዎ",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "ነፃ ቅድመ እይታ፦ የመጀመሪያዎቹ $1 ልጥፎች",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "ሁሉንም ክፈት"
+  },
+  "tabPremium": {
+    "message": "ፕሪሚየም"
+  },
+  "tabMore": {
+    "message": "ተጨማሪ"
+  },
+  "loginPrivacy": {
+    "message": "የTikTok ወይም Instagram የይለፍ ቃልዎን በጭራሽ አንጠይቅም።"
+  },
+  "signOutTitle": {
+    "message": "ከFeedRank ይውጡ?"
+  },
+  "signOutText": {
+    "message": "በማንኛውም ጊዜ እንደገና መግባት ይችላሉ። የድርድር ቅንብሮችዎ በዚህ መሣሪያ ላይ ይቆያሉ።"
+  },
+  "cancel": {
+    "message": "ሰርዝ"
+  },
+  "premStrip": {
+    "message": "ፕሪሚየም · ያለ ገደብ"
+  },
+  "premTitle": {
+    "message": "ሁሉንም ክፈት"
+  },
+  "premLead": {
+    "message": "መገለጫን በአንድ ጠቅታ ጫን፣ በፈለጉት መንገድ አጣራ።"
+  },
+  "premFeat1": {
+    "message": "ሁሉንም ልጥፎች በአንድ ጠቅታ ጫን"
+  },
+  "premFeat2": {
+    "message": "በቀን ወይም በምርጦች አጣራ"
+  },
+  "premFeat3": {
+    "message": "ሁሉም የInstagram ልጥፎች"
+  },
+  "premLimitNote": {
+    "message": "Instagram: የመጀመሪያዎቹ $1 ልጥፎች",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/በወር",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "በዓመት $1 ይከፈላል",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "ፕሪሚየም ያግኙ"
+  },
+  "premPricesError": {
+    "message": "ዋጋዎችን መጫን አልተቻለም። ግንኙነትዎን ይፈትሹና እንደገና ይሞክሩ።"
+  },
+  "premSoonNote": {
+    "message": "ዕቅዶች በቅርቡ ይመጣሉ። ትንሽ ቆይተው ይመልከቱ።"
+  },
+  "retry": {
+    "message": "እንደገና ሞክር"
+  },
+  "memberTitle": {
+    "message": "ፕሪሚየም ንቁ ነው"
+  },
+  "memberLead": {
+    "message": "ሁሉም ክፍት ነው። ያለ ገደብ።"
+  },
+  "memberManage": {
+    "message": "ዕቅድ አስተዳድር"
+  },
+  "signInAgainTitle": {
+    "message": "እባክዎ እንደገና ይግቡ"
+  },
+  "signInAgainText": {
+    "message": "የመለያዎን ዝርዝር አላገኘንም። ለመቀጠል ወጥተው እንደገና ይግቡ።"
+  },
+  "moreTitle": {
+    "message": "ተጨማሪ መሣሪያዎች ከእኛ"
+  },
+  "moreLead": {
+    "message": "ሊወዷቸው የሚችሉ ሌሎች ቅጥያዎች።"
+  }
+}

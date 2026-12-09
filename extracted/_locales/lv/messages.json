@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok ierakstu kārtotājs"
+  },
+  "extShortName": {
+    "message": "Reels kārtotājs"
+  },
+  "extDesc": {
+    "message": "Kārto Instagram un TikTok plūsmu pēc patīk, skatījumiem, komentāriem vai datuma. Atrodi virālos ierakstus. Bez maksas."
+  },
+  "brandSub": {
+    "message": "Plūsmas kārtotājs"
+  },
+  "sectionSort": {
+    "message": "Kārtošana"
+  },
+  "sectionModules": {
+    "message": "Moduļi"
+  },
+  "labelMetric": {
+    "message": "Kārtot pēc"
+  },
+  "labelDirection": {
+    "message": "Secība"
+  },
+  "dirDesc": {
+    "message": "Dilstoši"
+  },
+  "dirAsc": {
+    "message": "Augoši"
+  },
+  "fieldOff": {
+    "message": "Atspējots"
+  },
+  "fieldViews": {
+    "message": "Skatījumi"
+  },
+  "fieldViewsReels": {
+    "message": "Skatījumi (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Patīk"
+  },
+  "fieldComments": {
+    "message": "Komentāri"
+  },
+  "fieldShares": {
+    "message": "Kopīgošanas"
+  },
+  "fieldSaves": {
+    "message": "Saglabājumi"
+  },
+  "fieldDate": {
+    "message": "Augšupielādes datums"
+  },
+  "fieldDuration": {
+    "message": "Ilgums"
+  },
+  "modInfoTtTitle": {
+    "message": "Video info nozīmītes"
+  },
+  "modInfoTtDesc": {
+    "message": "Skatījumi · patīk · komentāri"
+  },
+  "modInfoIgTitle": {
+    "message": "Ierakstu info nozīmītes"
+  },
+  "modInfoIgDesc": {
+    "message": "Patīk · komentāri · skatījumi"
+  },
+  "modDownloadTitle": {
+    "message": "Lejupielādes pogas"
+  },
+  "modDownloadTtDesc": {
+    "message": "Lejupielādēt video kā mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Lejupielādēt Reels / fotoattēlus"
+  },
+  "modToolbarTitle": {
+    "message": "Kārtošanas josla lapā"
+  },
+  "modToolbarDesc": {
+    "message": "Rīkjosla virs režģa"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok plūsmas kārtotājs"
+  },
+  "loginFeat1": {
+    "message": "Kārto plūsmas pēc patīk · skatījumiem · datuma"
+  },
+  "loginFeat2": {
+    "message": "Statistikas nozīmītes uz katra ieraksta"
+  },
+  "loginFeat3": {
+    "message": "Lejupielādē Reels un video ar vienu klikšķi"
+  },
+  "loginGoogle": {
+    "message": "Turpināt ar Google"
+  },
+  "loginError": {
+    "message": "Pierakstīšanās neizdevās. Lūdzu, mēģini vēlreiz."
+  },
+  "logout": {
+    "message": "Izrakstīties"
+  },
+  "extEmpty": {
+    "message": "Pašlaik nav neviena paplašinājuma, ko rādīt."
+  },
+  "extError": {
+    "message": "Neizdevās ielādēt paplašinājumus. Pārbaudi savienojumu."
+  },
+  "extView": {
+    "message": "Skatīt Chrome"
+  },
+  "toolbarSort": {
+    "message": "Kārtot:"
+  },
+  "dlVideo": {
+    "message": "Lejupielādēt video"
+  },
+  "dlGeneric": {
+    "message": "Lejupielādēt"
+  },
+  "dlUnavailable": {
+    "message": "Video saite nav pieejama. Pārlādējiet lapu un mēģiniet vēlreiz."
+  },
+  "toolbarExport": {
+    "message": "Eksportēt CSV"
+  },
+  "csvNoData": {
+    "message": "Vēl nav ko eksportēt — ritiniet, lai ielādētu ierakstus"
+  },
+  "countVideos": {
+    "message": "$1 video",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 ieraksti",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Mēneša"
+  },
+  "planYearly": {
+    "message": "Gada"
+  },
+  "planSave": {
+    "message": "Ietaupiet $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Drīzumā"
+  },
+  "plansFoot": {
+    "message": "Drošā maksājuma lapa atvērsies jaunā cilnē."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Ielādēt visu"
+  },
+  "frxLoadAllTitle": {
+    "message": "Ielādēt visus ierakstus automātiski"
+  },
+  "frxFilter": {
+    "message": "Rādīt"
+  },
+  "frxFilterAll": {
+    "message": "Visi ieraksti"
+  },
+  "frxFilterTop": {
+    "message": "Labākie (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Pēdējās 7 dienas"
+  },
+  "frxFilter30": {
+    "message": "Pēdējās 30 dienas"
+  },
+  "frxFilter90": {
+    "message": "Pēdējās 90 dienas"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Šī ir Premium funkcija"
+  },
+  "frxPremBody": {
+    "message": "Atslēdziet šo funkciju ar Premium."
+  },
+  "frxPremLoadAll": {
+    "message": "Ielādējiet visus ierakstus ar vienu klikšķi un kārtojiet visu profilu."
+  },
+  "frxPremFilter": {
+    "message": "Filtrējiet pēc datuma vai rādiet tikai labākos ierakstus."
+  },
+  "frxPremIg": {
+    "message": "Skatiet un kārtojiet visus Instagram ierakstus, ne tikai pirmos $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Ne tagad"
+  },
+  "frxPremGo": {
+    "message": "Iegūt Premium"
+  },
+  "frxPremSignIn": {
+    "message": "Rīkjoslā noklikšķiniet uz FeedRank ikonas un vispirms pierakstieties."
+  },
+  "frxStop": {
+    "message": "Apturēt"
+  },
+  "frxLoading": {
+    "message": "Ielādē visus ierakstus…"
+  },
+  "frxCounter": {
+    "message": "Ielādēti $1 ieraksti · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Viss ielādēts: $1 ieraksti",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Tagad varat tos kārtot, filtrēt vai eksportēt."
+  },
+  "frxTimesTitle": {
+    "message": "$1 jūsu parastais ieraksts",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Bezmaksas priekšskatījums: pirmie $1 ieraksti",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Atslēgt visu"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Vairāk"
+  },
+  "loginPrivacy": {
+    "message": "Mēs nekad neprasām jūsu TikTok vai Instagram paroli."
+  },
+  "signOutTitle": {
+    "message": "Izrakstīties no FeedRank?"
+  },
+  "signOutText": {
+    "message": "Varat pierakstīties atkal jebkurā laikā. Jūsu kārtošanas iestatījumi paliek šajā ierīcē."
+  },
+  "cancel": {
+    "message": "Atcelt"
+  },
+  "premStrip": {
+    "message": "Premium · Bez limitiem"
+  },
+  "premTitle": {
+    "message": "Atslēdziet visu"
+  },
+  "premLead": {
+    "message": "Ielādējiet visu profilu ar vienu klikšķi un filtrējiet pēc savas gaumes."
+  },
+  "premFeat1": {
+    "message": "Ielādēt visus ierakstus ar vienu klikšķi"
+  },
+  "premFeat2": {
+    "message": "Filtrēt pēc datuma vai labākajiem"
+  },
+  "premFeat3": {
+    "message": "Visi Instagram ieraksti"
+  },
+  "premLimitNote": {
+    "message": "Instagram: pirmie $1 ieraksti",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/mēn.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Rēķins $1 gadā",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Iegūt Premium"
+  },
+  "premPricesError": {
+    "message": "Neizdevās ielādēt cenas. Pārbaudiet savienojumu un mēģiniet vēlreiz."
+  },
+  "premSoonNote": {
+    "message": "Plāni drīz būs pieejami. Atgriezieties pēc brīža."
+  },
+  "retry": {
+    "message": "Vēlreiz"
+  },
+  "memberTitle": {
+    "message": "Premium ir aktīvs"
+  },
+  "memberLead": {
+    "message": "Viss ir atslēgts. Bez ierobežojumiem."
+  },
+  "memberManage": {
+    "message": "Pārvaldīt plānu"
+  },
+  "signInAgainTitle": {
+    "message": "Pierakstieties vēlreiz"
+  },
+  "signInAgainText": {
+    "message": "Mēs neatradām jūsu konta datus. Izrakstieties un pierakstieties vēlreiz, lai turpinātu."
+  },
+  "moreTitle": {
+    "message": "Vairāk rīku no mums"
+  },
+  "moreLead": {
+    "message": "Citi paplašinājumi, kas jums varētu patikt."
+  }
+}

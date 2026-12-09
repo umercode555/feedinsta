@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok 帖子排序工具"
+  },
+  "extShortName": {
+    "message": "Reels 排序"
+  },
+  "extDesc": {
+    "message": "按点赞·播放·评论·分享或日期排序 Instagram 和 TikTok 信息流，每条帖子一眼看清数据，快速找到爆款热门视频。免费·免注册。"
+  },
+  "brandSub": {
+    "message": "信息流排序"
+  },
+  "sectionSort": {
+    "message": "排序"
+  },
+  "sectionModules": {
+    "message": "模块"
+  },
+  "labelMetric": {
+    "message": "排序依据"
+  },
+  "labelDirection": {
+    "message": "顺序"
+  },
+  "dirDesc": {
+    "message": "降序"
+  },
+  "dirAsc": {
+    "message": "升序"
+  },
+  "fieldOff": {
+    "message": "已禁用"
+  },
+  "fieldViews": {
+    "message": "播放量"
+  },
+  "fieldViewsReels": {
+    "message": "播放量（Reels）"
+  },
+  "fieldLikes": {
+    "message": "点赞数"
+  },
+  "fieldComments": {
+    "message": "评论数"
+  },
+  "fieldShares": {
+    "message": "分享数"
+  },
+  "fieldSaves": {
+    "message": "收藏数"
+  },
+  "fieldDate": {
+    "message": "上传日期"
+  },
+  "fieldDuration": {
+    "message": "时长"
+  },
+  "modInfoTtTitle": {
+    "message": "视频数据标签"
+  },
+  "modInfoTtDesc": {
+    "message": "播放·点赞·评论"
+  },
+  "modInfoIgTitle": {
+    "message": "帖子数据标签"
+  },
+  "modInfoIgDesc": {
+    "message": "点赞·评论·播放"
+  },
+  "modDownloadTitle": {
+    "message": "下载按钮"
+  },
+  "modDownloadTtDesc": {
+    "message": "将视频下载为 mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "下载 Reels / 照片"
+  },
+  "modToolbarTitle": {
+    "message": "页内排序栏"
+  },
+  "modToolbarDesc": {
+    "message": "网格上方的工具栏"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok 信息流排序工具"
+  },
+  "loginFeat1": {
+    "message": "按点赞·播放·日期排序信息流"
+  },
+  "loginFeat2": {
+    "message": "每条帖子都显示数据标签"
+  },
+  "loginFeat3": {
+    "message": "一键下载 Reels 和视频"
+  },
+  "loginGoogle": {
+    "message": "使用 Google 继续"
+  },
+  "loginError": {
+    "message": "登录失败，请重试。"
+  },
+  "logout": {
+    "message": "退出登录"
+  },
+  "extEmpty": {
+    "message": "暂时没有可显示的扩展。"
+  },
+  "extError": {
+    "message": "无法加载扩展，请检查你的网络连接。"
+  },
+  "extView": {
+    "message": "在 Chrome 中查看"
+  },
+  "toolbarSort": {
+    "message": "排序："
+  },
+  "dlVideo": {
+    "message": "下载视频"
+  },
+  "dlGeneric": {
+    "message": "下载"
+  },
+  "dlUnavailable": {
+    "message": "无法获取视频链接。请重新加载页面后再试。"
+  },
+  "toolbarExport": {
+    "message": "导出 CSV"
+  },
+  "csvNoData": {
+    "message": "暂时没有可导出的内容 — 滚动以加载帖子"
+  },
+  "countVideos": {
+    "message": "$1 个视频",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 条帖子",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "按月"
+  },
+  "planYearly": {
+    "message": "按年"
+  },
+  "planSave": {
+    "message": "省 $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "即将推出"
+  },
+  "plansFoot": {
+    "message": "安全结账将在新标签页中打开。"
+  },
+  "planBadgePremium": {
+    "message": "高级版"
+  },
+  "frxLoadAll": {
+    "message": "全部加载"
+  },
+  "frxLoadAllTitle": {
+    "message": "自动加载每一条帖子"
+  },
+  "frxFilter": {
+    "message": "显示"
+  },
+  "frxFilterAll": {
+    "message": "全部帖子"
+  },
+  "frxFilterTop": {
+    "message": "表现最佳（2倍以上）"
+  },
+  "frxFilter7": {
+    "message": "最近 7 天"
+  },
+  "frxFilter30": {
+    "message": "最近 30 天"
+  },
+  "frxFilter90": {
+    "message": "最近 90 天"
+  },
+  "frxPremiumOpt": {
+    "message": "$1（高级版）",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "这是高级版功能"
+  },
+  "frxPremBody": {
+    "message": "升级高级版即可解锁此功能。"
+  },
+  "frxPremLoadAll": {
+    "message": "一键加载每一条帖子，再对整个主页排序。"
+  },
+  "frxPremFilter": {
+    "message": "按日期筛选，或只显示你的热门帖子。"
+  },
+  "frxPremIg": {
+    "message": "查看并排序 Instagram 的全部帖子，不止前 $1 条。",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "暂不"
+  },
+  "frxPremGo": {
+    "message": "获取高级版"
+  },
+  "frxPremSignIn": {
+    "message": "请先点击工具栏中的 FeedRank 图标并登录。"
+  },
+  "frxStop": {
+    "message": "停止"
+  },
+  "frxLoading": {
+    "message": "正在加载全部帖子…"
+  },
+  "frxCounter": {
+    "message": "已加载 $1 条帖子 · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "全部加载完成：$1 条帖子",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "现在可以排序、筛选或导出了。"
+  },
+  "frxTimesTitle": {
+    "message": "是平时帖子的 $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "免费预览：前 $1 条帖子",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "全部解锁"
+  },
+  "tabPremium": {
+    "message": "高级版"
+  },
+  "tabMore": {
+    "message": "更多"
+  },
+  "loginPrivacy": {
+    "message": "我们绝不会索要你的 TikTok 或 Instagram 密码。"
+  },
+  "signOutTitle": {
+    "message": "要退出 FeedRank 吗？"
+  },
+  "signOutText": {
+    "message": "你随时可以再次登录。排序设置会保留在这台设备上。"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "premStrip": {
+    "message": "高级版 · 无限制"
+  },
+  "premTitle": {
+    "message": "解锁全部功能"
+  },
+  "premLead": {
+    "message": "一键加载整个主页，按你的方式筛选。"
+  },
+  "premFeat1": {
+    "message": "一键加载全部帖子"
+  },
+  "premFeat2": {
+    "message": "按日期或热门帖子筛选"
+  },
+  "premFeat3": {
+    "message": "Instagram 全部帖子"
+  },
+  "premLimitNote": {
+    "message": "Instagram：前 $1 条帖子",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/月",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "按年计费 $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "获取高级版"
+  },
+  "premPricesError": {
+    "message": "无法加载价格。请检查网络后重试。"
+  },
+  "premSoonNote": {
+    "message": "套餐即将推出，请稍后再来。"
+  },
+  "retry": {
+    "message": "重试"
+  },
+  "memberTitle": {
+    "message": "高级版已开通"
+  },
+  "memberLead": {
+    "message": "全部功能已解锁，没有限制。"
+  },
+  "memberManage": {
+    "message": "管理方案"
+  },
+  "signInAgainTitle": {
+    "message": "请重新登录"
+  },
+  "signInAgainText": {
+    "message": "找不到你的账号信息。请退出登录后重新登录。"
+  },
+  "moreTitle": {
+    "message": "我们的更多工具"
+  },
+  "moreLead": {
+    "message": "你可能会喜欢的其他扩展。"
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok مرتب‌کننده پست‌ها"
+  },
+  "extShortName": {
+    "message": "مرتب‌کننده Reels"
+  },
+  "extDesc": {
+    "message": "فید Instagram و TikTok را بر اساس لایک، بازدید، نظر یا تاریخ مرتب کنید. آمار هر پست را ببینید و محتوای وایرل را رایگان بیابید."
+  },
+  "brandSub": {
+    "message": "مرتب‌کننده فید"
+  },
+  "sectionSort": {
+    "message": "مرتب‌سازی"
+  },
+  "sectionModules": {
+    "message": "ماژول‌ها"
+  },
+  "labelMetric": {
+    "message": "مرتب‌سازی بر اساس"
+  },
+  "labelDirection": {
+    "message": "ترتیب"
+  },
+  "dirDesc": {
+    "message": "نزولی"
+  },
+  "dirAsc": {
+    "message": "صعودی"
+  },
+  "fieldOff": {
+    "message": "غیرفعال"
+  },
+  "fieldViews": {
+    "message": "بازدیدها"
+  },
+  "fieldViewsReels": {
+    "message": "بازدیدها (Reels)"
+  },
+  "fieldLikes": {
+    "message": "لایک‌ها"
+  },
+  "fieldComments": {
+    "message": "نظرها"
+  },
+  "fieldShares": {
+    "message": "هم‌رسانی‌ها"
+  },
+  "fieldSaves": {
+    "message": "ذخیره‌ها"
+  },
+  "fieldDate": {
+    "message": "تاریخ بارگذاری"
+  },
+  "fieldDuration": {
+    "message": "مدت زمان"
+  },
+  "modInfoTtTitle": {
+    "message": "نشان‌های اطلاعات ویدیو"
+  },
+  "modInfoTtDesc": {
+    "message": "بازدیدها · لایک‌ها · نظرها"
+  },
+  "modInfoIgTitle": {
+    "message": "نشان‌های اطلاعات پست"
+  },
+  "modInfoIgDesc": {
+    "message": "لایک‌ها · نظرها · بازدیدها"
+  },
+  "modDownloadTitle": {
+    "message": "دکمه‌های دانلود"
+  },
+  "modDownloadTtDesc": {
+    "message": "دانلود ویدیو به‌صورت mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "دانلود Reels / عکس‌ها"
+  },
+  "modToolbarTitle": {
+    "message": "نوار مرتب‌سازی روی صفحه"
+  },
+  "modToolbarDesc": {
+    "message": "نوار ابزار بالای شبکه"
+  },
+  "loginTagline": {
+    "message": "مرتب‌کننده فید Instagram و TikTok"
+  },
+  "loginFeat1": {
+    "message": "مرتب‌سازی فید بر اساس لایک · بازدید · تاریخ"
+  },
+  "loginFeat2": {
+    "message": "نشان‌های آماری روی هر پست"
+  },
+  "loginFeat3": {
+    "message": "دانلود Reels و ویدیوها با یک کلیک"
+  },
+  "loginGoogle": {
+    "message": "ادامه با Google"
+  },
+  "loginError": {
+    "message": "ورود ناموفق بود. لطفاً دوباره تلاش کنید."
+  },
+  "logout": {
+    "message": "خروج"
+  },
+  "extEmpty": {
+    "message": "در حال حاضر افزونه‌ای برای نمایش وجود ندارد."
+  },
+  "extError": {
+    "message": "بارگذاری افزونه‌ها ممکن نشد. اتصال خود را بررسی کنید."
+  },
+  "extView": {
+    "message": "مشاهده در Chrome"
+  },
+  "toolbarSort": {
+    "message": "مرتب‌سازی:"
+  },
+  "dlVideo": {
+    "message": "دانلود ویدیو"
+  },
+  "dlGeneric": {
+    "message": "دانلود"
+  },
+  "dlUnavailable": {
+    "message": "پیوند ویدیو در دسترس نیست. صفحه را دوباره بارگذاری کنید و دوباره تلاش کنید."
+  },
+  "toolbarExport": {
+    "message": "خروجی CSV"
+  },
+  "csvNoData": {
+    "message": "هنوز چیزی برای خروجی گرفتن نیست — برای بارگذاری پست‌ها اسکرول کنید"
+  },
+  "countVideos": {
+    "message": "$1 ویدیو",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 پست",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "ماهانه"
+  },
+  "planYearly": {
+    "message": "سالانه"
+  },
+  "planSave": {
+    "message": "$1% صرفه‌جویی",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "به‌زودی"
+  },
+  "plansFoot": {
+    "message": "پرداخت امن در زبانه جدید باز می‌شود."
+  },
+  "planBadgePremium": {
+    "message": "پریمیوم"
+  },
+  "frxLoadAll": {
+    "message": "بارگذاری همه"
+  },
+  "frxLoadAllTitle": {
+    "message": "بارگذاری خودکار همه پست‌ها"
+  },
+  "frxFilter": {
+    "message": "نمایش"
+  },
+  "frxFilterAll": {
+    "message": "همه پست‌ها"
+  },
+  "frxFilterTop": {
+    "message": "بهترین‌ها (2×+)"
+  },
+  "frxFilter7": {
+    "message": "7 روز اخیر"
+  },
+  "frxFilter30": {
+    "message": "30 روز اخیر"
+  },
+  "frxFilter90": {
+    "message": "90 روز اخیر"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (پریمیوم)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "این یک ویژگی پریمیوم است"
+  },
+  "frxPremBody": {
+    "message": "این ویژگی را با پریمیوم باز کنید."
+  },
+  "frxPremLoadAll": {
+    "message": "همه پست‌ها را با یک کلیک بارگذاری کنید و تمام پروفایل را مرتب کنید."
+  },
+  "frxPremFilter": {
+    "message": "به اساس تاریخ فیلتر کنید یا تنها بهترین‌ها را ببینید."
+  },
+  "frxPremIg": {
+    "message": "همه پست‌های Instagram را ببینید و مرتب کنید، نه تنها $1 پست اول.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "فعلاً نه"
+  },
+  "frxPremGo": {
+    "message": "دریافت پریمیوم"
+  },
+  "frxPremSignIn": {
+    "message": "روی آیکن FeedRank در نوار ابزار کلیک کنید و اول وارد شوید."
+  },
+  "frxStop": {
+    "message": "توقف"
+  },
+  "frxLoading": {
+    "message": "در حال بارگذاری همه پست‌ها…"
+  },
+  "frxCounter": {
+    "message": "$1 پست بارگذاری شد · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "همه بارگذاری شد: $1 پست",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "حالا مرتب کنید، فیلتر کنید یا خروجی بگیرید."
+  },
+  "frxTimesTitle": {
+    "message": "$1 پست معمولی شما",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "پیش‌نمایش رایگان: $1 پست اول",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "باز کردن همه"
+  },
+  "tabPremium": {
+    "message": "پریمیوم"
+  },
+  "tabMore": {
+    "message": "بیشتر"
+  },
+  "loginPrivacy": {
+    "message": "ما هرگز رمز عبور TikTok یا Instagram شما را نمی‌خواهیم."
+  },
+  "signOutTitle": {
+    "message": "از FeedRank خارج شوید؟"
+  },
+  "signOutText": {
+    "message": "هر وقت بخواهید دوباره وارد شده می‌توانید. تنظیمات مرتب‌سازی در همین دستگاه می‌ماند."
+  },
+  "cancel": {
+    "message": "لغو"
+  },
+  "premStrip": {
+    "message": "پریمیوم · بدون محدودیت"
+  },
+  "premTitle": {
+    "message": "همه چیز را باز کنید"
+  },
+  "premLead": {
+    "message": "تمام پروفایل را با یک کلیک بارگذاری کنید و به دلخواه خود فیلتر کنید."
+  },
+  "premFeat1": {
+    "message": "بارگذاری همه پست‌ها با یک کلیک"
+  },
+  "premFeat2": {
+    "message": "فیلتر به اساس تاریخ یا بهترین‌ها"
+  },
+  "premFeat3": {
+    "message": "همه پست‌های Instagram"
+  },
+  "premLimitNote": {
+    "message": "Instagram: $1 پست اول",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/ماه",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "سالانه $1 حساب می‌شود",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "دریافت پریمیوم"
+  },
+  "premPricesError": {
+    "message": "قیمت‌ها بارگذاری نشد. انترنت خود را بررسی کرده دوباره بکوشید."
+  },
+  "premSoonNote": {
+    "message": "بسته‌ها به زودی می‌آید. کمی بعد سر بزنید."
+  },
+  "retry": {
+    "message": "دوباره بکوشید"
+  },
+  "memberTitle": {
+    "message": "پریمیوم فعال است"
+  },
+  "memberLead": {
+    "message": "همه چیز باز است. بدون محدودیت."
+  },
+  "memberManage": {
+    "message": "مدیریت بسته"
+  },
+  "signInAgainTitle": {
+    "message": "لطفاً دوباره وارد شوید"
+  },
+  "signInAgainText": {
+    "message": "معلومات حساب شما پیدا نشد. برای ادامه، خارج شده دوباره وارد شوید."
+  },
+  "moreTitle": {
+    "message": "ابزارهای بیشتر از ما"
+  },
+  "moreLead": {
+    "message": "افزونه‌های دیگر که شاید خوشتان بیاید."
+  }
+}

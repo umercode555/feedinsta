@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Bejegyzés Rendező"
+  },
+  "extShortName": {
+    "message": "Reels Rendező"
+  },
+  "extDesc": {
+    "message": "Rendezd az Instagram és TikTok feedet lájk, megtekintés vagy dátum szerint. Találd meg a vírusos tartalmat. Ingyenes."
+  },
+  "brandSub": {
+    "message": "Feed Rendező"
+  },
+  "sectionSort": {
+    "message": "Rendezés"
+  },
+  "sectionModules": {
+    "message": "Modulok"
+  },
+  "labelMetric": {
+    "message": "Rendezés szerint"
+  },
+  "labelDirection": {
+    "message": "Sorrend"
+  },
+  "dirDesc": {
+    "message": "Csökkenő"
+  },
+  "dirAsc": {
+    "message": "Növekvő"
+  },
+  "fieldOff": {
+    "message": "Letiltva"
+  },
+  "fieldViews": {
+    "message": "Megtekintések"
+  },
+  "fieldViewsReels": {
+    "message": "Megtekintések (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Lájkok"
+  },
+  "fieldComments": {
+    "message": "Kommentek"
+  },
+  "fieldShares": {
+    "message": "Megosztások"
+  },
+  "fieldSaves": {
+    "message": "Mentések"
+  },
+  "fieldDate": {
+    "message": "Feltöltés dátuma"
+  },
+  "fieldDuration": {
+    "message": "Hossz"
+  },
+  "modInfoTtTitle": {
+    "message": "Videó infó jelvények"
+  },
+  "modInfoTtDesc": {
+    "message": "Megtekintések · lájkok · kommentek"
+  },
+  "modInfoIgTitle": {
+    "message": "Bejegyzés infó jelvények"
+  },
+  "modInfoIgDesc": {
+    "message": "Lájkok · kommentek · megtekintések"
+  },
+  "modDownloadTitle": {
+    "message": "Letöltés gombok"
+  },
+  "modDownloadTtDesc": {
+    "message": "Videó letöltése mp4 formátumban"
+  },
+  "modDownloadIgDesc": {
+    "message": "Reels / fotók letöltése"
+  },
+  "modToolbarTitle": {
+    "message": "Oldalon belüli rendezősáv"
+  },
+  "modToolbarDesc": {
+    "message": "Eszköztár a rács felett"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok Feed Rendező"
+  },
+  "loginFeat1": {
+    "message": "Feed rendezése lájk · megtekintés · dátum szerint"
+  },
+  "loginFeat2": {
+    "message": "Statisztika jelvények minden bejegyzésen"
+  },
+  "loginFeat3": {
+    "message": "Reels és videók letöltése egy kattintással"
+  },
+  "loginGoogle": {
+    "message": "Folytatás Google-fiókkal"
+  },
+  "loginError": {
+    "message": "A bejelentkezés sikertelen. Kérjük, próbáld újra."
+  },
+  "logout": {
+    "message": "Kijelentkezés"
+  },
+  "extEmpty": {
+    "message": "Jelenleg nincs megjeleníthető bővítmény."
+  },
+  "extError": {
+    "message": "A bővítmények betöltése sikertelen. Ellenőrizd a kapcsolatot."
+  },
+  "extView": {
+    "message": "Megtekintés a Chrome-ban"
+  },
+  "toolbarSort": {
+    "message": "Rendezés:"
+  },
+  "dlVideo": {
+    "message": "Videó letöltése"
+  },
+  "dlGeneric": {
+    "message": "Letöltés"
+  },
+  "dlUnavailable": {
+    "message": "A videó hivatkozása nem érhető el. Töltse újra az oldalt, és próbálja meg újra."
+  },
+  "toolbarExport": {
+    "message": "CSV exportálása"
+  },
+  "csvNoData": {
+    "message": "Még nincs mit exportálni – görgess a bejegyzések betöltéséhez"
+  },
+  "countVideos": {
+    "message": "$1 videó",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 bejegyzés",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Havi"
+  },
+  "planYearly": {
+    "message": "Éves"
+  },
+  "planSave": {
+    "message": "$1% megtakarítás",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Hamarosan"
+  },
+  "plansFoot": {
+    "message": "A biztonságos fizetés új lapon nyílik meg."
+  },
+  "planBadgePremium": {
+    "message": "Prémium"
+  },
+  "frxLoadAll": {
+    "message": "Összes betöltése"
+  },
+  "frxLoadAllTitle": {
+    "message": "Minden bejegyzés automatikus betöltése"
+  },
+  "frxFilter": {
+    "message": "Mutat"
+  },
+  "frxFilterAll": {
+    "message": "Összes bejegyzés"
+  },
+  "frxFilterTop": {
+    "message": "Legjobbak (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Elmúlt 7 nap"
+  },
+  "frxFilter30": {
+    "message": "Elmúlt 30 nap"
+  },
+  "frxFilter90": {
+    "message": "Elmúlt 90 nap"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Prémium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Ez egy Prémium funkció"
+  },
+  "frxPremBody": {
+    "message": "Old fel ezt a funkciót a Prémiummal."
+  },
+  "frxPremLoadAll": {
+    "message": "Tölts be minden bejegyzést egy kattintással, majd rendezd az egész profilt."
+  },
+  "frxPremFilter": {
+    "message": "Szűrj dátum szerint, vagy mutasd csak a legjobb bejegyzéseidet."
+  },
+  "frxPremIg": {
+    "message": "Nézd és rendezd az összes Instagram-bejegyzést, nem csak az első $1 bejegyzést.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Most nem"
+  },
+  "frxPremGo": {
+    "message": "Prémium megszerzése"
+  },
+  "frxPremSignIn": {
+    "message": "Kattints a FeedRank ikonra az eszköztáron, és előbb jelentkezz be."
+  },
+  "frxStop": {
+    "message": "Stop"
+  },
+  "frxLoading": {
+    "message": "Összes bejegyzés betöltése…"
+  },
+  "frxCounter": {
+    "message": "$1 bejegyzés betöltve · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Minden betöltve: $1 bejegyzés",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Most rendezheted, szűrheted vagy exportálhatod őket."
+  },
+  "frxTimesTitle": {
+    "message": "Tipikus bejegyzésed: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Ingyenes előnézet: az első $1 bejegyzés",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Összes feloldása"
+  },
+  "tabPremium": {
+    "message": "Prémium"
+  },
+  "tabMore": {
+    "message": "Továbbiak"
+  },
+  "loginPrivacy": {
+    "message": "Soha nem kérjük el a TikTok vagy Instagram jelszavadat."
+  },
+  "signOutTitle": {
+    "message": "Kijelentkezés a FeedRank-ből?"
+  },
+  "signOutText": {
+    "message": "Bármikor újra bejelentkezhetsz. A rendezési beállításaid ezen az eszközön maradnak."
+  },
+  "cancel": {
+    "message": "Mégse"
+  },
+  "premStrip": {
+    "message": "Prémium · Korlátok nélkül"
+  },
+  "premTitle": {
+    "message": "Old fel mindent"
+  },
+  "premLead": {
+    "message": "Tölts be egy teljes profilt egy kattintással, és szűrd ízlésed szerint."
+  },
+  "premFeat1": {
+    "message": "Minden bejegyzés betöltése egy kattintással"
+  },
+  "premFeat2": {
+    "message": "Szűrés dátum vagy a legjobbak szerint"
+  },
+  "premFeat3": {
+    "message": "Minden Instagram-bejegyzés"
+  },
+  "premLimitNote": {
+    "message": "Instagram: az első $1 bejegyzés",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/hó",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Éves számlázás: $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Prémium megszerzése"
+  },
+  "premPricesError": {
+    "message": "Az árakat nem sikerült betölteni. Ellenőrizd a kapcsolatot, és próbáld újra."
+  },
+  "premSoonNote": {
+    "message": "A csomagok hamarosan érkeznek. Nézz vissza kicsit később."
+  },
+  "retry": {
+    "message": "Újra"
+  },
+  "memberTitle": {
+    "message": "A Prémium aktív"
+  },
+  "memberLead": {
+    "message": "Minden fel van oldva. Korlátok nélkül."
+  },
+  "memberManage": {
+    "message": "Csomag kezelése"
+  },
+  "signInAgainTitle": {
+    "message": "Jelentkezz be újra"
+  },
+  "signInAgainText": {
+    "message": "Nem találtuk a fiókod adatait. A folytatáshoz jelentkezz ki, majd be újra."
+  },
+  "moreTitle": {
+    "message": "További eszközeink"
+  },
+  "moreLead": {
+    "message": "Más bővítmények, amelyek tetszhetnek."
+  }
+}

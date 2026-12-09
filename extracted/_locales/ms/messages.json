@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Penyusun Post & Reels"
+  },
+  "extShortName": {
+    "message": "Penyusun Reels"
+  },
+  "extDesc": {
+    "message": "Susun feed Instagram & TikTok ikut suka, tontonan, komen atau tarikh. Cari kandungan viral. Percuma, tanpa daftar."
+  },
+  "brandSub": {
+    "message": "Penyusun Feed"
+  },
+  "sectionSort": {
+    "message": "Penyusunan"
+  },
+  "sectionModules": {
+    "message": "Modul"
+  },
+  "labelMetric": {
+    "message": "Susun ikut"
+  },
+  "labelDirection": {
+    "message": "Susunan"
+  },
+  "dirDesc": {
+    "message": "Menurun"
+  },
+  "dirAsc": {
+    "message": "Menaik"
+  },
+  "fieldOff": {
+    "message": "Dinyahaktifkan"
+  },
+  "fieldViews": {
+    "message": "Tontonan"
+  },
+  "fieldViewsReels": {
+    "message": "Tontonan (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Suka"
+  },
+  "fieldComments": {
+    "message": "Komen"
+  },
+  "fieldShares": {
+    "message": "Kongsi"
+  },
+  "fieldSaves": {
+    "message": "Simpan"
+  },
+  "fieldDate": {
+    "message": "Tarikh muat naik"
+  },
+  "fieldDuration": {
+    "message": "Tempoh"
+  },
+  "modInfoTtTitle": {
+    "message": "Lencana info video"
+  },
+  "modInfoTtDesc": {
+    "message": "Tontonan · suka · komen"
+  },
+  "modInfoIgTitle": {
+    "message": "Lencana info post"
+  },
+  "modInfoIgDesc": {
+    "message": "Suka · komen · tontonan"
+  },
+  "modDownloadTitle": {
+    "message": "Butang muat turun"
+  },
+  "modDownloadTtDesc": {
+    "message": "Muat turun video sebagai mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Muat turun Reels / foto"
+  },
+  "modToolbarTitle": {
+    "message": "Bar susun pada halaman"
+  },
+  "modToolbarDesc": {
+    "message": "Bar alat di atas grid"
+  },
+  "loginTagline": {
+    "message": "Penyusun Feed Instagram & TikTok"
+  },
+  "loginFeat1": {
+    "message": "Susun feed ikut suka · tontonan · tarikh"
+  },
+  "loginFeat2": {
+    "message": "Lencana statistik pada setiap post"
+  },
+  "loginFeat3": {
+    "message": "Muat turun Reels & video dengan satu klik"
+  },
+  "loginGoogle": {
+    "message": "Teruskan dengan Google"
+  },
+  "loginError": {
+    "message": "Log masuk gagal. Sila cuba lagi."
+  },
+  "logout": {
+    "message": "Log keluar"
+  },
+  "extEmpty": {
+    "message": "Tiada sambungan untuk dipaparkan sekarang."
+  },
+  "extError": {
+    "message": "Tidak dapat memuatkan sambungan. Semak sambungan anda."
+  },
+  "extView": {
+    "message": "Lihat dalam Chrome"
+  },
+  "toolbarSort": {
+    "message": "Susun:"
+  },
+  "dlVideo": {
+    "message": "Muat turun video"
+  },
+  "dlGeneric": {
+    "message": "Muat turun"
+  },
+  "dlUnavailable": {
+    "message": "Pautan video tidak tersedia. Muat semula halaman dan cuba lagi."
+  },
+  "toolbarExport": {
+    "message": "Eksport CSV"
+  },
+  "csvNoData": {
+    "message": "Belum ada apa-apa untuk dieksport — tatal untuk memuatkan siaran"
+  },
+  "countVideos": {
+    "message": "$1 video",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 siaran",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Bulanan"
+  },
+  "planYearly": {
+    "message": "Tahunan"
+  },
+  "planSave": {
+    "message": "Jimat $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Tidak lama lagi"
+  },
+  "plansFoot": {
+    "message": "Pembayaran selamat dibuka dalam tab baharu."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Muatkan semua"
+  },
+  "frxLoadAllTitle": {
+    "message": "Muatkan setiap siaran secara automatik"
+  },
+  "frxFilter": {
+    "message": "Papar"
+  },
+  "frxFilterAll": {
+    "message": "Semua siaran"
+  },
+  "frxFilterTop": {
+    "message": "Terbaik (2×+)"
+  },
+  "frxFilter7": {
+    "message": "7 hari lepas"
+  },
+  "frxFilter30": {
+    "message": "30 hari lepas"
+  },
+  "frxFilter90": {
+    "message": "90 hari lepas"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "Ini ciri Premium"
+  },
+  "frxPremBody": {
+    "message": "Buka ciri ini dengan Premium."
+  },
+  "frxPremLoadAll": {
+    "message": "Muatkan setiap siaran dengan satu klik, kemudian susun seluruh profil."
+  },
+  "frxPremFilter": {
+    "message": "Tapis ikut tarikh, atau papar siaran terbaik anda sahaja."
+  },
+  "frxPremIg": {
+    "message": "Lihat dan susun setiap siaran Instagram, bukan hanya $1 yang pertama.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Nanti dulu"
+  },
+  "frxPremGo": {
+    "message": "Dapatkan Premium"
+  },
+  "frxPremSignIn": {
+    "message": "Klik ikon FeedRank pada bar alat dan log masuk dahulu."
+  },
+  "frxStop": {
+    "message": "Henti"
+  },
+  "frxLoading": {
+    "message": "Memuatkan semua siaran…"
+  },
+  "frxCounter": {
+    "message": "$1 siaran dimuatkan · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "Semua dimuatkan: $1 siaran",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Kini susun, tapis atau eksport."
+  },
+  "frxTimesTitle": {
+    "message": "$1 daripada siaran biasa anda",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Pratonton percuma: $1 siaran pertama",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Buka semua"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "Lagi"
+  },
+  "loginPrivacy": {
+    "message": "Kami tidak sekali-kali meminta kata laluan TikTok atau Instagram anda."
+  },
+  "signOutTitle": {
+    "message": "Log keluar daripada FeedRank?"
+  },
+  "signOutText": {
+    "message": "Anda boleh log masuk semula bila-bila masa. Tetapan susunan kekal pada peranti ini."
+  },
+  "cancel": {
+    "message": "Batal"
+  },
+  "premStrip": {
+    "message": "Premium · Tiada had"
+  },
+  "premTitle": {
+    "message": "Buka semuanya"
+  },
+  "premLead": {
+    "message": "Muatkan seluruh profil dengan satu klik dan tapis ikut cara anda."
+  },
+  "premFeat1": {
+    "message": "Muatkan semua siaran dengan satu klik"
+  },
+  "premFeat2": {
+    "message": "Tapis ikut tarikh atau yang terbaik"
+  },
+  "premFeat3": {
+    "message": "Setiap siaran Instagram"
+  },
+  "premLimitNote": {
+    "message": "Instagram: $1 siaran pertama",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/bln",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Dibil $1 setahun",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Dapatkan Premium"
+  },
+  "premPricesError": {
+    "message": "Harga tidak dapat dimuatkan. Semak sambungan dan cuba lagi."
+  },
+  "premSoonNote": {
+    "message": "Pelan akan datang tidak lama lagi. Semak semula nanti."
+  },
+  "retry": {
+    "message": "Cuba lagi"
+  },
+  "memberTitle": {
+    "message": "Premium aktif"
+  },
+  "memberLead": {
+    "message": "Semuanya dibuka. Tiada had."
+  },
+  "memberManage": {
+    "message": "Urus pelan"
+  },
+  "signInAgainTitle": {
+    "message": "Sila log masuk semula"
+  },
+  "signInAgainText": {
+    "message": "Kami tidak jumpa butiran akaun anda. Log keluar dan log masuk semula untuk teruskan."
+  },
+  "moreTitle": {
+    "message": "Lebih banyak alat daripada kami"
+  },
+  "moreLead": {
+    "message": "Sambungan lain yang mungkin anda suka."
+  }
+}

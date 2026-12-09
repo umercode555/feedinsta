@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok ഫീഡ് സോർട്ടർ"
+  },
+  "extShortName": {
+    "message": "Reels സോർട്ടർ"
+  },
+  "extDesc": {
+    "message": "Instagram & TikTok ഫീഡ് ലൈക്ക്, വ്യൂസ്, കമന്റ് അല്ലെങ്കിൽ തീയതി പ്രകാരം സോർട്ട് ചെയ്യൂ. വൈറൽ പോസ്റ്റുകൾ കണ്ടെത്തൂ. സൗജന്യം."
+  },
+  "brandSub": {
+    "message": "ഫീഡ് സോർട്ടർ"
+  },
+  "sectionSort": {
+    "message": "സോർട്ടിംഗ്"
+  },
+  "sectionModules": {
+    "message": "മൊഡ്യൂളുകൾ"
+  },
+  "labelMetric": {
+    "message": "സോർട്ട് ചെയ്യുക"
+  },
+  "labelDirection": {
+    "message": "ക്രമം"
+  },
+  "dirDesc": {
+    "message": "അവരോഹണം"
+  },
+  "dirAsc": {
+    "message": "ആരോഹണം"
+  },
+  "fieldOff": {
+    "message": "നിർജ്ജീവം"
+  },
+  "fieldViews": {
+    "message": "വ്യൂസ്"
+  },
+  "fieldViewsReels": {
+    "message": "വ്യൂസ് (Reels)"
+  },
+  "fieldLikes": {
+    "message": "ലൈക്കുകൾ"
+  },
+  "fieldComments": {
+    "message": "കമന്റുകൾ"
+  },
+  "fieldShares": {
+    "message": "ഷെയറുകൾ"
+  },
+  "fieldSaves": {
+    "message": "സേവുകൾ"
+  },
+  "fieldDate": {
+    "message": "അപ്‌ലോഡ് തീയതി"
+  },
+  "fieldDuration": {
+    "message": "ദൈർഘ്യം"
+  },
+  "modInfoTtTitle": {
+    "message": "വീഡിയോ വിവര ബാഡ്ജുകൾ"
+  },
+  "modInfoTtDesc": {
+    "message": "വ്യൂസ് · ലൈക്കുകൾ · കമന്റുകൾ"
+  },
+  "modInfoIgTitle": {
+    "message": "പോസ്റ്റ് വിവര ബാഡ്ജുകൾ"
+  },
+  "modInfoIgDesc": {
+    "message": "ലൈക്കുകൾ · കമന്റുകൾ · വ്യൂസ്"
+  },
+  "modDownloadTitle": {
+    "message": "ഡൗൺലോഡ് ബട്ടണുകൾ"
+  },
+  "modDownloadTtDesc": {
+    "message": "വീഡിയോ mp4 ആയി ഡൗൺലോഡ് ചെയ്യൂ"
+  },
+  "modDownloadIgDesc": {
+    "message": "Reels / ഫോട്ടോകൾ ഡൗൺലോഡ് ചെയ്യൂ"
+  },
+  "modToolbarTitle": {
+    "message": "പേജിലെ സോർട്ട് ബാർ"
+  },
+  "modToolbarDesc": {
+    "message": "ഗ്രിഡിന് മുകളിലെ ടൂൾബാർ"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok ഫീഡ് സോർട്ടർ"
+  },
+  "loginFeat1": {
+    "message": "ഫീഡ് ലൈക്ക് · വ്യൂസ് · തീയതി പ്രകാരം സോർട്ട് ചെയ്യൂ"
+  },
+  "loginFeat2": {
+    "message": "ഓരോ പോസ്റ്റിലും സ്റ്റാറ്റ് ബാഡ്ജുകൾ"
+  },
+  "loginFeat3": {
+    "message": "ഒറ്റ ക്ലിക്കിൽ Reels & വീഡിയോകൾ ഡൗൺലോഡ് ചെയ്യൂ"
+  },
+  "loginGoogle": {
+    "message": "Google ഉപയോഗിച്ച് തുടരുക"
+  },
+  "loginError": {
+    "message": "സൈൻ ഇൻ പരാജയപ്പെട്ടു. വീണ്ടും ശ്രമിക്കൂ."
+  },
+  "logout": {
+    "message": "സൈൻ ഔട്ട്"
+  },
+  "extEmpty": {
+    "message": "ഇപ്പോൾ കാണിക്കാൻ എക്സ്റ്റൻഷനുകൾ ഇല്ല."
+  },
+  "extError": {
+    "message": "എക്സ്റ്റൻഷനുകൾ ലോഡ് ചെയ്യാനായില്ല. നിങ്ങളുടെ കണക്ഷൻ പരിശോധിക്കൂ."
+  },
+  "extView": {
+    "message": "Chrome-ൽ കാണുക"
+  },
+  "toolbarSort": {
+    "message": "സോർട്ട്:"
+  },
+  "dlVideo": {
+    "message": "വീഡിയോ ഡൗൺലോഡ് ചെയ്യൂ"
+  },
+  "dlGeneric": {
+    "message": "ഡൗൺലോഡ്"
+  },
+  "dlUnavailable": {
+    "message": "വീഡിയോ ലിങ്ക് ലഭ്യമല്ല. പേജ് വീണ്ടും ലോഡ് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക."
+  },
+  "toolbarExport": {
+    "message": "CSV എക്സ്പോർട്ട് ചെയ്യുക"
+  },
+  "csvNoData": {
+    "message": "ഇതുവരെ എക്സ്പോർട്ട് ചെയ്യാൻ ഒന്നുമില്ല — പോസ്റ്റുകൾ ലോഡ് ചെയ്യാൻ സ്ക്രോൾ ചെയ്യുക"
+  },
+  "countVideos": {
+    "message": "$1 വീഡിയോ",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 പോസ്റ്റ്",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "പ്രതിമാസം"
+  },
+  "planYearly": {
+    "message": "വാർഷികം"
+  },
+  "planSave": {
+    "message": "$1% ലാഭം",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "ഉടൻ"
+  },
+  "plansFoot": {
+    "message": "സുരക്ഷിത പേയ്‌മെന്റ് പുതിയ ടാബിൽ തുറക്കും."
+  },
+  "planBadgePremium": {
+    "message": "പ്രീമിയം"
+  },
+  "frxLoadAll": {
+    "message": "എല്ലാം ലോഡ് ചെയ്യൂ"
+  },
+  "frxLoadAllTitle": {
+    "message": "എല്ലാ പോസ്റ്റും തനിയെ ലോഡ് ചെയ്യൂ"
+  },
+  "frxFilter": {
+    "message": "കാണിക്കുക"
+  },
+  "frxFilterAll": {
+    "message": "എല്ലാ പോസ്റ്റുകളും"
+  },
+  "frxFilterTop": {
+    "message": "ടോപ് പോസ്റ്റുകൾ (2×+)"
+  },
+  "frxFilter7": {
+    "message": "കഴിഞ്ഞ 7 ദിവസം"
+  },
+  "frxFilter30": {
+    "message": "കഴിഞ്ഞ 30 ദിവസം"
+  },
+  "frxFilter90": {
+    "message": "കഴിഞ്ഞ 90 ദിവസം"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (പ്രീമിയം)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "ഇത് പ്രീമിയം ഫീച്ചറാണ്"
+  },
+  "frxPremBody": {
+    "message": "പ്രീമിയം ഉപയോഗിച്ച് ഈ ഫീച്ചർ അൺലോക്ക് ചെയ്യൂ."
+  },
+  "frxPremLoadAll": {
+    "message": "ഒറ്റ ക്ലിക്കിൽ എല്ലാ പോസ്റ്റും ലോഡ് ചെയ്യൂ, പിന്നെ മുഴുവൻ പ്രൊഫൈലും സോർട്ട് ചെയ്യൂ."
+  },
+  "frxPremFilter": {
+    "message": "തീയതി പ്രകാരം ഫിൽട്ടർ ചെയ്യൂ, അല്ലെങ്കിൽ ടോപ് പോസ്റ്റുകൾ മാത്രം കാണൂ."
+  },
+  "frxPremIg": {
+    "message": "Instagram-ലെ എല്ലാ പോസ്റ്റും കാണൂ, സോർട്ട് ചെയ്യൂ; ആദ്യത്തെ $1 മാത്രമല്ല.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "ഇപ്പോൾ വേണ്ട"
+  },
+  "frxPremGo": {
+    "message": "പ്രീമിയം നേടൂ"
+  },
+  "frxPremSignIn": {
+    "message": "ടൂൾബാറിലെ FeedRank ഐക്കണിൽ ക്ലിക്ക് ചെയ്ത് ആദ്യം സൈൻ ഇൻ ചെയ്യൂ."
+  },
+  "frxStop": {
+    "message": "നിർത്തൂ"
+  },
+  "frxLoading": {
+    "message": "എല്ലാ പോസ്റ്റുകളും ലോഡ് ചെയ്യുന്നു…"
+  },
+  "frxCounter": {
+    "message": "$1 പോസ്റ്റ് ലോഡ് ആയി · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "എല്ലാം ലോഡ് ആയി: $1 പോസ്റ്റ്",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "ഇനി സോർട്ട്, ഫിൽട്ടർ അല്ലെങ്കിൽ എക്സ്പോർട്ട് ചെയ്യൂ."
+  },
+  "frxTimesTitle": {
+    "message": "നിങ്ങളുടെ സാധാരണ പോസ്റ്റിന്റെ $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "സൗജന്യ പ്രിവ്യൂ: ആദ്യത്തെ $1 പോസ്റ്റ്",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "എല്ലാം അൺലോക്ക് ചെയ്യൂ"
+  },
+  "tabPremium": {
+    "message": "പ്രീമിയം"
+  },
+  "tabMore": {
+    "message": "കൂടുതൽ"
+  },
+  "loginPrivacy": {
+    "message": "നിങ്ങളുടെ TikTok അല്ലെങ്കിൽ Instagram പാസ്‌വേഡ് ഞങ്ങൾ ഒരിക്കലും ചോദിക്കില്ല."
+  },
+  "signOutTitle": {
+    "message": "FeedRank-ൽ നിന്ന് സൈൻ ഔട്ട് ചെയ്യണോ?"
+  },
+  "signOutText": {
+    "message": "നിങ്ങൾക്ക് എപ്പോൾ വേണമെങ്കിലും വീണ്ടും സൈൻ ഇൻ ചെയ്യാം. സോർട്ടിംഗ് സെറ്റിംഗ്സ് ഈ ഉപകരണത്തിൽ തന്നെ ഉണ്ടാകും."
+  },
+  "cancel": {
+    "message": "റദ്ദാക്കുക"
+  },
+  "premStrip": {
+    "message": "പ്രീമിയം · പരിധിയില്ല"
+  },
+  "premTitle": {
+    "message": "എല്ലാം അൺലോക്ക് ചെയ്യൂ"
+  },
+  "premLead": {
+    "message": "ഒറ്റ ക്ലിക്കിൽ മുഴുവൻ പ്രൊഫൈലും ലോഡ് ചെയ്ത് ഇഷ്ടമുള്ള രീതിയിൽ ഫിൽട്ടർ ചെയ്യൂ."
+  },
+  "premFeat1": {
+    "message": "ഒറ്റ ക്ലിക്കിൽ എല്ലാ പോസ്റ്റും ലോഡ് ചെയ്യൂ"
+  },
+  "premFeat2": {
+    "message": "തീയതി അല്ലെങ്കിൽ ടോപ് പോസ്റ്റ് പ്രകാരം ഫിൽട്ടർ"
+  },
+  "premFeat3": {
+    "message": "Instagram-ലെ എല്ലാ പോസ്റ്റും"
+  },
+  "premLimitNote": {
+    "message": "Instagram: ആദ്യത്തെ $1 പോസ്റ്റ്",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/മാസം",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "വർഷത്തിൽ ഒരിക്കൽ $1 ബിൽ",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "പ്രീമിയം നേടൂ"
+  },
+  "premPricesError": {
+    "message": "വിലകൾ ലോഡ് ചെയ്യാനായില്ല. കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കൂ."
+  },
+  "premSoonNote": {
+    "message": "പ്ലാനുകൾ ഉടൻ വരുന്നു. അൽപ്പം കഴിഞ്ഞ് നോക്കൂ."
+  },
+  "retry": {
+    "message": "ശ്രമിക്കൂ"
+  },
+  "memberTitle": {
+    "message": "പ്രീമിയം സജീവമാണ്"
+  },
+  "memberLead": {
+    "message": "എല്ലാം അൺലോക്ക് ആണ്. പരിധിയില്ല."
+  },
+  "memberManage": {
+    "message": "പ്ലാൻ മാനേജ് ചെയ്യൂ"
+  },
+  "signInAgainTitle": {
+    "message": "വീണ്ടും സൈൻ ഇൻ ചെയ്യൂ"
+  },
+  "signInAgainText": {
+    "message": "നിങ്ങളുടെ അക്കൗണ്ട് വിവരങ്ങൾ കണ്ടെത്താനായില്ല. തുടരാൻ സൈൻ ഔട്ട് ചെയ്ത് വീണ്ടും സൈൻ ഇൻ ചെയ്യൂ."
+  },
+  "moreTitle": {
+    "message": "ഞങ്ങളുടെ കൂടുതൽ ടൂളുകൾ"
+  },
+  "moreLead": {
+    "message": "നിങ്ങൾക്ക് ഇഷ്ടപ്പെട്ടേക്കാവുന്ന മറ്റ് എക്സ്റ്റൻഷനുകൾ."
+  }
+}

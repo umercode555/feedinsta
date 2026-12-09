@@ -1,0 +1,374 @@
+{
+  "extName": {
+    "message": "FeedRank – Instagram & TikTok Feed Sorter"
+  },
+  "extShortName": {
+    "message": "Reels Sorter"
+  },
+  "extDesc": {
+    "message": "Sort Instagram & TikTok feeds by likes, views, comments or date. See post stats at a glance and find viral content fast. Free."
+  },
+  "brandSub": {
+    "message": "Feed Sorter"
+  },
+  "sectionSort": {
+    "message": "Sorting"
+  },
+  "sectionModules": {
+    "message": "Modules"
+  },
+  "labelMetric": {
+    "message": "Sort by"
+  },
+  "labelDirection": {
+    "message": "Order"
+  },
+  "dirDesc": {
+    "message": "Descending"
+  },
+  "dirAsc": {
+    "message": "Ascending"
+  },
+  "fieldOff": {
+    "message": "Disabled"
+  },
+  "fieldViews": {
+    "message": "Views"
+  },
+  "fieldViewsReels": {
+    "message": "Views (Reels)"
+  },
+  "fieldLikes": {
+    "message": "Likes"
+  },
+  "fieldComments": {
+    "message": "Comments"
+  },
+  "fieldShares": {
+    "message": "Shares"
+  },
+  "fieldSaves": {
+    "message": "Saves"
+  },
+  "fieldDate": {
+    "message": "Upload date"
+  },
+  "fieldDuration": {
+    "message": "Duration"
+  },
+  "modInfoTtTitle": {
+    "message": "Video info badges"
+  },
+  "modInfoTtDesc": {
+    "message": "Views · likes · comments"
+  },
+  "modInfoIgTitle": {
+    "message": "Post info badges"
+  },
+  "modInfoIgDesc": {
+    "message": "Likes · comments · views"
+  },
+  "modDownloadTitle": {
+    "message": "Download buttons"
+  },
+  "modDownloadTtDesc": {
+    "message": "Download video as mp4"
+  },
+  "modDownloadIgDesc": {
+    "message": "Download Reels / photos"
+  },
+  "modToolbarTitle": {
+    "message": "On-page sort bar"
+  },
+  "modToolbarDesc": {
+    "message": "Toolbar above the grid"
+  },
+  "loginTagline": {
+    "message": "Instagram & TikTok Feed Sorter"
+  },
+  "loginFeat1": {
+    "message": "Sort feeds by likes · views · date"
+  },
+  "loginFeat2": {
+    "message": "Stat badges on every post"
+  },
+  "loginFeat3": {
+    "message": "Download Reels & videos in one click"
+  },
+  "loginGoogle": {
+    "message": "Continue with Google"
+  },
+  "loginError": {
+    "message": "Sign-in failed. Please try again."
+  },
+  "logout": {
+    "message": "Sign out"
+  },
+  "extEmpty": {
+    "message": "No extensions to show right now."
+  },
+  "extError": {
+    "message": "Couldn't load extensions. Check your connection."
+  },
+  "extView": {
+    "message": "View in Chrome"
+  },
+  "toolbarSort": {
+    "message": "Sort:"
+  },
+  "dlVideo": {
+    "message": "Download video"
+  },
+  "dlGeneric": {
+    "message": "Download"
+  },
+  "dlUnavailable": {
+    "message": "Video link unavailable. Reload the page and try again."
+  },
+  "toolbarExport": {
+    "message": "Export CSV"
+  },
+  "csvNoData": {
+    "message": "Nothing to export yet — scroll to load posts"
+  },
+  "countVideos": {
+    "message": "$1 videos",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "countPosts": {
+    "message": "$1 posts",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planMonthly": {
+    "message": "Monthly"
+  },
+  "planYearly": {
+    "message": "Yearly"
+  },
+  "planSave": {
+    "message": "Save $1%",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "planSoon": {
+    "message": "Soon"
+  },
+  "plansFoot": {
+    "message": "Secure checkout opens in a new tab."
+  },
+  "planBadgePremium": {
+    "message": "Premium"
+  },
+  "frxLoadAll": {
+    "message": "Load all"
+  },
+  "frxLoadAllTitle": {
+    "message": "Load every post automatically"
+  },
+  "frxFilter": {
+    "message": "Show"
+  },
+  "frxFilterAll": {
+    "message": "All posts"
+  },
+  "frxFilterTop": {
+    "message": "Top performers (2×+)"
+  },
+  "frxFilter7": {
+    "message": "Last 7 days"
+  },
+  "frxFilter30": {
+    "message": "Last 30 days"
+  },
+  "frxFilter90": {
+    "message": "Last 90 days"
+  },
+  "frxPremiumOpt": {
+    "message": "$1 (Premium)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremTitle": {
+    "message": "This is a Premium feature"
+  },
+  "frxPremBody": {
+    "message": "Unlock this feature with Premium."
+  },
+  "frxPremLoadAll": {
+    "message": "Load every post with one click, then sort the whole profile."
+  },
+  "frxPremFilter": {
+    "message": "Filter by date, or show only your top performers."
+  },
+  "frxPremIg": {
+    "message": "See and sort every Instagram post, not only the first $1.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxPremLater": {
+    "message": "Not now"
+  },
+  "frxPremGo": {
+    "message": "Get Premium"
+  },
+  "frxPremSignIn": {
+    "message": "Click the FeedRank icon in the toolbar and sign in first."
+  },
+  "frxStop": {
+    "message": "Stop"
+  },
+  "frxLoading": {
+    "message": "Loading all posts…"
+  },
+  "frxCounter": {
+    "message": "$1 posts loaded · $2",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      },
+      "2": {
+        "content": "$2"
+      }
+    }
+  },
+  "frxLoaded": {
+    "message": "All loaded: $1 posts",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxLoadedHint": {
+    "message": "Now sort, filter or export them."
+  },
+  "frxTimesTitle": {
+    "message": "$1 your typical post",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgFree": {
+    "message": "Free preview: first $1 posts",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "frxIgUnlock": {
+    "message": "Unlock all"
+  },
+  "tabPremium": {
+    "message": "Premium"
+  },
+  "tabMore": {
+    "message": "More tools"
+  },
+  "loginPrivacy": {
+    "message": "We never ask for your TikTok or Instagram password."
+  },
+  "signOutTitle": {
+    "message": "Sign out of FeedRank?"
+  },
+  "signOutText": {
+    "message": "You can sign in again any time. Your sorting settings stay on this device."
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "premStrip": {
+    "message": "Premium · No limits"
+  },
+  "premTitle": {
+    "message": "Unlock everything"
+  },
+  "premLead": {
+    "message": "Load a whole profile in one click and filter it your way."
+  },
+  "premFeat1": {
+    "message": "Load all posts in one click"
+  },
+  "premFeat2": {
+    "message": "Filter by date or top performers"
+  },
+  "premFeat3": {
+    "message": "Every Instagram post"
+  },
+  "premLimitNote": {
+    "message": "Instagram: first $1 posts",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceMonth": {
+    "message": "$1/mo",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceBilledYearly": {
+    "message": "Billed $1 yearly",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "premGet": {
+    "message": "Get Premium"
+  },
+  "premPricesError": {
+    "message": "Couldn't load the prices. Check your connection and try again."
+  },
+  "premSoonNote": {
+    "message": "Plans are coming soon. Check back shortly."
+  },
+  "retry": {
+    "message": "Try again"
+  },
+  "memberTitle": {
+    "message": "Premium is active"
+  },
+  "memberLead": {
+    "message": "Everything is unlocked. No limits."
+  },
+  "memberManage": {
+    "message": "Manage plan"
+  },
+  "signInAgainTitle": {
+    "message": "Please sign in again"
+  },
+  "signInAgainText": {
+    "message": "We couldn't find your account details. Sign out and sign in again to continue."
+  },
+  "moreTitle": {
+    "message": "More tools from us"
+  },
+  "moreLead": {
+    "message": "Other extensions you may like."
+  }
+}
